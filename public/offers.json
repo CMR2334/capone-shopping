@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-28T16:18:37.305Z",
+  "lastUpdated": "2026-11-28T17:18:41.354Z",
   "sourceCount": 100,
   "parseFailures": 0,
   "offers": [
@@ -32,6 +32,20 @@
       "emailDate": "2026-11-27T20:17:29.000Z"
     },
     {
+      "merchant": "Crocs",
+      "percentBack": 40,
+      "dollarBack": null,
+      "capAmount": null,
+      "wasPercent": null,
+      "lastViewed": null,
+      "expiresAt": "2026-11-29T07:00:00.000Z",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6K0FUL2RTL3JvSjF0OGtqSUJZR0tJM1ArZU4yeElwUkx2SEhUL0RHZGpqUDcyS2l2NDBoZThJWUp5K1Fzc3g0NWkxdFVWMzh5cVpPRS9QZ1h4c2w4NXlEK243M0ViWTU2UC9HcDJBPT0/runV3dl",
+      "logoUrl": "https://cdn.capitaloneshopping.com/wikibuy-assets/images/dynamic-assets/crocs.com/dddf6fd1-1602-44c4-a081-9254cf797a05.gif",
+      "source": "todays-top",
+      "emailMessageId": "1a222fa672fc15bc",
+      "emailDate": "2026-11-28T16:26:04.000Z"
+    },
+    {
       "merchant": "GNC",
       "percentBack": 32,
       "dollarBack": null,
@@ -58,6 +72,20 @@
       "source": "single-use",
       "emailMessageId": "1a21ea7e71d3c9f6",
       "emailDate": "2026-11-27T20:17:29.000Z"
+    },
+    {
+      "merchant": "Walgreens",
+      "percentBack": 30,
+      "dollarBack": null,
+      "capAmount": null,
+      "wasPercent": 4,
+      "lastViewed": null,
+      "expiresAt": "2026-12-02T07:00:00.000Z",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6eU96VVlTYy96UzJLUWc2UFpaZUp4Nm5kWkFrMmNKVWdDdkdjeCtmUE0xc2JiSEpUSlFyZWxvalk3dmdkVjJSVnM4Zk9hajMxckhNRXF2anlTWEw0c1RpTjdEZEh6OFgvTGhjN2RnPT0/runV3dl",
+      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=walgreens.com&fallback=true&opaque=true&height=180&type=cropped&width=180",
+      "source": "single-use",
+      "emailMessageId": "1a222f442e147e61",
+      "emailDate": "2026-11-28T16:19:22.000Z"
     },
     {
       "merchant": "Dermaflash",
@@ -200,6 +228,20 @@
       "emailDate": "2026-11-27T12:10:54.000Z"
     },
     {
+      "merchant": "Best Western Hotels & Resorts",
+      "percentBack": 20,
+      "dollarBack": null,
+      "capAmount": null,
+      "wasPercent": 2,
+      "lastViewed": null,
+      "expiresAt": "2026-12-02T07:00:00.000Z",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6OENIeXp0YTBRRWs5eThyUGR3Yy95azlGMWJaSEJQMDgzaU1CdHQwS0ovRUpHeUp1WGlLUGxVMWw4UjNJMjgrNlhZcXVMVDcvM3E0citZZjNHVU9vUXVnOTdPY3dlUElqWk5oUDhRPT0/runV3dl",
+      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=bestwestern.com&width=500&fallback=true&type=cropped&opaque=true",
+      "source": "single-use",
+      "emailMessageId": "1a222fa672fc15bc",
+      "emailDate": "2026-11-28T16:26:04.000Z"
+    },
+    {
       "merchant": "Bloomingdale's",
       "percentBack": 20,
       "dollarBack": null,
@@ -270,6 +312,20 @@
       "emailDate": "2026-11-27T20:17:29.000Z"
     },
     {
+      "merchant": "Chewy",
+      "percentBack": 16,
+      "dollarBack": null,
+      "capAmount": null,
+      "wasPercent": null,
+      "lastViewed": null,
+      "expiresAt": "2026-12-02T07:00:00.000Z",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6OXdXMzNJQ0YvN21uRDdvODlodFdLV0JEcEFHdzFPZ1lHbno4RlBKNFFnRjNqT0tZOEF2bVo5RWd5Y29zSEh4VldwZDdpZHZYUzBMNTE4RGtSaW9sTVozWUtock5hRTIxeUg3RkR3PT0/runV3dl",
+      "logoUrl": "https://i.capitaloneshopping.com/MTQ4eDE0OCxsb2dvY2hld3kuY29tLHMwSnpvX2hpc0Y5U2VaUnYyNkFNRUFPb3JpZDNYNlU4cVY4V1d5a1BOQjRrL2h0dHBzOi8vaW1hZ2UuY2hld3kuY29tL2NhdGFsb2cvZ2VuZXJhbC9pbWFnZXMvbW9lLzA2OWQ5NzliLWYyZWEtNzhmMC04MDAwLTRlYjM1ZGVlNjBhZC5fQUNfU1g1MDBfU1k0MDBfUUw3NV9WMV8uanBn",
+      "source": "single-use",
+      "emailMessageId": "1a222f442e147e61",
+      "emailDate": "2026-11-28T16:19:22.000Z"
+    },
+    {
       "merchant": "PetSmart",
       "percentBack": 15.5,
       "dollarBack": null,
@@ -284,18 +340,18 @@
       "emailDate": "2026-11-27T16:53:22.000Z"
     },
     {
-      "merchant": "Chewy",
-      "percentBack": 15.5,
+      "merchant": "Avis",
+      "percentBack": 15,
       "dollarBack": null,
       "capAmount": null,
-      "wasPercent": null,
+      "wasPercent": 1,
       "lastViewed": null,
-      "expiresAt": "2026-11-29T07:00:00.000Z",
-      "activationUrl": null,
-      "logoUrl": null,
+      "expiresAt": "2026-12-02T07:00:00.000Z",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6d2dCQWVVajAraVVNTnozSk9MQWpVWlkrcmU3N3hyS3VFcVByTUQra0R6NXBRTkg5ZVBleE9taGpzYUVRSlhUU0hIQkV6dXJ3NzRiVDExRHpQalVqdVV3elZja3RkeUZEZi9HNWd3PT0/runV3dl",
+      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=avis.com&fallback=true&opaque=true&height=180&type=cropped&width=180",
       "source": "single-use",
-      "emailMessageId": "1a2130f7e4bd6c51",
-      "emailDate": "2026-11-25T14:15:11.000Z"
+      "emailMessageId": "1a222fa672fc15bc",
+      "emailDate": "2026-11-28T16:26:04.000Z"
     },
     {
       "merchant": "Whirlpool",
@@ -592,6 +648,20 @@
       "emailDate": "2026-11-25T09:39:34.000Z"
     },
     {
+      "merchant": "Motel 6",
+      "percentBack": 9,
+      "dollarBack": null,
+      "capAmount": null,
+      "wasPercent": 0.5,
+      "lastViewed": null,
+      "expiresAt": "2026-12-02T07:00:00.000Z",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6MmhjRm5ac2VMVkp2UjVxTjU5c3luVDlXcGhLK0FMU09NeFNUVEw3VTRiWWovTGR1MXg1ejNqYkl6SnVYam1uT3ZzTWtyOTZsVUlvK0l5V1ozOXpXeUMrenJadTU3TXYxMUlwRHNRPT0/runV3dl",
+      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=motel6.com&fallback=true&opaque=true&height=180&type=cropped&width=180",
+      "source": "single-use",
+      "emailMessageId": "1a222fa672fc15bc",
+      "emailDate": "2026-11-28T16:26:04.000Z"
+    },
+    {
       "merchant": "Keurig",
       "percentBack": 9,
       "dollarBack": null,
@@ -634,18 +704,32 @@
       "emailDate": "2026-11-25T09:39:34.000Z"
     },
     {
-      "merchant": "Best Buy",
-      "percentBack": 8.5,
+      "merchant": "Marriott",
+      "percentBack": 8,
       "dollarBack": null,
       "capAmount": null,
-      "wasPercent": 1,
+      "wasPercent": null,
       "lastViewed": null,
-      "expiresAt": "2026-12-01T07:00:00.000Z",
-      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6c2hBK3RRK00xUWxnKzM2a1NGT3pBSERnVHFIUm81bUp2Uzg2U1hqMDZyVFE1QWhDSHNabldPcllpaE14VkVMd1ZaS3NmSFpWdlE5Sm1TVmxuVWJuSXRaVUpNSk9TQTFFTzFEdVdRPT0/runV3dl",
-      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=bestbuy.com&fallback=true&opaque=true&height=180&type=cropped&width=180",
+      "expiresAt": "2026-12-02T07:00:00.000Z",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6bUZzSnF2WS96WTlXR0xSWmhrMTh4Vk5OQldJY2xCV2ovVFpkM2gzRmhFd1AzWmE1NjVJOWVsekI0VXg0eTdLZnZXelVwRFR4VmllQjBaR2FHOExFcm1FcDNGV0gwVGphTlF3MXV3PT0/runV3dl",
+      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=marriott.com&fallback=true&opaque=true&height=180&type=cropped&width=180",
       "source": "single-use",
-      "emailMessageId": "1a21cea6fdba47a4",
-      "emailDate": "2026-11-27T12:10:54.000Z"
+      "emailMessageId": "1a222fa672fc15bc",
+      "emailDate": "2026-11-28T16:26:04.000Z"
+    },
+    {
+      "merchant": "Tuft + Paw",
+      "percentBack": 8,
+      "dollarBack": null,
+      "capAmount": null,
+      "wasPercent": 3,
+      "lastViewed": null,
+      "expiresAt": "2026-12-02T07:00:00.000Z",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6OVBRRUhrNWFoT0taNHJxc2UwNSttRFEyTHBrb0ZNYklZN0NrWW1Lak9uZjgyWHkyWmVwRVB6NGpKbkRjWlZteng1YlhLa0REblZGSUliNzA0OXB0VzB1U0JQVGVJN3JIY2VFeSt3PT0/runV3dl",
+      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=tuftandpaw.com&fallback=true&opaque=true&height=180&type=cropped&width=180",
+      "source": "single-use",
+      "emailMessageId": "1a222f442e147e61",
+      "emailDate": "2026-11-28T16:19:22.000Z"
     },
     {
       "merchant": "Office Depot",
@@ -668,12 +752,40 @@
       "capAmount": null,
       "wasPercent": null,
       "lastViewed": null,
-      "expiresAt": "2026-12-01T07:00:00.000Z",
-      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6Ry9CbDlLd1RkODRvdWpVTVMrR1FmR1BvVC9KWGxWWlBzRmh3aEQ5cU8wYmtacjlNM3R3ZG9Kd0RlcmVKeEttaUd3eHJ0dUNNYytIWTQ3R2N2akFOZG5pZmwxK2lkWTU2Y1BKeTBRPT0/runV3dl",
+      "expiresAt": "2026-12-02T07:00:00.000Z",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6SUFNdC9Oc1NmTW1zaEZTQXNkZmRlS080UkF5NVorZXplRTZ3aElhNEx5UWxZc3hxMitocEI1bGR5V0dCK1pENWhsZHJRRFlzd1h5eXdSRmcrcWpTcVVrM0xPOUFmNFBDTEJMMXd3PT0/runV3dl",
       "logoUrl": "https://cdn.capitaloneshopping.com/wikibuy-assets/images/upload_content/e381bfad111fa54abc5110e9.jpeg",
       "source": "single-use",
-      "emailMessageId": "1a21cea6fdba47a4",
-      "emailDate": "2026-11-27T12:10:54.000Z"
+      "emailMessageId": "1a222fa672fc15bc",
+      "emailDate": "2026-11-28T16:26:04.000Z"
+    },
+    {
+      "merchant": "Best Buy",
+      "percentBack": 7,
+      "dollarBack": null,
+      "capAmount": null,
+      "wasPercent": null,
+      "lastViewed": null,
+      "expiresAt": "2026-12-02T07:00:00.000Z",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6VnFxUVkxaEg2NnZiRXY3eSt3aEw4ei9QeVJYdnlqTDArNTIxVjAvYXBQTDdVNFFOMGdFWkdJVVFKUTdGazdLcjNOVjFhRHFKcGhGMGN0YXBFL3ZOcTFQQTZrNGo4M0M2Wnh4VWNnPT0/runV3dl",
+      "logoUrl": "https://i.capitaloneshopping.com/570x236,logobestbuy.com,s1N_hCokzBjh8qQgFCU5SrRdg5gUK5yPOHHGdBfzFwvk/https://cdn.capitaloneshopping.com/wikibuy-assets/images/upload_content/1780690308435.png",
+      "source": "single-use",
+      "emailMessageId": "1a222fa672fc15bc",
+      "emailDate": "2026-11-28T16:26:04.000Z"
+    },
+    {
+      "merchant": "Holiday Inn",
+      "percentBack": 6.5,
+      "dollarBack": null,
+      "capAmount": null,
+      "wasPercent": 2,
+      "lastViewed": null,
+      "expiresAt": "2026-12-02T07:00:00.000Z",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6RDVPL1c2c3NsdnNPa1lFQ2w1MXpLcTNiUmhpa2FscWxXOXFxd1VnYTVjSmRKakg5RGZVYWpCVUx3dVlxaElwSDhBZEZ3T1R2dFoyeGJWaFBqUHlTR2Vua3htRGloNTJEZEk5RFBRPT0/runV3dl",
+      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=c1-holidayinn.ihg.com&fallback=true&opaque=true&height=180&type=cropped&width=180",
+      "source": "single-use",
+      "emailMessageId": "1a222fa672fc15bc",
+      "emailDate": "2026-11-28T16:26:04.000Z"
     },
     {
       "merchant": "Yves Saint Laurent Beauty",
