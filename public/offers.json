@@ -1,22 +1,8 @@
 {
-  "lastUpdated": "2026-11-29T06:18:41.567Z",
+  "lastUpdated": "2026-11-29T07:18:41.421Z",
   "sourceCount": 100,
   "parseFailures": 0,
   "offers": [
-    {
-      "merchant": "Life Extension",
-      "percentBack": 50,
-      "dollarBack": null,
-      "capAmount": null,
-      "wasPercent": 4,
-      "lastViewed": null,
-      "expiresAt": "2026-11-29T07:00:00.000Z",
-      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6MWFqeFl6ZHd6a2FqTTcraDNmeVhzUGphc284WWNCQ0FMcUUxWnJXQk5KckxFaFpWWXpNQUlJVVVIVGlnZE1XSnJWMFNtSDE2Ri94bG1iRWtVblB2Mi9KckN2dEpjN2Y2aFJINy93PT0/runV3dl",
-      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=lifeextension.com&fallback=true&opaque=true&height=180&type=cropped&width=180",
-      "source": "single-use",
-      "emailMessageId": "1a214354ab037e7b",
-      "emailDate": "2026-11-25T19:36:06.000Z"
-    },
     {
       "merchant": "HSN",
       "percentBack": 45.5,
@@ -30,20 +16,6 @@
       "source": "single-use",
       "emailMessageId": "1a21ea7e71d3c9f6",
       "emailDate": "2026-11-27T20:17:29.000Z"
-    },
-    {
-      "merchant": "Crocs",
-      "percentBack": 45,
-      "dollarBack": null,
-      "capAmount": null,
-      "wasPercent": null,
-      "lastViewed": null,
-      "expiresAt": "2026-11-29T07:00:00.000Z",
-      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6YVdhYU1YNWJuVzBFODJPbG1YVWtLWmNoTlF5cUFQOXBhZXpmb0RXVGk0blRWS1NVbFE3T0UzbEhNbERZckV5MnM4Q0R1ZlFqQWlGaDZxZVRranhhK3NZbllBK3FUZmxXbVBybktnPT0/runV3dl",
-      "logoUrl": "https://cdn.capitaloneshopping.com/wikibuy-assets/images/dynamic-assets/crocs.com/dddf6fd1-1602-44c4-a081-9254cf797a05.gif",
-      "source": "todays-top",
-      "emailMessageId": "1a223bd0e0e202d8",
-      "emailDate": "2026-11-28T19:58:42.000Z"
     },
     {
       "merchant": "The Honest Kitchen",
@@ -186,62 +158,6 @@
       "emailDate": "2026-11-27T19:06:50.000Z"
     },
     {
-      "merchant": "Ekster",
-      "percentBack": 30,
-      "dollarBack": null,
-      "capAmount": null,
-      "wasPercent": 4,
-      "lastViewed": null,
-      "expiresAt": "2026-11-29T07:00:00.000Z",
-      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6NVUrNWh4c1JhU3ZiaUJGeWF1VXJaaHpUQS9WaWEra0xsTWNuSFBFeG9tVXNMUmpXUVQyMVdCeitwbFpLNmk0VE5idW5CaG1ZM2UrQjRYWC9hWFJqOURJeGJBa3Bkb1pCS1JjSGRBPT0/runV3dl",
-      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=ekster.com&fallback=true&opaque=true&height=180&type=cropped&width=180",
-      "source": "single-use",
-      "emailMessageId": "1a2146c43fb5acdf",
-      "emailDate": "2026-11-25T20:36:08.000Z"
-    },
-    {
-      "merchant": "Further Food",
-      "percentBack": 30,
-      "dollarBack": null,
-      "capAmount": null,
-      "wasPercent": 3,
-      "lastViewed": null,
-      "expiresAt": "2026-11-29T07:00:00.000Z",
-      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6cDRDcXpTTWtDSWorY2JKL0xxWkt0MDVsVWFzNUlzTFhyMHNXdjNsaTFVc0d2Zlo1WVhqWHcwdWFKSGM2ZGI2eVFWMHM5VmZJZmhvUEtjR2Z6MEZOZ2l5QkU4YUJ1UVlUbVJOc2dBPT0/runV3dl",
-      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=furtherfood.com&fallback=true&opaque=true&height=180&type=cropped&width=180",
-      "source": "single-use",
-      "emailMessageId": "1a214354ab037e7b",
-      "emailDate": "2026-11-25T19:36:06.000Z"
-    },
-    {
-      "merchant": "Pacifica Beauty",
-      "percentBack": 30,
-      "dollarBack": null,
-      "capAmount": null,
-      "wasPercent": 3,
-      "lastViewed": null,
-      "expiresAt": "2026-11-29T07:00:00.000Z",
-      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6Z0ZBUnhEYmMrdURBUkpjTUZCMEhDc0JZMWxSd2xEbjZNV3o5WGhTWU8wc3FnSTVwSk9OUFR1N3c2aDdMOGc5djRDQWVTRk1qNytNcThIdHdPcWNzT3Mxb2VWYUxZbmxHMDRiYTN3PT0/runV3dl",
-      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=pacificabeauty.com&fallback=true&opaque=true&height=180&type=cropped&width=180",
-      "source": "single-use",
-      "emailMessageId": "1a214354ab037e7b",
-      "emailDate": "2026-11-25T19:36:06.000Z"
-    },
-    {
-      "merchant": "Big Bus Tours",
-      "percentBack": 30,
-      "dollarBack": null,
-      "capAmount": null,
-      "wasPercent": 2,
-      "lastViewed": null,
-      "expiresAt": "2026-11-29T07:00:00.000Z",
-      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6aGR2aVhHMkZINlBrMzVuYTI3RWFqdHU0RHQwUnR5RWR3RHJ5RERtT2VYRG93Vk5nMzRqRVZFaFZKRjRzZC9sLzV4QUcyYnZncC9rYzd2OHNmMmI0Q2ZkRFdVb2gxcG1XMEpPSzhRPT0/runV3dl",
-      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=bigbustours.com&fallback=true&opaque=true&height=180&type=cropped&width=180",
-      "source": "single-use",
-      "emailMessageId": "1a21213266b4e126",
-      "emailDate": "2026-11-25T09:39:34.000Z"
-    },
-    {
       "merchant": "NARS Cosmetics",
       "percentBack": 25,
       "dollarBack": null,
@@ -324,20 +240,6 @@
       "source": "single-use",
       "emailMessageId": "1a21ded0769e259e",
       "emailDate": "2026-11-27T16:53:22.000Z"
-    },
-    {
-      "merchant": "Dr. Jart+",
-      "percentBack": 20,
-      "dollarBack": null,
-      "capAmount": null,
-      "wasPercent": 3,
-      "lastViewed": null,
-      "expiresAt": "2026-11-29T07:00:00.000Z",
-      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6bE1BcWYvS3FBVWptUGNBWHBBUTg2d3RaSnFWUFFYbjAwMUxQSTZHdStGalJlbjM3UTlOdkg3OHZvMmkxSWRYT0d4ZkRwT2M3UDE3YmlOQVBLZmNzaUZXSTk5eDdZVGhhOTRtdENnPT0/runV3dl",
-      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=drjart.com&fallback=true&opaque=true&height=180&type=cropped&width=180",
-      "source": "single-use",
-      "emailMessageId": "1a214354ab037e7b",
-      "emailDate": "2026-11-25T19:36:06.000Z"
     },
     {
       "merchant": "Abt.com",
@@ -508,48 +410,6 @@
       "emailDate": "2026-11-26T16:45:35.000Z"
     },
     {
-      "merchant": "Bellroy",
-      "percentBack": 15,
-      "dollarBack": null,
-      "capAmount": null,
-      "wasPercent": 3,
-      "lastViewed": "November 7",
-      "expiresAt": "2026-11-29T07:00:00.000Z",
-      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6VzlJUmRneVFmN2JXVEt2L2gxWXRHeVN6L1IxcTkrVGxuRHlkczRZYUtac3hmUkd1bWF6dm9kRUFXcGd6M3F6UUpnekVqTFM1WUhNNVRxalhqc0h3L3RvaGRRUEk1NnNXSzNmYW5RPT0/runV3dl",
-      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=bellroy.com&width=500&fallback=true&type=cropped&opaque=true",
-      "source": "single-use",
-      "emailMessageId": "1a2146c43fb5acdf",
-      "emailDate": "2026-11-25T20:36:08.000Z"
-    },
-    {
-      "merchant": "Mous",
-      "percentBack": 15,
-      "dollarBack": null,
-      "capAmount": null,
-      "wasPercent": 2,
-      "lastViewed": null,
-      "expiresAt": "2026-11-29T07:00:00.000Z",
-      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6bjF5cEhETDNhZktTVXhuSzJ2RGZ3L3lNeUJxRWI5YlFlUDRRTGI4UU9GQVVjSk9jeDVtVzFJTVk5cFZ1b2l2dk9oWVlZelIxbnM1SHh5Z3JPUEh3SWVJclBzK3E5VzZ5ZS9RdzdRPT0/runV3dl",
-      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=mous.co&fallback=true&opaque=true&height=180&type=cropped&width=180",
-      "source": "single-use",
-      "emailMessageId": "1a2146c43fb5acdf",
-      "emailDate": "2026-11-25T20:36:08.000Z"
-    },
-    {
-      "merchant": "Dr. Berg",
-      "percentBack": 15,
-      "dollarBack": null,
-      "capAmount": null,
-      "wasPercent": 2,
-      "lastViewed": null,
-      "expiresAt": "2026-11-29T07:00:00.000Z",
-      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6dTQzWFZES05MYmI4cjdpMXZ1KytOdEZhaEdKYU92R0Y3UWpGbldJd1ZwS0ZrcUxRRGJGUjh4cjB2dndFdDN2WmVQYncrc05aVTFXaTRhSnJQalNjcGZTcE9JOGJqS0xPZHlIc0lBPT0/runV3dl",
-      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=drberg.com&fallback=true&opaque=true&height=180&type=cropped&width=180",
-      "source": "single-use",
-      "emailMessageId": "1a214354ab037e7b",
-      "emailDate": "2026-11-25T19:36:06.000Z"
-    },
-    {
       "merchant": "ICEMULE Coolers",
       "percentBack": 14,
       "dollarBack": null,
@@ -562,20 +422,6 @@
       "source": "single-use",
       "emailMessageId": "1a223bd0e0e202d8",
       "emailDate": "2026-11-28T19:58:42.000Z"
-    },
-    {
-      "merchant": "Rainbow Light",
-      "percentBack": 14,
-      "dollarBack": null,
-      "capAmount": null,
-      "wasPercent": 2,
-      "lastViewed": null,
-      "expiresAt": "2026-11-29T07:00:00.000Z",
-      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6bUcvWnI4dS9EWjRId2ExM0VDYnlWNGphek1Ld004TmlmRFVEVnhXWUxBTGtQclE1SGI0TCtaNzVhdzJHZ1FTR1JWVFFOSnhkVGJhVlZlcng3NGs1RTlkbHdtR2xRNlpWUXpHQkNRPT0/runV3dl",
-      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=rainbowlight.com&fallback=true&opaque=true&height=180&type=cropped&width=180",
-      "source": "single-use",
-      "emailMessageId": "1a214354ab037e7b",
-      "emailDate": "2026-11-25T19:36:06.000Z"
     },
     {
       "merchant": "Challenger Breadware",
@@ -620,20 +466,6 @@
       "emailDate": "2026-11-26T16:45:35.000Z"
     },
     {
-      "merchant": "Amazfit",
-      "percentBack": 12.5,
-      "dollarBack": null,
-      "capAmount": null,
-      "wasPercent": null,
-      "lastViewed": null,
-      "expiresAt": "2026-11-29T07:00:00.000Z",
-      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6NDhIaU9DR0lubEduYXI3MXJTY0xsTHB1bklqUzNPOGNXaVgrSXJiT2V1WTNRSGp1dlVNWXA5cy92NDVidDZvdDBkM0ZJNE5YNDNqOTBiZkQwa2d4NjFpTWwzUkpINTBQR2dTQVBBPT0/runV3dl",
-      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=us.amazfit.com&fallback=true&opaque=true&height=180&type=cropped&width=180",
-      "source": "single-use",
-      "emailMessageId": "1a2146c43fb5acdf",
-      "emailDate": "2026-11-25T20:36:08.000Z"
-    },
-    {
       "merchant": "Fable Pets",
       "percentBack": 12,
       "dollarBack": null,
@@ -648,20 +480,6 @@
       "emailDate": "2026-11-28T18:42:55.000Z"
     },
     {
-      "merchant": "iHerb",
-      "percentBack": 11.5,
-      "dollarBack": null,
-      "capAmount": null,
-      "wasPercent": null,
-      "lastViewed": null,
-      "expiresAt": "2026-11-29T07:00:00.000Z",
-      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6bXBEOGQydVhDcUIxTmJILzFuN01COVJRaERZb1B6VkZCand2cnVQRXJQVVlRRUg0L3NtNTdGb3V5bUtyQlFhSjgxUnpTYkhVSW1saVVrSWNGdHluQndzMWpibTRtZlVhOEFkM29nPT0/runV3dl",
-      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=iherb.com&fallback=true&opaque=true&type=cropped&width=500",
-      "source": "single-use",
-      "emailMessageId": "1a214354ab037e7b",
-      "emailDate": "2026-11-25T19:36:06.000Z"
-    },
-    {
       "merchant": "Harrods",
       "percentBack": 11,
       "dollarBack": null,
@@ -674,20 +492,6 @@
       "source": "single-use",
       "emailMessageId": "1a21f7f36ab12218",
       "emailDate": "2026-11-28T00:12:40.000Z"
-    },
-    {
-      "merchant": "Twelve South",
-      "percentBack": 11,
-      "dollarBack": null,
-      "capAmount": null,
-      "wasPercent": 2,
-      "lastViewed": null,
-      "expiresAt": "2026-11-29T07:00:00.000Z",
-      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6QzhxNjRrb2RLcmJvQUQzNW9QUHdpN09KSjJSYzR2alJDOEVPMHllYUNiS01PTjZBOTRZNmV0NnFjTGVTNklTdnlIcnpWckxWU2k0T3BMdWFZT256UUJQQnl3WGxSRUxtdzlxMXR3PT0/runV3dl",
-      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=twelvesouth.com&fallback=true&opaque=true&height=180&type=cropped&width=180",
-      "source": "single-use",
-      "emailMessageId": "1a2146c43fb5acdf",
-      "emailDate": "2026-11-25T20:36:08.000Z"
     },
     {
       "merchant": "Beast Health",
@@ -730,48 +534,6 @@
       "source": "single-use",
       "emailMessageId": "1a218928dcfdd38e",
       "emailDate": "2026-11-26T15:56:26.000Z"
-    },
-    {
-      "merchant": "NOMAD Goods",
-      "percentBack": 10,
-      "dollarBack": null,
-      "capAmount": null,
-      "wasPercent": 1,
-      "lastViewed": null,
-      "expiresAt": "2026-11-29T07:00:00.000Z",
-      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6V3AxcVU2NE5yWlJyRmJhaXErSTQycXNXQkhPa0diamorRVZGbEdxZnhvK0ZnMTZ3S3VSSzhUNlFBL254enZ4a2ZCWlJaajhkRmhScFZ5Q2ZTUGRERjFuaGgxYVpMTW1xeThEczZ3PT0/runV3dl",
-      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=nomadgoods.com&fallback=true&opaque=true&height=180&type=cropped&width=180",
-      "source": "single-use",
-      "emailMessageId": "1a2146c43fb5acdf",
-      "emailDate": "2026-11-25T20:36:08.000Z"
-    },
-    {
-      "merchant": "LG Electronics",
-      "percentBack": 10,
-      "dollarBack": null,
-      "capAmount": null,
-      "wasPercent": null,
-      "lastViewed": null,
-      "expiresAt": "2026-11-29T07:00:00.000Z",
-      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6bFR1dXpLMWhZMno3ektzNDgrU09IZTU0dVJYbWEyaUtLc1FiaUh0bTNScndpb1ZMZnRVblhrOFE3Wk82dEdhdTNJZWNPNStRek9RUlV3WnRGWFByV0Z0dENJNVJoSkhsMCtTcVV3PT0/runV3dl",
-      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=lg.com&fallback=true&opaque=true&height=180&type=cropped&width=180",
-      "source": "single-use",
-      "emailMessageId": "1a21327ebe455b1d",
-      "emailDate": "2026-11-25T14:41:52.000Z"
-    },
-    {
-      "merchant": "Polynesian Cultural Center",
-      "percentBack": 10,
-      "dollarBack": null,
-      "capAmount": null,
-      "wasPercent": 0.5,
-      "lastViewed": null,
-      "expiresAt": "2026-11-29T07:00:00.000Z",
-      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6cEZKWkJIWElKVXJEQWF5Vzc5Q0lNTFhyUG5XdHpmSHpvVnhSUXlqbk1OcFBSekcwQlgvS2dIcElheU1pdmVib25FU3VtWWxBSlg5Z0NyYmlMcFZvNG9VZ24zVXd3TS85M0VjTTVRPT0/runV3dl",
-      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=polynesia.com&fallback=true&opaque=true&height=180&type=cropped&width=180",
-      "source": "single-use",
-      "emailMessageId": "1a21213266b4e126",
-      "emailDate": "2026-11-25T09:39:34.000Z"
     },
     {
       "merchant": "GOZNEY",
@@ -830,34 +592,6 @@
       "emailDate": "2026-11-27T20:17:29.000Z"
     },
     {
-      "merchant": "ALPAKA",
-      "percentBack": 9,
-      "dollarBack": null,
-      "capAmount": null,
-      "wasPercent": 0.5,
-      "lastViewed": null,
-      "expiresAt": "2026-11-29T07:00:00.000Z",
-      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6Qkw1RGhrelJuREhXcFRHQlU0aCtpNTV6ZDlLaXFOYk1LaVlaSEhYNi9mUU5mOWlFY1lTdU9aVloxRWdqenRhU1BBbytkcU5lRlYrczFsYXlvMW9yQTJkNVd2Wk01c2ExTXZGblp3PT0/runV3dl",
-      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=alpakagear.com&fallback=true&opaque=true&height=180&type=cropped&width=180",
-      "source": "single-use",
-      "emailMessageId": "1a2146c43fb5acdf",
-      "emailDate": "2026-11-25T20:36:08.000Z"
-    },
-    {
-      "merchant": "CityPASS",
-      "percentBack": 9,
-      "dollarBack": null,
-      "capAmount": null,
-      "wasPercent": null,
-      "lastViewed": null,
-      "expiresAt": "2026-11-29T07:00:00.000Z",
-      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6Yk95UjN5V21VaHUycUpzY04rQ3I1OWJkZGh0aFlYYlR6Q0lMRmVVZGtOb3V2U3pSbWcyR0EranFMc1VMRUp6QldGM2RRTTM1OWNRaDZBR21jSTdOdE8zZ0tONXZlb0RjdHVwM3RRPT0/runV3dl",
-      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=citypass.com&fallback=true&opaque=true&height=180&type=cropped&width=180",
-      "source": "single-use",
-      "emailMessageId": "1a21213266b4e126",
-      "emailDate": "2026-11-25T09:39:34.000Z"
-    },
-    {
       "merchant": "Marriott",
       "percentBack": 8,
       "dollarBack": null,
@@ -884,20 +618,6 @@
       "source": "single-use",
       "emailMessageId": "1a22377b014652f7",
       "emailDate": "2026-11-28T18:42:55.000Z"
-    },
-    {
-      "merchant": "Office Depot",
-      "percentBack": 7.5,
-      "dollarBack": null,
-      "capAmount": null,
-      "wasPercent": 1,
-      "lastViewed": null,
-      "expiresAt": "2026-11-29T07:00:00.000Z",
-      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6cm56MWR1ekZRVkYxR3BReGVjOE85N1BubDBFTlVDYWE2REx0aXJkdUY0eXA5VjI0WHkydFh4dVBINmYwejZTenhQY2NFMFhpNmJBWGVkRTAzNFVYQjRxWnMyb3VadEpBVGRzNVJnPT0/runV3dl",
-      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=officedepot.com&fallback=true&opaque=true&height=180&type=cropped&width=180",
-      "source": "single-use",
-      "emailMessageId": "1a21327ebe455b1d",
-      "emailDate": "2026-11-25T14:41:52.000Z"
     },
     {
       "merchant": "Best Buy",
@@ -968,20 +688,6 @@
       "source": "single-use",
       "emailMessageId": "1a218bf8bc7f92a9",
       "emailDate": "2026-11-26T16:45:35.000Z"
-    },
-    {
-      "merchant": "Lowe's",
-      "percentBack": 3.5,
-      "dollarBack": null,
-      "capAmount": null,
-      "wasPercent": 0.5,
-      "lastViewed": null,
-      "expiresAt": "2026-11-29T07:00:00.000Z",
-      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6cnl6NXJkbVVmOTBiM0REb0JRVHlhTnJUVExvaWlJMExoMC95dkdiZ0p0Q3N0VjlwVUt0WWx5N1N0QjBFNEdyZVhwSmprZmNTM2IxUVVMOEZZbFNDN05EQXNUcUdvK3BZanE5UXNnPT0/runV3dl",
-      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=lowes.com&fallback=true&opaque=true&height=180&type=cropped&width=180",
-      "source": "single-use",
-      "emailMessageId": "1a21327ebe455b1d",
-      "emailDate": "2026-11-25T14:41:52.000Z"
     },
     {
       "merchant": "HP",
