@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-30T18:17:51.560Z",
+  "lastUpdated": "2026-11-30T19:17:44.156Z",
   "sourceCount": 41,
   "parseFailures": 0,
   "offers": [
@@ -58,20 +58,6 @@
       "source": "single-use",
       "emailMessageId": "1a21ea7e71d3c9f6",
       "emailDate": "2026-11-27T20:17:29.000Z"
-    },
-    {
-      "merchant": "Walgreens",
-      "percentBack": 30,
-      "dollarBack": null,
-      "capAmount": null,
-      "wasPercent": 4,
-      "lastViewed": null,
-      "expiresAt": "2026-12-03T07:00:00.000Z",
-      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6cERmL3pXYmZPVGswaEc0ZDVIUG44TEJsR3BQM1lrU3dacXRCaktucStLSkxSQzhrTTN2OVBNTTBSRmN5WE5uTU0wM2hTRmlYcTYwZ0pvL3c0Zk1zREMyNlBieDFDUzBYRVlkbmhRPT0/runV3dl",
-      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=walgreens.com&fallback=true&opaque=true&height=180&type=cropped&width=180",
-      "source": "single-use",
-      "emailMessageId": "1a22979ff4b63c01",
-      "emailDate": "2026-11-29T22:43:10.000Z"
     },
     {
       "merchant": "Ekster",
@@ -200,6 +186,20 @@
       "emailDate": "2026-11-30T16:48:39.000Z"
     },
     {
+      "merchant": "PetCareRx",
+      "percentBack": 25,
+      "dollarBack": null,
+      "capAmount": null,
+      "wasPercent": 3,
+      "lastViewed": null,
+      "expiresAt": "2026-12-04T07:00:00.000Z",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6N2p2NVNxdENDSFRGZGU1VGVGWUVCNTVXZ1prK1IyOXkrdVhlK05ObFd6MTNVaUx3UHBMRVdLWG56YXMyQ3RmeG5SR3lhTUt5R1hhb3pjcjl0ZHl2OWhlc3Zzd0xIbDdBZExuT3FBPT0/runV3dl",
+      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=petcarerx.com&fallback=true&opaque=true&height=180&type=cropped&width=180",
+      "source": "single-use",
+      "emailMessageId": "1a22dc4e2563c274",
+      "emailDate": "2026-11-30T18:43:26.000Z"
+    },
+    {
       "merchant": "NARS Cosmetics",
       "percentBack": 25,
       "dollarBack": null,
@@ -268,20 +268,6 @@
       "source": "single-use",
       "emailMessageId": "1a21f7f36ab12218",
       "emailDate": "2026-11-28T00:12:40.000Z"
-    },
-    {
-      "merchant": "PetCareRx",
-      "percentBack": 20,
-      "dollarBack": null,
-      "capAmount": null,
-      "wasPercent": 3,
-      "lastViewed": null,
-      "expiresAt": "2026-12-01T07:00:00.000Z",
-      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6Uml3eWtQRkxjVXU3bzFlbisyUHZ6T0xYRERwYlVSTGFjZ0k0M0N0NldFT0pLb3MybzRJdmFwRVAxTXJsSmc2ckVkMXhVYVFkZFFRK0ZPMWFPeWRFVFlSeVpORWVGYlQwQUgzb3ZnPT0/runV3dl",
-      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=petcarerx.com&fallback=true&opaque=true&height=180&type=cropped&width=180",
-      "source": "single-use",
-      "emailMessageId": "1a21ded0769e259e",
-      "emailDate": "2026-11-27T16:53:22.000Z"
     },
     {
       "merchant": "Abt.com",
@@ -438,18 +424,32 @@
       "emailDate": "2026-11-27T16:53:22.000Z"
     },
     {
+      "merchant": "Tuft + Paw",
+      "percentBack": 14,
+      "dollarBack": null,
+      "capAmount": null,
+      "wasPercent": 3,
+      "lastViewed": null,
+      "expiresAt": "2026-12-04T07:00:00.000Z",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6YmpEc2RuWGpJRXlHSU0xbmYzUXZWL1JXY0JCeWJaWDJzcXF6ZUN3Y1BoSGZ1YUxXdVRuZURnRTlhbmdLS1ZRay9LaE5jYzVqaG14OVFRbmJnWlIxajI3MlNGM2QzKzdBQ1FUTWxRPT0/runV3dl",
+      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=tuftandpaw.com&fallback=true&opaque=true&height=180&type=cropped&width=180",
+      "source": "single-use",
+      "emailMessageId": "1a22dc4e2563c274",
+      "emailDate": "2026-11-30T18:43:26.000Z"
+    },
+    {
       "merchant": "Zesty Paws",
-      "percentBack": 15,
+      "percentBack": 14,
       "dollarBack": null,
       "capAmount": null,
       "wasPercent": 1,
       "lastViewed": null,
-      "expiresAt": "2026-12-01T07:00:00.000Z",
-      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6eWFRQVdEamtmZVJ2V2lwMEphdndXM1o4d0p5WUxaallWS1pXcmRzZFprbHBSbUtkU3lzWTJhMkErSXJpRFdWdVkyMzV2VXRDRmRqOUkwZ3RZUXN5WHFkTnBvd0lyMVRyZ0pDcXhBPT0/runV3dl",
+      "expiresAt": "2026-12-04T07:00:00.000Z",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6YjFsT2lQM2I5bEkyTU9mOHo4SnEzZ09MN0RmWk5FQ2JhMG4yMEVIWEpldWplNnZPUFhORzVERlpaK3RjblhUM004Rm8xOUZHL1p6VDZETGVPS0lxWTVGVmlKQnYzdmRTSHAreC9BPT0/runV3dl",
       "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=zestypaws.com&fallback=true&opaque=true&height=180&type=cropped&width=180",
       "source": "single-use",
-      "emailMessageId": "1a21ded0769e259e",
-      "emailDate": "2026-11-27T16:53:22.000Z"
+      "emailMessageId": "1a22dc4e2563c274",
+      "emailDate": "2026-11-30T18:43:26.000Z"
     },
     {
       "merchant": "ICEMULE Coolers",
@@ -520,6 +520,20 @@
       "source": "single-use",
       "emailMessageId": "1a21e6739d6f1bfa",
       "emailDate": "2026-11-27T19:06:50.000Z"
+    },
+    {
+      "merchant": "Walgreens",
+      "percentBack": 12,
+      "dollarBack": null,
+      "capAmount": null,
+      "wasPercent": 4,
+      "lastViewed": null,
+      "expiresAt": "2026-12-04T07:00:00.000Z",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6NWRuMU5jR3pRNG8wMXBvYkpHc3ZDb0R4KzhQL21SYnZETEVkOWtkaUZqYkQyVzl0Q0JFVmd3clNlcU9uV3I0OHA3RmhBOTMxcXpjUzgrK2YrMG90YmY3RDdXcVFMMXVCeFREd01BPT0/runV3dl",
+      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=walgreens.com&fallback=true&opaque=true&height=180&type=cropped&width=180",
+      "source": "single-use",
+      "emailMessageId": "1a22dc4e2563c274",
+      "emailDate": "2026-11-30T18:43:26.000Z"
     },
     {
       "merchant": "Viator, a Tripadvisor company",
@@ -746,20 +760,6 @@
       "emailDate": "2026-11-28T19:58:42.000Z"
     },
     {
-      "merchant": "Tuft + Paw",
-      "percentBack": 9,
-      "dollarBack": null,
-      "capAmount": null,
-      "wasPercent": 3,
-      "lastViewed": "November 7",
-      "expiresAt": "2026-12-02T07:00:00.000Z",
-      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6ckh0VHh2NnJJcmxzd05HUEp4Z2VLZkw5a0ZtZW9EdDVFVlhOUDViSmFub0JiMzFMbjJrN09teHh4ZjI3RW1DbDBhYkJlRXFVU0o1M01oRUdLbDBpb1JLOFJLWVB6RFZLZElkVU5BPT0/runV3dl",
-      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=tuftandpaw.com&width=500&fallback=true&type=cropped&opaque=true",
-      "source": "single-use",
-      "emailMessageId": "1a22377b014652f7",
-      "emailDate": "2026-11-28T18:42:55.000Z"
-    },
-    {
       "merchant": "Motel 6",
       "percentBack": 9,
       "dollarBack": null,
@@ -872,20 +872,6 @@
       "emailDate": "2026-11-28T16:26:04.000Z"
     },
     {
-      "merchant": "Lowe's",
-      "percentBack": 6,
-      "dollarBack": null,
-      "capAmount": null,
-      "wasPercent": null,
-      "lastViewed": null,
-      "expiresAt": "2026-12-01T07:00:00.000Z",
-      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6ZGh0elk0enhaQitkMDlULzlXRk50Y2ZkQ0pWK1JHSEFwckpleVNBWWtUT3dsME5EaFU1TE1acThyNXVMdjVrUEgyUDV1SHNQNjM5ZE05WkFuRkkxTDlYcGZ6L01QWnE2eThCVjZBPT0/runV3dl",
-      "logoUrl": "https://cdn.capitaloneshopping.com/wikibuy-assets/images/dynamic-assets/lowes.com/7474eece-4a6f-4c03-8762-b90b134f6cbd.gif",
-      "source": "todays-top",
-      "emailMessageId": "1a22d5bcbdd1f711",
-      "emailDate": "2026-11-30T16:48:39.000Z"
-    },
-    {
       "merchant": "Princess Cruises",
       "percentBack": 6,
       "dollarBack": null,
@@ -912,6 +898,20 @@
       "source": "single-use",
       "emailMessageId": "1a21f7f36ab12218",
       "emailDate": "2026-11-28T00:12:40.000Z"
+    },
+    {
+      "merchant": "Lowe's",
+      "percentBack": 5,
+      "dollarBack": null,
+      "capAmount": null,
+      "wasPercent": null,
+      "lastViewed": null,
+      "expiresAt": "2026-12-01T07:00:00.000Z",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6ZS83S0JsTmdXbDREWlBtenJ4c1p1cGtVRU1uVE9GYy9Ea3YxbGVDcGp6MHBJRU1vdVRqN0pWd2MyZ1pVOE13Nkp1U3NUUFlsbjZZeEYwaU5TMW9tbmlPN0dJVUt1S2poY2h0QjB3PT0/runV3dl",
+      "logoUrl": "https://cdn.capitaloneshopping.com/wikibuy-assets/images/dynamic-assets/lowes.com/7474eece-4a6f-4c03-8762-b90b134f6cbd.gif",
+      "source": "todays-top",
+      "emailMessageId": "1a22dc4e2563c274",
+      "emailDate": "2026-11-30T18:43:26.000Z"
     },
     {
       "merchant": "NETGEAR",
