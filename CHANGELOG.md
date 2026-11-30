@@ -13,6 +13,10 @@ Note: `ingest: refresh offers …` commits are automated — they only update `p
 
 ---
 
+## 2026-11-29 — Fix: stop re-downloading previously parsed offer emails
+**Files:** `ingestor/ingest.js`, `ingestor/message-cache.js`, `.github/workflows/ingest.yml`, `test/ingest.test.js`
+**What changed:** Search the known sender's last 10 days and reuse parsed offers by message ID across runs. Full body reads are spaced out and retry temporary failures with backoff. The encrypted cache stays outside the published site, and the run log shows Gmail calls and cache hits.
+
 ## 2026-11-08 — UI: remove the email-rate advisory from offer cards
 **Files:** `public/index.html`, `package.json`, `CHANGELOG.md`, `HANDOFF.md`
 **What changed:** Removed “Email rate — verify current rate” and its unused styling from every offer card. The card layout and the newest-email selection logic are unchanged.

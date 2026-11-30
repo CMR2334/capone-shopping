@@ -62,11 +62,13 @@ Gmail (a dedicated account)
 ```
 
 - **Frontend:** `public/index.html` — all HTML/CSS/JS in one file. Vanilla, no bundler.
-- **Ingestor:** Node, runs in CI. Reads 30 days of mail, parses, drops expired offers,
+- **Ingestor:** Node, runs in CI. Searches the sender's last 10 days of mail, fetches
+  only uncached message bodies, drops expired offers,
   then merges by merchant using the newest active email (ties use later expiry), and
   writes `public/offers.json`. Email rates are snapshots and Capital One may replace
   them before the stated expiry; the ingestor prefers the newest active email. Gmail
-  quota/service limits use bounded exponential retry instead of dropping messages.
+  quota/service limits use paced requests and bounded exponential retry. GitHub Actions
+  saves an encrypted cache of parsed results, and the run logs report Gmail reads and retries.
   The parser also supports Capital One's gift-card top-card layout, where the
   merchant ("Redeem $X [merchant] gift card") is separate from the percentage.
 - **Sync worker:** Cloudflare Worker + KV (`OFFERS_KV`, id `84ae9a9ba9c944b0848d4c976152ded5`).

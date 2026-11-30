@@ -27,12 +27,25 @@ jobs:
           node-version: '20'
           cache: 'npm'
       - run: npm ci
+      - name: Restore Gmail message cache
+        id: gmail-cache
+        uses: actions/cache/restore@v4
+        with:
+          path: .capone-cache/messages.enc
+          key: capone-gmail-v1-${{ hashFiles('ingestor/parser.js') }}-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: capone-gmail-v1-${{ hashFiles('ingestor/parser.js') }}-
       - name: Run ingestor
         env:
           GMAIL_CLIENT_ID: ${{ secrets.GMAIL_CLIENT_ID }}
           GMAIL_CLIENT_SECRET: ${{ secrets.GMAIL_CLIENT_SECRET }}
           GMAIL_REFRESH_TOKEN: ${{ secrets.GMAIL_REFRESH_TOKEN }}
         run: node ingestor/ingest.js
+      - name: Save Gmail message cache
+        if: ${{ !cancelled() && hashFiles('.capone-cache/messages.enc') != '' }}
+        uses: actions/cache/save@v4
+        with:
+          path: .capone-cache/messages.enc
+          key: ${{ steps.gmail-cache.outputs.cache-primary-key }}
       - name: Commit updated offers.json
         run: |
           if [[ -n $(git status --porcelain public/offers.json) ]]; then

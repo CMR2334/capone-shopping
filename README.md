@@ -19,7 +19,7 @@ Gmail inbox
                             └── sync-worker  (Cloudflare Worker, favorites/hidden state)
 ```
 
-1. GitHub Actions runs the ingestor on an hourly cron, parses the last 30 days of Capital One Shopping emails, and commits `public/offers.json` to `main` if anything changed.
+1. GitHub Actions runs the ingestor on an hourly cron, checks the last 10 days of Capital One Shopping emails, and commits `public/offers.json` to `main` if anything changed.
 2. The deploy job immediately publishes the `public/` folder to GitHub Pages.
 3. The PWA fetches `offers.json` on load and every 5 minutes, renders offer cards, and persists favorites/hidden via the Cloudflare sync worker.
 
@@ -127,16 +127,18 @@ If Google doesn't return a refresh token (happens when the app was previously au
 
 ```bash
 npm run ingest              # uses client_secret.json + token.json locally
-SAVE_RAW=1 npm run ingest   # also dumps raw HTML to ingestor/raw/ for debugging
+SAVE_RAW=1 npm run ingest   # re-fetches matching messages and saves raw HTML for local debugging
 ```
 
 Steps:
 1. Authenticates via refresh token (local files or env vars).
-2. Searches Gmail for emails from `hello@capitaloneshopping.com` within the last 30 days.
-3. Parses each email with `parser.js`.
+2. Searches Gmail for up to 100 emails from `hello@capitaloneshopping.com` within the last 10 days. In the November 2026 sample, about four emails arrived per day and offers lasted at most four days.
+3. Reuses encrypted parsed results for known message IDs. Fetches full HTML only when a message needs parsing. Paces request starts at least 1.25 seconds apart and backs off on Gmail quota and transient service errors.
 4. Filters out already-expired offers.
-5. Merges offers by merchant — keeps the highest active reward of the same type; ties use the later expiry, then the newer email. This lets a lower offer automatically reappear after a better one expires.
+5. Merges offers by merchant and keeps the newest active email's offer. A tie on email date uses the later expiry. An older offer can reappear if it remains active after a newer one expires.
 6. Writes `public/offers.json`.
+
+The workflow saves the encrypted message cache outside `public/`. It rebuilds within the normal request limits if GitHub evicts the cache, the Gmail refresh token changes, or `parser.js` changes. The `Gmail requests` log records matched emails, cache hits, attempted list/body reads, retries, and whether the search reached its limit.
 
 `offers.json` shape:
 ```json
@@ -226,7 +228,7 @@ Two jobs:
 
 **`ingest`**
 1. Checks out repo, installs Node 20 deps.
-2. Runs `node ingestor/ingest.js` with Gmail creds from repo secrets.
+2. Restores the encrypted cache, runs `node ingestor/ingest.js` with Gmail creds from repo secrets, and saves the cache for the next run.
 3. If `public/offers.json` changed: commits with message `ingest: refresh offers {timestamp} [skip ci]` and pushes.
 
 **`deploy`** (needs `ingest`)
