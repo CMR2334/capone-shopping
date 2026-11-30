@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-11-30T14:17:50.147Z",
-  "sourceCount": 39,
+  "lastUpdated": "2026-11-30T15:17:47.392Z",
+  "sourceCount": 40,
   "parseFailures": 0,
   "offers": [
     {
@@ -466,20 +466,6 @@
       "emailDate": "2026-11-28T19:58:42.000Z"
     },
     {
-      "merchant": "Lowe's",
-      "percentBack": 13.5,
-      "dollarBack": null,
-      "capAmount": null,
-      "wasPercent": 2,
-      "lastViewed": null,
-      "expiresAt": "2026-12-03T07:00:00.000Z",
-      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6THlUY3pJVGcvanFaa05Dd3hWVWg5THpxakxqM1g5ZUJzSGt2dzNNbHVwMVh6L0pkL3ZGT08vWk5pRjluTHlJNUgyUDUzVXhMR3dpQjVxVTBYajlVT1EyQVgvRmFQQ3Rpa3k0NTNnPT0/runV3dl",
-      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=lowes.com&fallback=true&opaque=true&height=180&type=cropped&width=180",
-      "source": "single-use",
-      "emailMessageId": "1a22979ff4b63c01",
-      "emailDate": "2026-11-29T22:43:10.000Z"
-    },
-    {
       "merchant": "QVC",
       "percentBack": 13,
       "dollarBack": null,
@@ -536,6 +522,20 @@
       "emailDate": "2026-11-27T19:06:50.000Z"
     },
     {
+      "merchant": "Viator, a Tripadvisor company",
+      "percentBack": 12,
+      "dollarBack": null,
+      "capAmount": null,
+      "wasPercent": null,
+      "lastViewed": null,
+      "expiresAt": "2026-12-04T07:00:00.000Z",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6NExxR0VDeXdnblRaRkdVelg3N2JxTUVvd2YvemZ1TFhtM3BBdEcyK3VBcDlHa21qSTRlMjNCdFJlNXc5eXJ3VXY0VGZUUW9palhXcFYvc2N1bGs3N3ZKUm9qbExQSHBlakVCa1BnPT0/runV3dl",
+      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=viator.com&width=500&fallback=true&type=cropped&opaque=true",
+      "source": "single-use",
+      "emailMessageId": "1a22cd3b5ef94b72",
+      "emailDate": "2026-11-30T14:20:01.000Z"
+    },
+    {
       "merchant": "Ace Hardware",
       "percentBack": 12,
       "dollarBack": null,
@@ -576,6 +576,20 @@
       "source": "single-use",
       "emailMessageId": "1a22377b014652f7",
       "emailDate": "2026-11-28T18:42:55.000Z"
+    },
+    {
+      "merchant": "Best Buy",
+      "percentBack": 11.5,
+      "dollarBack": null,
+      "capAmount": null,
+      "wasPercent": null,
+      "lastViewed": null,
+      "expiresAt": "2026-12-04T07:00:00.000Z",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6bHFYNTJWTTN4Umwra0VXWDdybEJBT0srblpyMWFiN1VSZllsRXVWU3BJTGFwdnlnSGpHRHhub3RaaTFTSXRtbjR4UTA3YmJhYTQxYjIzQlhzeVc2aXF0dE1JQTgrenVEd0xKV1BBPT0/runV3dl",
+      "logoUrl": "https://i.capitaloneshopping.com/570x236,logobestbuy.com,s1N_hCokzBjh8qQgFCU5SrRdg5gUK5yPOHHGdBfzFwvk/https://cdn.capitaloneshopping.com/wikibuy-assets/images/upload_content/1780690308435.png",
+      "source": "single-use",
+      "emailMessageId": "1a22cd3b5ef94b72",
+      "emailDate": "2026-11-30T14:20:01.000Z"
     },
     {
       "merchant": "Hobby Lobby",
@@ -620,18 +634,32 @@
       "emailDate": "2026-11-28T00:12:40.000Z"
     },
     {
-      "merchant": "Best Buy",
-      "percentBack": 10.5,
+      "merchant": "Lowe's",
+      "percentBack": 10,
       "dollarBack": null,
       "capAmount": null,
       "wasPercent": null,
       "lastViewed": null,
-      "expiresAt": "2026-12-03T07:00:00.000Z",
-      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6THJFSWlkV1hTYUVMN0d5Q09vQm5yUml1KzVCbFlYdW40V1Y2NDV1Y1pieExrSWsrVHZWaDZ2Y3ZzZmVRczZKTC9HOXRLdjVDcEhBYVorcmViSE1ScWlpUW0wRTVEU3NlTVpSMDZBPT0/runV3dl",
-      "logoUrl": "https://i.capitaloneshopping.com/570x236,logobestbuy.com,s1N_hCokzBjh8qQgFCU5SrRdg5gUK5yPOHHGdBfzFwvk/https://cdn.capitaloneshopping.com/wikibuy-assets/images/upload_content/1780690308435.png",
+      "expiresAt": "2026-12-01T07:00:00.000Z",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6emppK0hqOVREcWVPKytDbzdNMkg2R0FYNzIxMDJnMW40Nk51L2txMUhOQi95c2VnK05SQ3ZwSCtKQ3lSakVPMStxTDhWekkzb1NUYXltbXpvSElIWkJ0R2F0MCtvamQ4SVk5WWVnPT0/runV3dl",
+      "logoUrl": "https://cdn.capitaloneshopping.com/wikibuy-assets/images/dynamic-assets/lowes.com/7474eece-4a6f-4c03-8762-b90b134f6cbd.gif",
+      "source": "todays-top",
+      "emailMessageId": "1a22cd3b5ef94b72",
+      "emailDate": "2026-11-30T14:20:01.000Z"
+    },
+    {
+      "merchant": "Go City Pass",
+      "percentBack": 10,
+      "dollarBack": null,
+      "capAmount": null,
+      "wasPercent": null,
+      "lastViewed": null,
+      "expiresAt": "2026-12-04T07:00:00.000Z",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6UGJjcmhsRE8vRjRSZDVvNmRQTGU3bjA4QWFpcnJKZ2ovamxwazkxQ2J5S05JY0J4cjdyZUtteElQS1pWZXZEUHpRNjZZalNrTE5lZzY4M0JoWkNTTEp1MnVMTmRhUExJd1FITGpRPT0/runV3dl",
+      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=gocity.com&fallback=true&opaque=true&height=180&type=cropped&width=180",
       "source": "single-use",
-      "emailMessageId": "1a2281f724181180",
-      "emailDate": "2026-11-29T16:24:39.000Z"
+      "emailMessageId": "1a22cd3b5ef94b72",
+      "emailDate": "2026-11-30T14:20:01.000Z"
     },
     {
       "merchant": "ALPAKA",
@@ -646,20 +674,6 @@
       "source": "single-use",
       "emailMessageId": "1a2289628d4f6a64",
       "emailDate": "2026-11-29T18:34:18.000Z"
-    },
-    {
-      "merchant": "Go City Pass",
-      "percentBack": 10,
-      "dollarBack": null,
-      "capAmount": null,
-      "wasPercent": null,
-      "lastViewed": null,
-      "expiresAt": "2026-12-03T07:00:00.000Z",
-      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6ZHFRNmozNGhYeEI1Qm11SkkrcVlzZG93SUxjUitVOGZFQjUvNlFvaXZTWUpJY25kdnpqNHdZRzNONjZ6TVZHd3pWTnVZSndXYUdlNEJncGdFV08wTmNHZjQvZkFoOXNLTHJDL29nPT0/runV3dl",
-      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=gocity.com&fallback=true&opaque=true&height=180&type=cropped&width=180",
-      "source": "single-use",
-      "emailMessageId": "1a2281f724181180",
-      "emailDate": "2026-11-29T16:24:39.000Z"
     },
     {
       "merchant": "Beast Health",
@@ -856,6 +870,20 @@
       "source": "single-use",
       "emailMessageId": "1a222fa672fc15bc",
       "emailDate": "2026-11-28T16:26:04.000Z"
+    },
+    {
+      "merchant": "Princess Cruises",
+      "percentBack": 6,
+      "dollarBack": null,
+      "capAmount": null,
+      "wasPercent": 0.5,
+      "lastViewed": null,
+      "expiresAt": "2026-12-04T07:00:00.000Z",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6UStCZ0RqdTU3QysyOEFlL3ZqTE9HZFR4VWsxM0NoK0dDRHUrekc1dHZYeHAzYlZjV2ZvVmpzWkk4K2ZGUitkMEtRbzdNRExVRDFKalV4UmJSdnVONEF3UTJYRllxQlpkYVc4R3NRPT0/runV3dl",
+      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=princess.com&fallback=true&opaque=true&height=180&type=cropped&width=180",
+      "source": "single-use",
+      "emailMessageId": "1a22cd3b5ef94b72",
+      "emailDate": "2026-11-30T14:20:01.000Z"
     },
     {
       "merchant": "Yves Saint Laurent Beauty",
