@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-01T17:18:07.334Z",
-  "sourceCount": 39,
+  "lastUpdated": "2026-12-01T18:18:06.247Z",
+  "sourceCount": 40,
   "parseFailures": 0,
   "offers": [
     {
@@ -30,6 +30,20 @@
       "source": "single-use",
       "emailMessageId": "1a22377b014652f7",
       "emailDate": "2026-11-28T18:42:55.000Z"
+    },
+    {
+      "merchant": "Viator, a Tripadvisor company",
+      "percentBack": 40,
+      "dollarBack": null,
+      "capAmount": null,
+      "wasPercent": null,
+      "lastViewed": null,
+      "expiresAt": "2026-12-02T07:00:00.000Z",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6Y0dFWVFUcWo0dXdlclJjRmo4NjJjU1R0TC9PUmRkd3lIUlV1NVFqaWZ4R1NhTXdyb2RSem1YazVOWmk5YW53bC8vaCs0aGRrZlZzOUlqS004QVVMOWhWdzBLMW9tRFVtYmVkVnh3PT0/runV3dl",
+      "logoUrl": "https://cdn.capitaloneshopping.com/wikibuy-assets/images/dynamic-assets/viator.com/21b0b993-944b-45e9-8755-90818d364da5.gif",
+      "source": "todays-top",
+      "emailMessageId": "1a232b37d73c1ac8",
+      "emailDate": "2026-12-01T17:42:32.000Z"
     },
     {
       "merchant": "Walkee Paws",
@@ -102,20 +116,6 @@
       "emailDate": "2026-11-28T18:42:55.000Z"
     },
     {
-      "merchant": "eBay",
-      "percentBack": 29,
-      "dollarBack": null,
-      "capAmount": null,
-      "wasPercent": null,
-      "lastViewed": "November 5",
-      "expiresAt": "2026-12-04T07:00:00.000Z",
-      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6a3l0aGkrVE1MRXlEOFRIQ2I2dkozcTVScFpuNkZHSUJUZW9xR3FnZktoQThXZXllRVFsQTQ2SlluQXY1cWx4VnhQOThyNTM3R0JLdW5ZREduM0R6UGx6MW11OE1lUXlEOWZCQXp3PT0/runV3dl",
-      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=ebay.com&fallback=true&opaque=true&height=180&type=cropped&width=180",
-      "source": "single-use",
-      "emailMessageId": "1a22d5bcbdd1f711",
-      "emailDate": "2026-11-30T16:48:39.000Z"
-    },
-    {
       "merchant": "PetCareRx",
       "percentBack": 25,
       "dollarBack": null,
@@ -128,6 +128,20 @@
       "source": "single-use",
       "emailMessageId": "1a22dc4e2563c274",
       "emailDate": "2026-11-30T18:43:26.000Z"
+    },
+    {
+      "merchant": "eBay",
+      "percentBack": 21.5,
+      "dollarBack": null,
+      "capAmount": null,
+      "wasPercent": null,
+      "lastViewed": null,
+      "expiresAt": "2026-12-05T07:00:00.000Z",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6MHVzSndKeDJLc1J5WTRmVFBxNHEwQmdpaE1SSUQ1eVk4Zm9ham93K2g2b1FaSjlLYnh2N2JWVDlma0xNRVFTT2crK29aMzllaTY0KzJZanZHTGF2blhhTExqOWVzbmZlSWUrNXZRPT0/runV3dl",
+      "logoUrl": "https://i.capitaloneshopping.com/570x236,logoebay.com,s9hqlE92kxYZ4vocEqthLC7rXr00HtahjPFV8NKSvxJY/https://cdn.capitaloneshopping.com/wikibuy-assets/images/upload_content/e882b88834dcae5df780033b.jpeg",
+      "source": "single-use",
+      "emailMessageId": "1a232b37d73c1ac8",
+      "emailDate": "2026-12-01T17:42:32.000Z"
     },
     {
       "merchant": "X-Chair",
@@ -438,20 +452,6 @@
       "emailDate": "2026-11-30T18:43:26.000Z"
     },
     {
-      "merchant": "Viator, a Tripadvisor company",
-      "percentBack": 12,
-      "dollarBack": null,
-      "capAmount": null,
-      "wasPercent": null,
-      "lastViewed": null,
-      "expiresAt": "2026-12-04T07:00:00.000Z",
-      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6NExxR0VDeXdnblRaRkdVelg3N2JxTUVvd2YvemZ1TFhtM3BBdEcyK3VBcDlHa21qSTRlMjNCdFJlNXc5eXJ3VXY0VGZUUW9palhXcFYvc2N1bGs3N3ZKUm9qbExQSHBlakVCa1BnPT0/runV3dl",
-      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=viator.com&width=500&fallback=true&type=cropped&opaque=true",
-      "source": "single-use",
-      "emailMessageId": "1a22cd3b5ef94b72",
-      "emailDate": "2026-11-30T14:20:01.000Z"
-    },
-    {
       "merchant": "Ace Hardware",
       "percentBack": 12,
       "dollarBack": null,
@@ -520,6 +520,20 @@
       "source": "single-use",
       "emailMessageId": "1a2281f724181180",
       "emailDate": "2026-11-29T16:24:39.000Z"
+    },
+    {
+      "merchant": "Blue Apron",
+      "percentBack": 10,
+      "dollarBack": null,
+      "capAmount": null,
+      "wasPercent": 2,
+      "lastViewed": null,
+      "expiresAt": "2026-12-05T07:00:00.000Z",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6ZzlJcmtsYUtKaytlVTdXUjJNaEZFQlRPbFlsSFNNN3lEOUFLQXQ2emk0THFsOTB4V0d3ZGlXTmpKMlhBQTVQbWNVZ1RVemxQM3NiTFJhZVdxTnlaYVZqVCtLRmkwU0c5QllUakp3PT0/runV3dl",
+      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=blueapron.com&fallback=true&opaque=true&height=180&type=cropped&width=180",
+      "source": "single-use",
+      "emailMessageId": "1a232b37d73c1ac8",
+      "emailDate": "2026-12-01T17:42:32.000Z"
     },
     {
       "merchant": "LG Electronics",
@@ -710,12 +724,12 @@
       "capAmount": null,
       "wasPercent": null,
       "lastViewed": null,
-      "expiresAt": "2026-12-03T07:00:00.000Z",
-      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6bjVXcnBnWkcxcmV3US83d01tZ1R3SXVkcTFDTUp1L29xZlpTMGFrZ2Z1QWZORlNSVmx3RGV1a0svQU9zWWNVNjFvSnN4UWxSa1B0V0FHVEc3QlZRRmRkVE9keGFnSHl1TUdWWHl3PT0/runV3dl",
-      "logoUrl": "https://cdn.capitaloneshopping.com/wikibuy-assets/images/upload_content/e381bfad111fa54abc5110e9.jpeg",
+      "expiresAt": "2026-12-05T07:00:00.000Z",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6T3VwQ0t5OG9HWEZ3Yk8xbmNoM3NLZ3pISU9CL002Vk8rZXN4WDZIaHpvMFNLRzFsUjBjZmIxWG9CNDVaek9BMzg2T0R3UFR1UWp0Ync4ejFLS0pvYnpVZHhJUlh6YzdtSUpqZklnPT0/runV3dl",
+      "logoUrl": "https://cdn.capitaloneshopping.com/wikibuy-assets/images/upload_content/7e91414ea171d75fcddf833b.png",
       "source": "single-use",
-      "emailMessageId": "1a2281f724181180",
-      "emailDate": "2026-11-29T16:24:39.000Z"
+      "emailMessageId": "1a232b37d73c1ac8",
+      "emailDate": "2026-12-01T17:42:32.000Z"
     },
     {
       "merchant": "Holiday Inn",
@@ -814,6 +828,20 @@
       "source": "single-use",
       "emailMessageId": "1a22d5bcbdd1f711",
       "emailDate": "2026-11-30T16:48:39.000Z"
+    },
+    {
+      "merchant": "Uber Eats",
+      "percentBack": null,
+      "dollarBack": 50,
+      "capAmount": null,
+      "wasPercent": null,
+      "lastViewed": null,
+      "expiresAt": "2026-12-05T07:00:00.000Z",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6RllnNGZVd28raFFpZGN0VFc2ZEhPRER4Slh6NkRkTWdHQm01RXFRR1pRU2dLR0NPWDl2ZmNGZTR6bU5ZMkF1bDQ2RU5vVHBGejhGZWZNVU9raDhaTVlEZTN1YTBGcElpUm9DNEdRPT0/runV3dl",
+      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=ubereats.com&fallback=true&opaque=true&type=cropped&width=500",
+      "source": "single-use",
+      "emailMessageId": "1a232b37d73c1ac8",
+      "emailDate": "2026-12-01T17:42:32.000Z"
     }
   ],
   "upcomingReveals": []
