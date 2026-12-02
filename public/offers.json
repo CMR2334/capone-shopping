@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-02T20:18:17.043Z",
-  "sourceCount": 42,
+  "lastUpdated": "2026-12-02T21:18:14.216Z",
+  "sourceCount": 43,
   "parseFailures": 0,
   "offers": [
     {
@@ -11,11 +11,11 @@
       "wasPercent": null,
       "lastViewed": null,
       "expiresAt": "2026-12-03T07:00:00.000Z",
-      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6aVY0RUxQb0I4TlZ1SHJ6Und4Z2xKMWZsUmU3SUYzQzNhYkl4b0NoN3pjc1FCNlRkYkcrMWpJZUNFb3FDZ3NSN1duQjhVV3FrbkF0eGRxYjB2Q1pTdU5nL3Y5VWtQemFYMDNYRXZBPT0/runV3dl",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6N0N6ckFPMVJ0RnJqY3YwY2ZVM2VhbUswakRRNDV1VFZtb0tQSXJaSzUvT0hGU1JmcWJadnVKVnBoNk9MSWhQbTBTQ003d1lOL0dMKzUwY3orZEdmVkhXMzZUaGp4M2VGaXVySkpRPT0/runV3dl",
       "logoUrl": "https://cdn.capitaloneshopping.com/wikibuy-assets/images/dynamic-assets/skechers.com/28f9f52e-4c66-440d-b682-57d7cea2b588.gif",
       "source": "todays-top",
-      "emailMessageId": "1a238355cddd812f",
-      "emailDate": "2026-12-02T19:22:30.000Z"
+      "emailMessageId": "1a23882eef703f26",
+      "emailDate": "2026-12-02T20:47:14.000Z"
     },
     {
       "merchant": "HSN",
@@ -30,6 +30,20 @@
       "source": "single-use",
       "emailMessageId": "1a228eaa56ecff23",
       "emailDate": "2026-11-29T20:06:35.000Z"
+    },
+    {
+      "merchant": "Embark",
+      "percentBack": 30,
+      "dollarBack": null,
+      "capAmount": null,
+      "wasPercent": 3,
+      "lastViewed": null,
+      "expiresAt": "2026-12-06T07:00:00.000Z",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6bmFtZ285a1IwL0xuS3hrVDFZQjRDbGVPQWgvcGhDSDQ4bElsaVJsbENwd05lODZicGJva2E0cmNwSzNEZWs0ZDNYT1c4Zzd6cmw5VFY1cWFzazhwWWxiUzF1TXZFR0ZxcHNXRTBnPT0/runV3dl",
+      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=embarkvet.com&fallback=true&opaque=true&height=180&type=cropped&width=180",
+      "source": "single-use",
+      "emailMessageId": "1a23882eef703f26",
+      "emailDate": "2026-12-02T20:47:14.000Z"
     },
     {
       "merchant": "DoorDash",
@@ -172,6 +186,20 @@
       "emailDate": "2026-12-02T16:54:18.000Z"
     },
     {
+      "merchant": "PrettyLitter",
+      "percentBack": 15,
+      "dollarBack": null,
+      "capAmount": null,
+      "wasPercent": 4,
+      "lastViewed": null,
+      "expiresAt": "2026-12-06T07:00:00.000Z",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6U0N4azE5UTRocmZYT0YyMUIxVlVWUDg5cmNuRU90ZDZOYlZzVzQ1Yks0b2lrWGlWN2NVdlEvQWs0eUhxQ1ROVXNFa3kwOEx2U0FvWU4ydTZUVG84Sy9PRTlUWEVBdC9QdnBOMlFRPT0/runV3dl",
+      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=prettylitter.com&fallback=true&opaque=true&height=180&type=cropped&width=180",
+      "source": "single-use",
+      "emailMessageId": "1a23882eef703f26",
+      "emailDate": "2026-12-02T20:47:14.000Z"
+    },
+    {
       "merchant": "PetMeds",
       "percentBack": 15,
       "dollarBack": null,
@@ -242,20 +270,6 @@
       "emailDate": "2026-12-02T19:22:30.000Z"
     },
     {
-      "merchant": "Tuft + Paw",
-      "percentBack": 14,
-      "dollarBack": null,
-      "capAmount": null,
-      "wasPercent": 3,
-      "lastViewed": null,
-      "expiresAt": "2026-12-04T07:00:00.000Z",
-      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6YmpEc2RuWGpJRXlHSU0xbmYzUXZWL1JXY0JCeWJaWDJzcXF6ZUN3Y1BoSGZ1YUxXdVRuZURnRTlhbmdLS1ZRay9LaE5jYzVqaG14OVFRbmJnWlIxajI3MlNGM2QzKzdBQ1FUTWxRPT0/runV3dl",
-      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=tuftandpaw.com&fallback=true&opaque=true&height=180&type=cropped&width=180",
-      "source": "single-use",
-      "emailMessageId": "1a22dc4e2563c274",
-      "emailDate": "2026-11-30T18:43:26.000Z"
-    },
-    {
       "merchant": "Petlibro",
       "percentBack": 13.5,
       "dollarBack": null,
@@ -324,6 +338,34 @@
       "source": "single-use",
       "emailMessageId": "1a2289628d4f6a64",
       "emailDate": "2026-11-29T18:34:18.000Z"
+    },
+    {
+      "merchant": "The Honest Kitchen",
+      "percentBack": 12,
+      "dollarBack": null,
+      "capAmount": null,
+      "wasPercent": 3,
+      "lastViewed": null,
+      "expiresAt": "2026-12-06T07:00:00.000Z",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6b3FNZHBQMncvVWNQbnVxWjNwVjBHQzNjb055aTJVb1RRZDYyZURkd2oyTlEzMXBiVWsrNkJVbktCaGMxZ3piNHR5T3ZVUUM2aHpJaVZDanl4WDNnMlZqMjVzZDYwOFNOT2N4RE5RPT0/runV3dl",
+      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=thehonestkitchen.com&fallback=true&opaque=true&height=180&type=cropped&width=180",
+      "source": "single-use",
+      "emailMessageId": "1a23882eef703f26",
+      "emailDate": "2026-12-02T20:47:14.000Z"
+    },
+    {
+      "merchant": "Fable Pets",
+      "percentBack": 12,
+      "dollarBack": null,
+      "capAmount": null,
+      "wasPercent": 0.5,
+      "lastViewed": null,
+      "expiresAt": "2026-12-06T07:00:00.000Z",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6eXQzVi9yWlVScFVtL3l2UmJrN0tqVTNjbC8xd0M1WkdHWERzbDh5NjRMS1k5L3haRjZXVjNzQVFPTXJldHRFaVhlNzd1dTNXLzJJNUJTZFRrWWdjZGVLTjJuQ3RQSkpjNXJYTERnPT0/runV3dl",
+      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=fablepets.com&fallback=true&opaque=true&height=180&type=cropped&width=180",
+      "source": "single-use",
+      "emailMessageId": "1a23882eef703f26",
+      "emailDate": "2026-12-02T20:47:14.000Z"
     },
     {
       "merchant": "Viator, a Tripadvisor company",
@@ -550,6 +592,20 @@
       "emailDate": "2026-11-29T16:24:39.000Z"
     },
     {
+      "merchant": "Spot & Tango",
+      "percentBack": 7.5,
+      "dollarBack": null,
+      "capAmount": null,
+      "wasPercent": 1,
+      "lastViewed": null,
+      "expiresAt": "2026-12-06T07:00:00.000Z",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6c1N5OUV1TVFlMWdlNktPQjJFOE4xSzlmYlZQalhaTVVnblI1bEZlMlJUbFJ1Q1l2L1FBcXlIQVBzVXprM3U2VDM4cmdmMTdNaWp5WnZmSHZiWTBGd0U5Z1Voa0pMeEFjTENBUHR3PT0/runV3dl",
+      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=spotandtango.com&fallback=true&opaque=true&height=180&type=cropped&width=180",
+      "source": "single-use",
+      "emailMessageId": "1a23882eef703f26",
+      "emailDate": "2026-12-02T20:47:14.000Z"
+    },
+    {
       "merchant": "Office Depot",
       "percentBack": 7.5,
       "dollarBack": null,
@@ -576,6 +632,20 @@
       "source": "single-use",
       "emailMessageId": "1a22979ff4b63c01",
       "emailDate": "2026-11-29T22:43:10.000Z"
+    },
+    {
+      "merchant": "Tuft + Paw",
+      "percentBack": 7,
+      "dollarBack": null,
+      "capAmount": null,
+      "wasPercent": 3,
+      "lastViewed": "November 7",
+      "expiresAt": "2026-12-06T07:00:00.000Z",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6VXcwQm0zdnBVdnUxd1lJZEkvRHk3aGZpVzN5NVMxaC83Nk5oQVZmZGxVZUIzT0FZRVRJWVhhc1RIeVBTalMvMGdEV2FVanorR0k3bXE5UU05bncxK3U4OC9vMHg2Sy9iQUE2VVlRPT0/runV3dl",
+      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=tuftandpaw.com&width=500&fallback=true&type=cropped&opaque=true",
+      "source": "single-use",
+      "emailMessageId": "1a23882eef703f26",
+      "emailDate": "2026-12-02T20:47:14.000Z"
     },
     {
       "merchant": "Klook",
