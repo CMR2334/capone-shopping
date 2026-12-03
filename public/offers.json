@@ -1,8 +1,50 @@
 {
-  "lastUpdated": "2026-12-03T09:18:11.988Z",
-  "sourceCount": 42,
+  "lastUpdated": "2026-12-03T10:18:10.050Z",
+  "sourceCount": 43,
   "parseFailures": 0,
   "offers": [
+    {
+      "merchant": "Abt.com",
+      "percentBack": 36,
+      "dollarBack": null,
+      "capAmount": null,
+      "wasPercent": null,
+      "lastViewed": null,
+      "expiresAt": "2026-12-07T07:00:00.000Z",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6ZGFFbExLZWhHUjdIT0xJVkE4ck02RXFqZ2d3WEZTQ0pkbVptTWZjQzExSm9aMTBaUWhaQUt2akFpUGtkTE10VWMvVHZIc1J6RFU5SDM1K1EzajYzSm9hZm54U0lWNkJEUzBlcFd3PT0/runV3dl",
+      "logoUrl": "https://i.capitaloneshopping.com/570x236,logoabt.com,sHzHyfqBR4fn6TuIgrGhm-ygkd3CB8xQ-1tI7A7FMMHs/https://cdn.capitaloneshopping.com/wikibuy-assets/images/upload_content/23432139dfede2468da71557.jpeg",
+      "source": "single-use",
+      "emailMessageId": "1a23b5ec6e1f4fd6",
+      "emailDate": "2026-12-03T10:06:36.000Z"
+    },
+    {
+      "merchant": "Viator, a Tripadvisor company",
+      "percentBack": 30,
+      "dollarBack": null,
+      "capAmount": null,
+      "wasPercent": 4,
+      "lastViewed": "December 1",
+      "expiresAt": "2026-12-07T07:00:00.000Z",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6U0k4M3NnZGdUZnRSVFJKbUx0VkRJSmtQZXFRandYbk03dEh2UGo5VWFuSXN5OXowVVM4bkFCTVBDajFTWXY0bVlrWVZ2OXdEcUVzeXRNV3lDN0dBZDdUM2tOTExMZFJhQ1JZQWJBPT0/runV3dl",
+      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=viator.com&fallback=true&opaque=true&height=180&type=cropped&width=180",
+      "source": "single-use",
+      "emailMessageId": "1a23b5ec6e1f4fd6",
+      "emailDate": "2026-12-03T10:06:36.000Z"
+    },
+    {
+      "merchant": "Sam's Club",
+      "percentBack": 30,
+      "dollarBack": null,
+      "capAmount": null,
+      "wasPercent": null,
+      "lastViewed": null,
+      "expiresAt": "2026-12-04T07:00:00.000Z",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6ZGdaQTQ3Zlc2bmE1am91NmxUVVVUU1dTUitwaVkvTjJkN3R5T3VwRk5hekZCWlN4SSs1U1hrYjgybElMWEF5V0ZPN0YzdUR3V1lTeitKTjZTMTFpN2hIalBnTzFTRnJvdndrSlRBPT0/runV3dl",
+      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=samsclub.com&width=300",
+      "source": "todays-top",
+      "emailMessageId": "1a23b5ec6e1f4fd6",
+      "emailDate": "2026-12-03T10:06:36.000Z"
+    },
     {
       "merchant": "Embark",
       "percentBack": 30,
@@ -74,6 +116,20 @@
       "emailDate": "2026-12-02T16:54:18.000Z"
     },
     {
+      "merchant": "Big Bus Tours",
+      "percentBack": 20,
+      "dollarBack": null,
+      "capAmount": null,
+      "wasPercent": 2,
+      "lastViewed": null,
+      "expiresAt": "2026-12-07T07:00:00.000Z",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6N1NrWW1TbUg4SnJMd1ppQmp2b3FXR1BFVStSeWV4Z2xxZGY2MGVTR0kreUJ1WjFlK2p6bmlYaVpEcHl0ZFhramJDZ2J6UVlZR1hDQlVUQk9wTGEvTExraXU2NXRtaDdCWTFFZmVBPT0/runV3dl",
+      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=bigbustours.com&fallback=true&opaque=true&height=180&type=cropped&width=180",
+      "source": "single-use",
+      "emailMessageId": "1a23b5ec6e1f4fd6",
+      "emailDate": "2026-12-03T10:06:36.000Z"
+    },
+    {
       "merchant": "X-Chair",
       "percentBack": 20,
       "dollarBack": null,
@@ -100,20 +156,6 @@
       "source": "single-use",
       "emailMessageId": "1a22e5c2eefa18fe",
       "emailDate": "2026-11-30T21:28:42.000Z"
-    },
-    {
-      "merchant": "Abt.com",
-      "percentBack": 18,
-      "dollarBack": null,
-      "capAmount": null,
-      "wasPercent": null,
-      "lastViewed": null,
-      "expiresAt": "2026-12-06T07:00:00.000Z",
-      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6N2IxaWJzMnNXUGhnbmdNQVBaczJOeTRicG5CNFhPQ1pWMDErOVkvbWNremwxOTFYRzFjalZwWUVQWUs5amt3WnZwYXBVRHh2d3ErZTBJTjAvRXcvbVpBWTRGOXU0N3MwdDhqWjV3PT0/runV3dl",
-      "logoUrl": "https://i.capitaloneshopping.com/570x236,logoabt.com,s0fiyUBJeH4IpwF6YCOsFQ4ml3Ki9YrpK4LNNt1tdtNg/https://cdn.capitaloneshopping.com/wikibuy-assets/images/upload_content/b00d920c014e0f3fc79ccd84.jpeg",
-      "source": "single-use",
-      "emailMessageId": "1a237adae0556a0f",
-      "emailDate": "2026-12-02T16:54:18.000Z"
     },
     {
       "merchant": "PrettyLitter",
@@ -172,6 +214,20 @@
       "emailDate": "2026-11-30T21:28:42.000Z"
     },
     {
+      "merchant": "CityPASS",
+      "percentBack": 13,
+      "dollarBack": null,
+      "capAmount": null,
+      "wasPercent": null,
+      "lastViewed": null,
+      "expiresAt": "2026-12-07T07:00:00.000Z",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6MzhHd0xxVk83RnZWT3B0T0RocGF4U2xXWTZXK2VtdHFHbk5NUXdOMUUwVmdsYk9NWVM0ZEYza2JCTDE1VWZwQ3EzTWtrMCs2OWlOc2s5ZlpRYnRtcEQrS0tBNTltR2g2ZkJGcWZnPT0/runV3dl",
+      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=citypass.com&fallback=true&opaque=true&height=180&type=cropped&width=180",
+      "source": "single-use",
+      "emailMessageId": "1a23b5ec6e1f4fd6",
+      "emailDate": "2026-12-03T10:06:36.000Z"
+    },
+    {
       "merchant": "PetSmart",
       "percentBack": 13,
       "dollarBack": null,
@@ -212,20 +268,6 @@
       "source": "single-use",
       "emailMessageId": "1a23882eef703f26",
       "emailDate": "2026-12-02T20:47:14.000Z"
-    },
-    {
-      "merchant": "Viator, a Tripadvisor company",
-      "percentBack": 12,
-      "dollarBack": null,
-      "capAmount": null,
-      "wasPercent": 4,
-      "lastViewed": "December 1",
-      "expiresAt": "2026-12-06T07:00:00.000Z",
-      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6Z284SEJsL3JIZXBxbXR6a2ptRHdDbzJTWTh4L3lLeCtpQ21WYTEvcVV6VHU3NDFVdEZqSXloQVFkZllaS1NqTVE5emJiYnhCVUVKYW45b08ycUJaMnpRYllVRXNQa0ZzOGh1YkJnPT0/runV3dl",
-      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=viator.com&fallback=true&opaque=true&height=180&type=cropped&width=180",
-      "source": "single-use",
-      "emailMessageId": "1a237adae0556a0f",
-      "emailDate": "2026-12-02T16:54:18.000Z"
     },
     {
       "merchant": "Zesty Paws",
@@ -313,17 +355,17 @@
     },
     {
       "merchant": "Go City Pass",
-      "percentBack": 10,
+      "percentBack": 9,
       "dollarBack": null,
       "capAmount": null,
       "wasPercent": null,
       "lastViewed": null,
-      "expiresAt": "2026-12-04T07:00:00.000Z",
-      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6UGJjcmhsRE8vRjRSZDVvNmRQTGU3bjA4QWFpcnJKZ2ovamxwazkxQ2J5S05JY0J4cjdyZUtteElQS1pWZXZEUHpRNjZZalNrTE5lZzY4M0JoWkNTTEp1MnVMTmRhUExJd1FITGpRPT0/runV3dl",
+      "expiresAt": "2026-12-07T07:00:00.000Z",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6U1U0RmFYY25qMDl2RmtFV3MxNitnaDl4bmlyZm5KdDM0RlNCdzJMSnFRU0xFT3ZtRWpXb3hLUFZyUmZSbGRwZ3FhSlRES2hya1d1Z2ZZOElRQjVhaG5Xd0l6TDR3cjE2c003eEVBPT0/runV3dl",
       "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=gocity.com&fallback=true&opaque=true&height=180&type=cropped&width=180",
       "source": "single-use",
-      "emailMessageId": "1a22cd3b5ef94b72",
-      "emailDate": "2026-11-30T14:20:01.000Z"
+      "emailMessageId": "1a23b5ec6e1f4fd6",
+      "emailDate": "2026-12-03T10:06:36.000Z"
     },
     {
       "merchant": "DICK'S Sporting Goods",
@@ -338,6 +380,20 @@
       "source": "single-use",
       "emailMessageId": "1a2336a023210b5b",
       "emailDate": "2026-12-01T21:01:54.000Z"
+    },
+    {
+      "merchant": "Polynesian Cultural Center",
+      "percentBack": 8,
+      "dollarBack": null,
+      "capAmount": null,
+      "wasPercent": 0.5,
+      "lastViewed": null,
+      "expiresAt": "2026-12-07T07:00:00.000Z",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6dURvblAwRHloT3VWY0hKSEVBZ3BicXBIN0tOVElldUNVc1NUS0ZmY0JvREdzcVArUzcra1JmNjBFNkNKTTdkUGxtMTRuVGJsMERUMDNUemtTb2hzSGM1d0gzbXBFMFpVUWwzdzlRPT0/runV3dl",
+      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=polynesia.com&fallback=true&opaque=true&height=180&type=cropped&width=180",
+      "source": "single-use",
+      "emailMessageId": "1a23b5ec6e1f4fd6",
+      "emailDate": "2026-12-03T10:06:36.000Z"
     },
     {
       "merchant": "Spot & Tango",
@@ -368,6 +424,20 @@
       "emailDate": "2026-11-30T16:48:39.000Z"
     },
     {
+      "merchant": "Klook",
+      "percentBack": 7,
+      "dollarBack": null,
+      "capAmount": null,
+      "wasPercent": null,
+      "lastViewed": null,
+      "expiresAt": "2026-12-07T07:00:00.000Z",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6TGdCVmZqY1VFT3NVWWEyYllDQTdDQ25SNlZtbVY5cUY0TlhhUmN4eGdGUzA4bjhONmtBQ1pEYXNCOWI4aDhwbFNiSjVCbE1MWTJyeUZFbXpuc0VJRG96K0dmejdUWTFTYnZEdFpBPT0/runV3dl",
+      "logoUrl": "https://cdn.capitaloneshopping.com/wikibuy-assets/images/upload_content/7e91414ea171d75fcddf833b.png",
+      "source": "single-use",
+      "emailMessageId": "1a23b5ec6e1f4fd6",
+      "emailDate": "2026-12-03T10:06:36.000Z"
+    },
+    {
       "merchant": "Tuft + Paw",
       "percentBack": 7,
       "dollarBack": null,
@@ -380,20 +450,6 @@
       "source": "single-use",
       "emailMessageId": "1a23882eef703f26",
       "emailDate": "2026-12-02T20:47:14.000Z"
-    },
-    {
-      "merchant": "Klook",
-      "percentBack": 7,
-      "dollarBack": null,
-      "capAmount": null,
-      "wasPercent": null,
-      "lastViewed": null,
-      "expiresAt": "2026-12-05T07:00:00.000Z",
-      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6T3VwQ0t5OG9HWEZ3Yk8xbmNoM3NLZ3pISU9CL002Vk8rZXN4WDZIaHpvMFNLRzFsUjBjZmIxWG9CNDVaek9BMzg2T0R3UFR1UWp0Ync4ejFLS0pvYnpVZHhJUlh6YzdtSUpqZklnPT0/runV3dl",
-      "logoUrl": "https://cdn.capitaloneshopping.com/wikibuy-assets/images/upload_content/7e91414ea171d75fcddf833b.png",
-      "source": "single-use",
-      "emailMessageId": "1a232b37d73c1ac8",
-      "emailDate": "2026-12-01T17:42:32.000Z"
     },
     {
       "merchant": "Best Buy",
@@ -450,20 +506,6 @@
       "source": "single-use",
       "emailMessageId": "1a22cd3b5ef94b72",
       "emailDate": "2026-11-30T14:20:01.000Z"
-    },
-    {
-      "merchant": "Sam's Club",
-      "percentBack": 4.5,
-      "dollarBack": null,
-      "capAmount": null,
-      "wasPercent": null,
-      "lastViewed": null,
-      "expiresAt": "2026-12-06T07:00:00.000Z",
-      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6S3FHcmg5Q2NJTDBpcFNhZ1NpZExlZ1pOUmtQNmVjcUlibldZU1lJRVdhdS9OaVQ2SGlqVEJ0RDl1U2NtdXJBbitNdk9YYjJWTHZKdk9KbGFMMWt1TVdrckl0dE85Vng4dURUaW5nPT0/runV3dl",
-      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=samsclub.com&fallback=true&opaque=true&height=180&type=cropped&width=180",
-      "source": "single-use",
-      "emailMessageId": "1a238355cddd812f",
-      "emailDate": "2026-12-02T19:22:30.000Z"
     },
     {
       "merchant": "The Home Depot",
