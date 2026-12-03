@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-03T11:18:13.016Z",
-  "sourceCount": 43,
+  "lastUpdated": "2026-12-03T12:18:12.285Z",
+  "sourceCount": 44,
   "parseFailures": 0,
   "offers": [
     {
@@ -18,6 +18,34 @@
       "emailDate": "2026-12-03T10:06:36.000Z"
     },
     {
+      "merchant": "Sam's Club",
+      "percentBack": 30,
+      "dollarBack": null,
+      "capAmount": null,
+      "wasPercent": null,
+      "lastViewed": null,
+      "expiresAt": "2026-12-04T07:00:00.000Z",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6TUFiRTM1aWpSYmxaU08ySDhFbFpaNnJqUkVSNzlMNVVqMndrdUt5QWVGZWNxbzRWWUYrWDRvQXVHWVJHVTF6c0NnMHk0R0Y1VUN5OEFmV0kwOVNhMzdXVTZvTDhseEZ5NHkwT0p3PT0/runV3dl",
+      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=samsclub.com&width=300",
+      "source": "todays-top",
+      "emailMessageId": "1a23bbe99050703f",
+      "emailDate": "2026-12-03T11:51:15.000Z"
+    },
+    {
+      "merchant": "Ekster",
+      "percentBack": 30,
+      "dollarBack": null,
+      "capAmount": null,
+      "wasPercent": 4,
+      "lastViewed": null,
+      "expiresAt": "2026-12-07T07:00:00.000Z",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6WXEzV0ZoeFMzbmpWYXcya3REVFlmMG1kSjZlU0lTdHNCMUphNWkrVEhna2IrS2FvUytCUmtVSzJnR1NzY2VVZ0xwRUtFbDdjeTgwRWt5NEJudTQwd2dlOXhndFM1WndTa0srRVNBPT0/runV3dl",
+      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=ekster.com&fallback=true&opaque=true&height=180&type=cropped&width=180",
+      "source": "single-use",
+      "emailMessageId": "1a23bbe99050703f",
+      "emailDate": "2026-12-03T11:51:15.000Z"
+    },
+    {
       "merchant": "Viator, a Tripadvisor company",
       "percentBack": 30,
       "dollarBack": null,
@@ -28,20 +56,6 @@
       "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6U0k4M3NnZGdUZnRSVFJKbUx0VkRJSmtQZXFRandYbk03dEh2UGo5VWFuSXN5OXowVVM4bkFCTVBDajFTWXY0bVlrWVZ2OXdEcUVzeXRNV3lDN0dBZDdUM2tOTExMZFJhQ1JZQWJBPT0/runV3dl",
       "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=viator.com&fallback=true&opaque=true&height=180&type=cropped&width=180",
       "source": "single-use",
-      "emailMessageId": "1a23b5ec6e1f4fd6",
-      "emailDate": "2026-12-03T10:06:36.000Z"
-    },
-    {
-      "merchant": "Sam's Club",
-      "percentBack": 30,
-      "dollarBack": null,
-      "capAmount": null,
-      "wasPercent": null,
-      "lastViewed": null,
-      "expiresAt": "2026-12-04T07:00:00.000Z",
-      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6ZGdaQTQ3Zlc2bmE1am91NmxUVVVUU1dTUitwaVkvTjJkN3R5T3VwRk5hekZCWlN4SSs1U1hrYjgybElMWEF5V0ZPN0YzdUR3V1lTeitKTjZTMTFpN2hIalBnTzFTRnJvdndrSlRBPT0/runV3dl",
-      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=samsclub.com&width=300",
-      "source": "todays-top",
       "emailMessageId": "1a23b5ec6e1f4fd6",
       "emailDate": "2026-12-03T10:06:36.000Z"
     },
@@ -114,6 +128,34 @@
       "source": "single-use",
       "emailMessageId": "1a237adae0556a0f",
       "emailDate": "2026-12-02T16:54:18.000Z"
+    },
+    {
+      "merchant": "Bellroy",
+      "percentBack": 20,
+      "dollarBack": null,
+      "capAmount": null,
+      "wasPercent": 3,
+      "lastViewed": "November 7",
+      "expiresAt": "2026-12-07T07:00:00.000Z",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6K0s0QWxQdGsxRFhDVnlNc1FaVlZvU1h0N2pyLzlzZ2NncFc1RFRoVWVTQnJJV1JvbEdxNTFnQjJLT2NTcXBKNmZJcVNmbnh0NlA0aDlyOXNCckhqdmdwZ1NSRGZ0WmoxZVBtVlF3PT0/runV3dl",
+      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=bellroy.com&width=500&fallback=true&type=cropped&opaque=true",
+      "source": "single-use",
+      "emailMessageId": "1a23bbe99050703f",
+      "emailDate": "2026-12-03T11:51:15.000Z"
+    },
+    {
+      "merchant": "Mous",
+      "percentBack": 20,
+      "dollarBack": null,
+      "capAmount": null,
+      "wasPercent": 2,
+      "lastViewed": null,
+      "expiresAt": "2026-12-07T07:00:00.000Z",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6MjRnemF5YVZYT2RGK1BEcHBESTVUMlFiT2x6bmE2ZlgrdFZBVnU2UVpVUzdDK3E3bUt0aENhNU1Ca1R2Vm5iRW4wUnFZRlR6Q2VOZUh5KzNRSmZTTnRrdUdFTjVwbXEzRG1JOVV3PT0/runV3dl",
+      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=mous.co&fallback=true&opaque=true&height=180&type=cropped&width=180",
+      "source": "single-use",
+      "emailMessageId": "1a23bbe99050703f",
+      "emailDate": "2026-12-03T11:51:15.000Z"
     },
     {
       "merchant": "Big Bus Tours",
@@ -242,6 +284,20 @@
       "emailDate": "2026-12-01T19:10:17.000Z"
     },
     {
+      "merchant": "Amazfit",
+      "percentBack": 12.5,
+      "dollarBack": null,
+      "capAmount": null,
+      "wasPercent": null,
+      "lastViewed": null,
+      "expiresAt": "2026-12-07T07:00:00.000Z",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6UGVTTlNmWmwzeUlZN3JSc25CK2tiZzdVQXp3NWpsS1RmMXdMZjBkMlJKbFgvT3gwUVBGYThZcXFFUE85cHQ1L3JoZ0l5TjhFcks0OXJpeC9KeEVZL0dYdlFVanBZMktLV2lCd1B3PT0/runV3dl",
+      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=us.amazfit.com&fallback=true&opaque=true&height=180&type=cropped&width=180",
+      "source": "single-use",
+      "emailMessageId": "1a23bbe99050703f",
+      "emailDate": "2026-12-03T11:51:15.000Z"
+    },
+    {
       "merchant": "The Honest Kitchen",
       "percentBack": 12,
       "dollarBack": null,
@@ -312,6 +368,20 @@
       "emailDate": "2026-11-30T18:43:26.000Z"
     },
     {
+      "merchant": "Twelve South",
+      "percentBack": 11,
+      "dollarBack": null,
+      "capAmount": null,
+      "wasPercent": 2,
+      "lastViewed": null,
+      "expiresAt": "2026-12-07T07:00:00.000Z",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6dmZoQUxKZlk4YjJIUk94aTdVcXVtK1RNY0FRUFFCeHQwMWxLMGk0UFQzeGpaU0YwallyTFQ4UzFpV3B3QkVJTDBEeFVMZHJ0bHcybnk5RmZ3MWl1UWxtd3paWW1EbkREeENCeGF3PT0/runV3dl",
+      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=twelvesouth.com&fallback=true&opaque=true&height=180&type=cropped&width=180",
+      "source": "single-use",
+      "emailMessageId": "1a23bbe99050703f",
+      "emailDate": "2026-12-03T11:51:15.000Z"
+    },
+    {
       "merchant": "GetYourGuide",
       "percentBack": 10.5,
       "dollarBack": null,
@@ -324,6 +394,20 @@
       "source": "single-use",
       "emailMessageId": "1a234252423fc480",
       "emailDate": "2026-12-02T00:26:18.000Z"
+    },
+    {
+      "merchant": "NOMAD Goods",
+      "percentBack": 10,
+      "dollarBack": null,
+      "capAmount": null,
+      "wasPercent": 1,
+      "lastViewed": null,
+      "expiresAt": "2026-12-07T07:00:00.000Z",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6ellmeFc1WTVqZzErYmlWL3JOaDh3VlZnUHlQcm9wTHErMk02WXYzL0FQNFNkRDVxb3lDNlU1YkpIZ0JibjBndnJtZjRHUUI0NWFxdEU4N0NFYlM5OFlFNUNobktBNFJPS04yNm1nPT0/runV3dl",
+      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=nomadgoods.com&fallback=true&opaque=true&height=180&type=cropped&width=180",
+      "source": "single-use",
+      "emailMessageId": "1a23bbe99050703f",
+      "emailDate": "2026-12-03T11:51:15.000Z"
     },
     {
       "merchant": "LG Electronics",
@@ -520,6 +604,20 @@
       "source": "single-use",
       "emailMessageId": "1a238355cddd812f",
       "emailDate": "2026-12-02T19:22:30.000Z"
+    },
+    {
+      "merchant": "Walmart",
+      "percentBack": 2.5,
+      "dollarBack": null,
+      "capAmount": null,
+      "wasPercent": null,
+      "lastViewed": null,
+      "expiresAt": "2026-12-07T07:00:00.000Z",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6YnVma3A3ZVpSMVZTUnZ3RkJna1kxdVhoVU9GRjV6aW1ibkVTWWVWVFRQeFhPNmJzNWVYdlJXb1dlQk0remUvMm5LU2NYMllybWtvTVlUaE9aUUhtejh5bzIxdE1jdkhkbHpHNXFRPT0/runV3dl",
+      "logoUrl": "https://i.capitaloneshopping.com/570x236,logowalmart.com,sT7V90YFWo75uxxUGL3zqCTAWlEWiIM6cvN8F8DG6uHQ/https://cdn.capitaloneshopping.com/wikibuy-assets/images/upload_content/1793908785622.png",
+      "source": "single-use",
+      "emailMessageId": "1a23bbe99050703f",
+      "emailDate": "2026-12-03T11:51:15.000Z"
     },
     {
       "merchant": "Target",
