@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-03T20:17:51.025Z",
+  "lastUpdated": "2026-12-03T21:17:53.350Z",
   "sourceCount": 42,
   "parseFailures": 0,
   "offers": [
@@ -25,11 +25,11 @@
       "wasPercent": null,
       "lastViewed": null,
       "expiresAt": "2026-12-04T07:00:00.000Z",
-      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6ZktVMDRFTHJlRU9VRjZ4Ly9KZWNyTHhlNXZSMDU2bGNrLytLQkpWUTJReEFZNFc1ZkErR3Q1V1BhcHRId2RBaWxNYjAveCtaR2pETS93RUl3QU9uTXBicTNjaWJnZkVIQ2kvdEVBPT0/runV3dl",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6SUh0WkRrZXlpTnV4VHUwa3RSYzRUTEpoblFVcmxUd0hFSGtSZ3pNQ3Z6YUNmUXREa0thcTlPS2QrTTl2Z0xyaVhzWjlRTDJQM2g2TUsxeXBBV050Qy9IaTJrZk1tNS9XVmhGU25RPT0/runV3dl",
       "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=samsclub.com&width=300",
       "source": "todays-top",
-      "emailMessageId": "1a23d6696d7bdd5a",
-      "emailDate": "2026-12-03T19:34:22.000Z"
+      "emailMessageId": "1a23daca7206428a",
+      "emailDate": "2026-12-03T20:50:54.000Z"
     },
     {
       "merchant": "Cafe Britt",
@@ -240,6 +240,20 @@
       "source": "single-use",
       "emailMessageId": "1a22e5c2eefa18fe",
       "emailDate": "2026-11-30T21:28:42.000Z"
+    },
+    {
+      "merchant": "Skechers",
+      "percentBack": 16,
+      "dollarBack": null,
+      "capAmount": null,
+      "wasPercent": 6,
+      "lastViewed": null,
+      "expiresAt": "2026-12-07T07:00:00.000Z",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6TFNLT0hPRW9IVTgwMnZYSWJoS2hyTElocndYWTR5cGFaaXVNYkhHcTArOGxzYllUQTBzT1lJbEJ0azZVQzhnTHZmdmxtYWZ6N2Y5MjV3Mlh5eUNrLzN0YW56bUNGVXRoL1ArWmFnPT0/runV3dl",
+      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=skechers.com&fallback=true&opaque=true&height=180&type=cropped&width=180",
+      "source": "single-use",
+      "emailMessageId": "1a23daca7206428a",
+      "emailDate": "2026-12-03T20:50:54.000Z"
     },
     {
       "merchant": "PrettyLitter",
@@ -606,6 +620,20 @@
       "emailDate": "2026-11-30T16:48:39.000Z"
     },
     {
+      "merchant": "Talbots",
+      "percentBack": 7,
+      "dollarBack": null,
+      "capAmount": null,
+      "wasPercent": 3,
+      "lastViewed": null,
+      "expiresAt": "2026-12-07T07:00:00.000Z",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6dGR6djR2cnNqR283TWlDdnVhQjlUWFdZZjIrU0lUY0R3UG5LRnRWR05NOXhpRmtpUm5WSHdFbjNVS2huUDZNUkhxd3ZaWUFjaW9lZVE2bmhiRmNFZy9jUkJxaFlmamRZWmlsMllRPT0/runV3dl",
+      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=talbots.com&fallback=true&opaque=true&height=180&type=cropped&width=180",
+      "source": "single-use",
+      "emailMessageId": "1a23daca7206428a",
+      "emailDate": "2026-12-03T20:50:54.000Z"
+    },
+    {
       "merchant": "Klook",
       "percentBack": 7,
       "dollarBack": null,
@@ -662,6 +690,20 @@
       "emailDate": "2026-12-01T21:01:54.000Z"
     },
     {
+      "merchant": "Depop",
+      "percentBack": 6,
+      "dollarBack": null,
+      "capAmount": null,
+      "wasPercent": 3,
+      "lastViewed": null,
+      "expiresAt": "2026-12-07T07:00:00.000Z",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6bDhZYVdyNGd1ODdzejkraGI4eGFHbjhBbXFPNUxxbnBwMGJsZUhFMU5ENnEwMVdDeFByU2NCTXBTS29oampSdktxUUNYMHNvRnlXK2w2czUrdWROMkVld3hkb2JUMmFGeUlQajZRPT0/runV3dl",
+      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=depop.com&fallback=true&opaque=true&height=180&type=cropped&width=180",
+      "source": "single-use",
+      "emailMessageId": "1a23daca7206428a",
+      "emailDate": "2026-12-03T20:50:54.000Z"
+    },
+    {
       "merchant": "Buzz",
       "percentBack": 6,
       "dollarBack": null,
@@ -690,6 +732,20 @@
       "emailDate": "2026-11-30T14:20:01.000Z"
     },
     {
+      "merchant": "Vrbo",
+      "percentBack": 5.5,
+      "dollarBack": null,
+      "capAmount": null,
+      "wasPercent": null,
+      "lastViewed": null,
+      "expiresAt": "2026-12-07T07:00:00.000Z",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6WVBYTDFuazU2c1A3alBRemNLeERyVk9CYTQ4d0ZLU3NCTU04T1dPT2dGUzgzQmwwQmsxUVlNTW5LYlhtM2IrWTlpcUFpNXdZazdkc2J1T0wzaTB1eEtWc1ZsK0NCU3FYVFFEbG5nPT0/runV3dl",
+      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=vrbo.com&fallback=true&opaque=true&height=180&type=cropped&width=180",
+      "source": "single-use",
+      "emailMessageId": "1a23daca7206428a",
+      "emailDate": "2026-12-03T20:50:54.000Z"
+    },
+    {
       "merchant": "The Home Depot",
       "percentBack": 3.5,
       "dollarBack": null,
@@ -716,6 +772,20 @@
       "source": "single-use",
       "emailMessageId": "1a23bbe99050703f",
       "emailDate": "2026-12-03T11:51:15.000Z"
+    },
+    {
+      "merchant": "LOFT",
+      "percentBack": 2,
+      "dollarBack": null,
+      "capAmount": null,
+      "wasPercent": 0.5,
+      "lastViewed": null,
+      "expiresAt": "2026-12-07T07:00:00.000Z",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6U0U1NHVzbWhmbnFZSG1NaXZmUlFnUmhvLzJQQkJYUlBBZGc2MW9FYUV5U2FzTGRhYWEzaDRzUFZlVG5hcmV4bWtWZ21QU3RrbHhZTEV5STJWOVpaWk8yZ09ZaGxJSWN1VmtyaGRBPT0/runV3dl",
+      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=loft.com&fallback=true&opaque=true&height=180&type=cropped&width=180",
+      "source": "single-use",
+      "emailMessageId": "1a23daca7206428a",
+      "emailDate": "2026-12-03T20:50:54.000Z"
     },
     {
       "merchant": "Target",
@@ -774,6 +844,20 @@
       "emailDate": "2026-12-01T19:10:17.000Z"
     },
     {
+      "merchant": "SCHEELS",
+      "percentBack": 1.5,
+      "dollarBack": null,
+      "capAmount": null,
+      "wasPercent": null,
+      "lastViewed": null,
+      "expiresAt": "2026-12-07T07:00:00.000Z",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6OW9vdXhNMHBvVnQvQ1NWeVMvNlZ5TVJYRmw3aHpFNlZLRVAzZ0hiQmNaK25kemlDU29XcVhLRERrV1N2alRQdlN6Q1ZPMnBOei8rNElqVzVja2QzbG5xQU9GQW5NR05CYjRqQ3p3PT0/runV3dl",
+      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=scheels.com&fallback=true&opaque=true&height=180&type=cropped&width=180",
+      "source": "single-use",
+      "emailMessageId": "1a23daca7206428a",
+      "emailDate": "2026-12-03T20:50:54.000Z"
+    },
+    {
       "merchant": "B&H Photo Video",
       "percentBack": 1,
       "dollarBack": null,
@@ -814,6 +898,20 @@
       "source": "single-use",
       "emailMessageId": "1a232b37d73c1ac8",
       "emailDate": "2026-12-01T17:42:32.000Z"
+    },
+    {
+      "merchant": "Dutch",
+      "percentBack": null,
+      "dollarBack": 6,
+      "capAmount": null,
+      "wasPercent": null,
+      "lastViewed": null,
+      "expiresAt": "2026-12-07T07:00:00.000Z",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6R3k4VGRIbTNHM2lCRGJ2cHc1VFdGL0xOSFVYZ1c0cXFLSGFjWTZQbTdLZVdnMUx3VndmajZ2b3lUQitkNEYyV1FGemd2dWtoVElMM2NBRWRXbmk0cHVMRnRlWTMwZFBMM2dLUkN3PT0/runV3dl",
+      "logoUrl": "https://i.capitaloneshopping.com/570x236,logodutch.com,sT34m8LoCFbjhFv_6GEZ6zW7oAch6W_36kp4bIG8Uo6Y/https://cdn.capitaloneshopping.com/wikibuy-assets/images/upload_content/812bfb707b56c23b9b0539af.jpeg",
+      "source": "single-use",
+      "emailMessageId": "1a23daca7206428a",
+      "emailDate": "2026-12-03T20:50:54.000Z"
     }
   ],
   "upcomingReveals": []
