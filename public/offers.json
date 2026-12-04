@@ -1,8 +1,22 @@
 {
-  "lastUpdated": "2026-12-04T15:17:53.068Z",
-  "sourceCount": 40,
+  "lastUpdated": "2026-12-04T16:17:53.693Z",
+  "sourceCount": 41,
   "parseFailures": 0,
   "offers": [
+    {
+      "merchant": "Shutterfly",
+      "percentBack": 45,
+      "dollarBack": null,
+      "capAmount": null,
+      "wasPercent": null,
+      "lastViewed": null,
+      "expiresAt": "2026-12-08T07:00:00.000Z",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6aHNsNURTU1E4WHUxKzBXeTRJQ0p3TElQeTdiYndTMFVjazNYdDQ2Ukw0S3MxcitpbTFyMHpsSk1OUEVtNkpSNklwTHZwRTIrOXBxOHhIRWU0dXFwOVg5Tmo5UDJZTXBzeG9NSytBPT0/runV3dl",
+      "logoUrl": "https://cdn.capitaloneshopping.com/wikibuy-assets/images/dynamic-assets/shutterfly.com/0f176469-3fe4-4f28-ab22-ac0796b16e6b.gif",
+      "source": "single-use",
+      "emailMessageId": "1a24196fde84fe4a",
+      "emailDate": "2026-12-04T15:05:43.000Z"
+    },
     {
       "merchant": "Abt.com",
       "percentBack": 36,
@@ -144,6 +158,20 @@
       "emailDate": "2026-12-02T16:54:18.000Z"
     },
     {
+      "merchant": "Sweetwater",
+      "percentBack": 20,
+      "dollarBack": null,
+      "capAmount": null,
+      "wasPercent": null,
+      "lastViewed": null,
+      "expiresAt": "2026-12-05T07:00:00.000Z",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6Yk1qL0xGaXJSWFZSOUdDYnBPWi84bWMwNUtUWi9DdEdzMnVxbml2Ui8xcmFhWjFIdVVwNFRCc1NKYTdvRHdpWE9XTWZTSEdqeUpNNTF4Z0RhaWIvTjVvNUE1TG5xdDgvRTE2MmhnPT0/runV3dl",
+      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=sweetwater.com&width=300",
+      "source": "todays-top",
+      "emailMessageId": "1a24196fde84fe4a",
+      "emailDate": "2026-12-04T15:05:43.000Z"
+    },
+    {
       "merchant": "Bellroy",
       "percentBack": 20,
       "dollarBack": null,
@@ -198,6 +226,20 @@
       "source": "single-use",
       "emailMessageId": "1a23daca7206428a",
       "emailDate": "2026-12-03T20:50:54.000Z"
+    },
+    {
+      "merchant": "Peachy Airport Parking",
+      "percentBack": 15,
+      "dollarBack": null,
+      "capAmount": null,
+      "wasPercent": 2,
+      "lastViewed": null,
+      "expiresAt": "2026-12-08T07:00:00.000Z",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6R0h6V25VcDUzVENGU1JCOEVQd1BWTTAydHhMR2xuV05XVVp2VkEzaHJDVHpPVThXMVJPUC9yMnVPc0R1azlqRFQvTXk5d05kK3gyTjcxb0RaVWoxVGs2aUp0cGZIa0p6cy8yYWJnPT0/runV3dl",
+      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=peachyairportparking.com&fallback=true&opaque=true&height=180&type=cropped&width=180",
+      "source": "single-use",
+      "emailMessageId": "1a24196fde84fe4a",
+      "emailDate": "2026-12-04T15:05:43.000Z"
     },
     {
       "merchant": "PrettyLitter",
@@ -310,6 +352,20 @@
       "source": "single-use",
       "emailMessageId": "1a23bbe99050703f",
       "emailDate": "2026-12-03T11:51:15.000Z"
+    },
+    {
+      "merchant": "Turkish Airlines",
+      "percentBack": 12,
+      "dollarBack": null,
+      "capAmount": null,
+      "wasPercent": 1,
+      "lastViewed": null,
+      "expiresAt": "2026-12-08T07:00:00.000Z",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6ZEZsd3FOemlkb2pGR0Vsa1dEeFZpcXpRS0hoRVcwUGVjbVN5OEhJeCtabzFVNmVka2t6bkNzSXZmbHFUZFZGOFUyS0xjakxjRVM5RVJTSDZZNUZ0blQ3RW5XR2JyNHlmUHlxT0lRPT0/runV3dl",
+      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=turkishairlines.com&fallback=true&opaque=true&height=180&type=cropped&width=180",
+      "source": "single-use",
+      "emailMessageId": "1a24196fde84fe4a",
+      "emailDate": "2026-12-04T15:05:43.000Z"
     },
     {
       "merchant": "Pure TheraPro Rx",
@@ -564,6 +620,20 @@
       "emailDate": "2026-12-02T20:47:14.000Z"
     },
     {
+      "merchant": "Trip.com",
+      "percentBack": 6.5,
+      "dollarBack": null,
+      "capAmount": null,
+      "wasPercent": null,
+      "lastViewed": null,
+      "expiresAt": "2026-12-08T07:00:00.000Z",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6b2owek90Zy9qMCtLbHRpWEJzbmswcFF2WEJ5YUVQZmRoOUxWeWUvQWFkdmFiUkZBUXVyczFqbC9FWnRBK1FvTFhKTTRScjExOW1mSjllMXl4NTVKb05JM3F6cElmeDZucjVLVUxBPT0/runV3dl",
+      "logoUrl": "https://i.capitaloneshopping.com/570x236,logous.trip.com,s7TnoNqZZAQ1Z87Kora5N0_BzJRNtOtHAfBBhqccgZsE/https://cdn.capitaloneshopping.com/wikibuy-assets/images/upload_content/1790877443726.jpeg",
+      "source": "single-use",
+      "emailMessageId": "1a24196fde84fe4a",
+      "emailDate": "2026-12-04T15:05:43.000Z"
+    },
+    {
       "merchant": "Best Buy",
       "percentBack": 6.5,
       "dollarBack": null,
@@ -620,6 +690,34 @@
       "emailDate": "2026-12-03T20:50:54.000Z"
     },
     {
+      "merchant": "Expedia",
+      "percentBack": 5,
+      "dollarBack": null,
+      "capAmount": null,
+      "wasPercent": null,
+      "lastViewed": null,
+      "expiresAt": "2026-12-08T07:00:00.000Z",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6eUhNbytUVjN6VlVscnRkaXB6bnVmVGFvSVZFdlhQUmQzck5wRGhpZ0RqN0dIOHY0Wk90RTZKdnRFb0ZRY3hySG95Nm9JbjR0MEMzcU12dFNTTWlxUTZ0OGdUaGpXa3JKcUZ6QjRBPT0/runV3dl",
+      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=expedia.com&fallback=true&opaque=true&height=180&type=cropped&width=180",
+      "source": "single-use",
+      "emailMessageId": "1a24196fde84fe4a",
+      "emailDate": "2026-12-04T15:05:43.000Z"
+    },
+    {
+      "merchant": "Airport Parking",
+      "percentBack": 5,
+      "dollarBack": null,
+      "capAmount": null,
+      "wasPercent": 4,
+      "lastViewed": null,
+      "expiresAt": "2026-12-08T07:00:00.000Z",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6b3FSOThHT3ZQc2xCWUMzNFB3RFJXemhWVys2NXYvOTFERGtNZ3pQdFI4ZXcrdk9Pa2Y1QnV6eXRxUS9JNk5FV0IvTzk0NC84eGpNczRiMkd6TU90QzA4bHhZYXd4S2p4M045RTh3PT0/runV3dl",
+      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=airportparking.com&fallback=true&opaque=true&height=180&type=cropped&width=180",
+      "source": "single-use",
+      "emailMessageId": "1a24196fde84fe4a",
+      "emailDate": "2026-12-04T15:05:43.000Z"
+    },
+    {
       "merchant": "Sam's Club",
       "percentBack": 4.5,
       "dollarBack": null,
@@ -660,6 +758,20 @@
       "source": "single-use",
       "emailMessageId": "1a23bbe99050703f",
       "emailDate": "2026-12-03T11:51:15.000Z"
+    },
+    {
+      "merchant": "Air Serbia",
+      "percentBack": 2,
+      "dollarBack": null,
+      "capAmount": null,
+      "wasPercent": 0.5,
+      "lastViewed": null,
+      "expiresAt": "2026-12-08T07:00:00.000Z",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6amdYditFNENiQndGUDg0ZkVENjQ5bnd3LzJWd1JqcDJlMEVYZ2lSU2FhY0thYVVqR0ltcGJLMUp6KzMzeDd2RWJ3WUk0L1c3bnVoTmFEUVRqRWlNTlhJd3dXTDBtM1lnbURoUTR3PT0/runV3dl",
+      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=airserbia.com&fallback=true&opaque=true&height=180&type=cropped&width=180",
+      "source": "single-use",
+      "emailMessageId": "1a24196fde84fe4a",
+      "emailDate": "2026-12-04T15:05:43.000Z"
     },
     {
       "merchant": "LOFT",
