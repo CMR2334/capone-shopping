@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-05T18:17:40.073Z",
-  "sourceCount": 40,
+  "lastUpdated": "2026-12-05T19:17:44.908Z",
+  "sourceCount": 41,
   "parseFailures": 0,
   "offers": [
     {
@@ -39,11 +39,11 @@
       "wasPercent": null,
       "lastViewed": null,
       "expiresAt": "2026-12-06T07:00:00.000Z",
-      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6MGFsdmwyY3RIMWNpemVEN3hubkxENFpPNTBIUlJlV0JBNG5xendReGxzVEZ5aFhoSERYZGZKb1dydE14NjVDTW5ZZlFzZklOdHJ4elBQRW9nalFCMlJMeTY2bEVOZGRQWlJsYkdRPT0/runV3dl",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6Y29xUFdWdm1YQklRQmN6YXU3cjNwSmlBQ2xkQThaM1JsdVVPQ0hjN0hDSitYWkE3M3Njd2FNNzRFZ0NEVGkwcFdYWlhqb2kyNy9lVVlLTHhONUFvaFc2MGM2d0RSTmo5MjNhMVZ3PT0/runV3dl",
       "logoUrl": "https://cdn.capitaloneshopping.com/wikibuy-assets/images/dynamic-assets/omahasteaks.com/768919cf-57b1-42c4-9c53-2cbbb71e40fe.gif",
       "source": "todays-top",
-      "emailMessageId": "1a24715c21896ebb",
-      "emailDate": "2026-12-05T16:42:17.000Z"
+      "emailMessageId": "1a247882219c3c93",
+      "emailDate": "2026-12-05T18:47:13.000Z"
     },
     {
       "merchant": "Cafe Britt",
@@ -102,20 +102,6 @@
       "emailDate": "2026-12-02T20:47:14.000Z"
     },
     {
-      "merchant": "DoorDash",
-      "percentBack": 30,
-      "dollarBack": null,
-      "capAmount": null,
-      "wasPercent": null,
-      "lastViewed": "October 31",
-      "expiresAt": "2026-12-06T07:00:00.000Z",
-      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6cVBvd2JyMk80dnRrTkt6R09Fc3lkdElYbS9Jd25EOHV6bzJBdUhqanFiT3FkUnBkcWkwS2p0ZXdKN2ZPblZXUU1MZmlSK2F0U2QrUVExTFg3bEo0MUVLSllZNjl4Q1JLV1BVN3ZRPT0/runV3dl",
-      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=doordash.com&width=500&fallback=true&type=cropped&opaque=true",
-      "source": "single-use",
-      "emailMessageId": "1a237adae0556a0f",
-      "emailDate": "2026-12-02T16:54:18.000Z"
-    },
-    {
       "merchant": "Ancient Nutrition",
       "percentBack": 27.5,
       "dollarBack": null,
@@ -128,6 +114,20 @@
       "source": "single-use",
       "emailMessageId": "1a23d6696d7bdd5a",
       "emailDate": "2026-12-03T19:34:22.000Z"
+    },
+    {
+      "merchant": "DoorDash",
+      "percentBack": 25.5,
+      "dollarBack": null,
+      "capAmount": null,
+      "wasPercent": null,
+      "lastViewed": null,
+      "expiresAt": "2026-12-09T07:00:00.000Z",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6WFlHQTVZR2VPWUhldGVXVUJaN0srZmltYzN3QTM0clp0YSs5a0pxaUNIYTZqWnY4T3Y4NDBJUDJzaUVoRFRvUmhNWlV2cVVoaFhlaWJubTYzYS9ycmtYSklvS3ZndXpVN1pxK2ZBPT0/runV3dl",
+      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=doordash.com&fallback=true&opaque=true&height=180&type=cropped&width=180",
+      "source": "single-use",
+      "emailMessageId": "1a247882219c3c93",
+      "emailDate": "2026-12-05T18:47:13.000Z"
     },
     {
       "merchant": "CVS",
@@ -226,6 +226,20 @@
       "source": "single-use",
       "emailMessageId": "1a23daca7206428a",
       "emailDate": "2026-12-03T20:50:54.000Z"
+    },
+    {
+      "merchant": "Instacart",
+      "percentBack": 15,
+      "dollarBack": null,
+      "capAmount": null,
+      "wasPercent": null,
+      "lastViewed": null,
+      "expiresAt": "2026-12-09T07:00:00.000Z",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6VDJnMVZ0RUhNR2xHeDB3azY5eDZGNkVuTndnTHBlM3VZanNSZjZUZU1UWUxsTmxGRHArdUMreFk0a0NwRGpRZnU5MlBKdGZEN251anFCY29WaFQzaFhPZmp0WlAxQm5BUGE5R0ZRPT0/runV3dl",
+      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=instacart.com&fallback=true&opaque=true&height=180&type=cropped&width=180",
+      "source": "single-use",
+      "emailMessageId": "1a247882219c3c93",
+      "emailDate": "2026-12-05T18:47:13.000Z"
     },
     {
       "merchant": "PetMeds",
@@ -436,6 +450,20 @@
       "source": "single-use",
       "emailMessageId": "1a23bbe99050703f",
       "emailDate": "2026-12-03T11:51:15.000Z"
+    },
+    {
+      "merchant": "Blue Apron",
+      "percentBack": 10,
+      "dollarBack": null,
+      "capAmount": null,
+      "wasPercent": 2,
+      "lastViewed": null,
+      "expiresAt": "2026-12-09T07:00:00.000Z",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6aU5GMmJQSUFhK2FCcU1ha2dYam0ydVRseitqQWU3S2hPdjdodTFPMnFNbDk2S3dCUVN0R0UxeDE3MHBZVXBFa2pnZlorejUyeGtsVFI4UERZWTVLUEQrL3B0YVRmRGlwVTl4ZFFRPT0/runV3dl",
+      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=blueapron.com&fallback=true&opaque=true&height=180&type=cropped&width=180",
+      "source": "single-use",
+      "emailMessageId": "1a247882219c3c93",
+      "emailDate": "2026-12-05T18:47:13.000Z"
     },
     {
       "merchant": "RVshare",
@@ -912,6 +940,20 @@
       "source": "single-use",
       "emailMessageId": "1a23daca7206428a",
       "emailDate": "2026-12-03T20:50:54.000Z"
+    },
+    {
+      "merchant": "Uber Eats",
+      "percentBack": null,
+      "dollarBack": 36,
+      "capAmount": null,
+      "wasPercent": null,
+      "lastViewed": null,
+      "expiresAt": "2026-12-09T07:00:00.000Z",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6dWpzclRDTUpORVJmQmJVRzFFMW1LMk9WbWJ6MlZiUEhYeHRWQzhYbzFNaWc0ci81OGYyR0RyWVh4MDA2T2JjRXc0N1NycHRmdDZvMzB5YnZPdUV0RWU2NWhIenhPcVNrTU9GcUN3PT0/runV3dl",
+      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=ubereats.com&fallback=true&opaque=true&type=cropped&width=500",
+      "source": "single-use",
+      "emailMessageId": "1a247882219c3c93",
+      "emailDate": "2026-12-05T18:47:13.000Z"
     },
     {
       "merchant": "Dutch",
