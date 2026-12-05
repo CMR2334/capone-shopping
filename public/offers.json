@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-05T04:17:57.279Z",
-  "sourceCount": 40,
+  "lastUpdated": "2026-12-05T05:17:49.571Z",
+  "sourceCount": 41,
   "parseFailures": 0,
   "offers": [
     {
@@ -308,8 +308,8 @@
       "activationUrl": null,
       "logoUrl": null,
       "source": "single-use",
-      "emailMessageId": "1a23fc13fe329711",
-      "emailDate": "2026-12-04T06:32:38.000Z"
+      "emailMessageId": "1a2447ac941df38b",
+      "emailDate": "2026-12-05T04:33:46.000Z"
     },
     {
       "merchant": "CityPASS",
