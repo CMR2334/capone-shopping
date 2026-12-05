@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-05T12:09:25.918Z",
-  "sourceCount": 40,
+  "lastUpdated": "2026-12-05T12:17:45.135Z",
+  "sourceCount": 41,
   "parseFailures": 0,
   "offers": [
     {
@@ -200,6 +200,20 @@
       "emailDate": "2026-12-03T20:50:54.000Z"
     },
     {
+      "merchant": "Chewy",
+      "percentBack": 15,
+      "dollarBack": null,
+      "capAmount": null,
+      "wasPercent": null,
+      "lastViewed": null,
+      "expiresAt": "2026-12-09T07:00:00.000Z",
+      "activationUrl": null,
+      "logoUrl": null,
+      "source": "single-use",
+      "emailMessageId": "1a2461fff2d4ca14",
+      "emailDate": "2026-12-05T12:13:51.000Z"
+    },
+    {
       "merchant": "Peachy Airport Parking",
       "percentBack": 15,
       "dollarBack": null,
@@ -268,20 +282,6 @@
       "source": "single-use",
       "emailMessageId": "1a23d6696d7bdd5a",
       "emailDate": "2026-12-03T19:34:22.000Z"
-    },
-    {
-      "merchant": "Chewy",
-      "percentBack": 13,
-      "dollarBack": null,
-      "capAmount": null,
-      "wasPercent": null,
-      "lastViewed": null,
-      "expiresAt": "2026-12-08T07:00:00.000Z",
-      "activationUrl": null,
-      "logoUrl": null,
-      "source": "single-use",
-      "emailMessageId": "1a2447ac941df38b",
-      "emailDate": "2026-12-05T04:33:46.000Z"
     },
     {
       "merchant": "CityPASS",
