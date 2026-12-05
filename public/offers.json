@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-05T20:17:41.335Z",
+  "lastUpdated": "2026-12-05T20:38:14.286Z",
   "sourceCount": 40,
   "parseFailures": 0,
   "offers": [
@@ -44,6 +44,20 @@
       "source": "todays-top",
       "emailMessageId": "1a247882219c3c93",
       "emailDate": "2026-12-05T18:47:13.000Z"
+    },
+    {
+      "merchant": "Find Parking",
+      "percentBack": 30,
+      "dollarBack": null,
+      "capAmount": null,
+      "wasPercent": 2,
+      "lastViewed": null,
+      "expiresAt": "2026-12-09T07:00:00.000Z",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6YUlNYzEzSjVDZVpKb0J5MXE1WGtNdjZSRWpOUzlZOHh5SEFkZTJ3YVhMQm9mUStudlUxNjVrS0ZqNXlTMXB6U0ZIcCtMUWRpTFNUREY2aWpjcHpaRTJVUkU2Qm1INEtpTENnazB3PT0/runV3dl",
+      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=findparking.com&fallback=true&opaque=true&height=180&type=cropped&width=180",
+      "source": "single-use",
+      "emailMessageId": "1a247eb08b8d91b5",
+      "emailDate": "2026-12-05T20:35:14.000Z"
     },
     {
       "merchant": "Cafe Britt",
@@ -226,6 +240,20 @@
       "source": "single-use",
       "emailMessageId": "1a23daca7206428a",
       "emailDate": "2026-12-03T20:50:54.000Z"
+    },
+    {
+      "merchant": "Going",
+      "percentBack": 15,
+      "dollarBack": null,
+      "capAmount": null,
+      "wasPercent": 6,
+      "lastViewed": null,
+      "expiresAt": "2026-12-09T07:00:00.000Z",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6dkxUdE9vRmNMK2ZEV3V6MUs1cHFLV05DMC9iY3JVQk9ZNXFQNWNZVWJXVklwOEJEbktkT2czRnVsam1XU0hSakptd3NFWVh3eUJOMFIwSGcwMGlPTEpuYlNNaXZqc1drRlFtbXp3PT0/runV3dl",
+      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=going.com&fallback=true&opaque=true&height=180&type=cropped&width=180",
+      "source": "single-use",
+      "emailMessageId": "1a247eb08b8d91b5",
+      "emailDate": "2026-12-05T20:35:14.000Z"
     },
     {
       "merchant": "Instacart",
@@ -648,20 +676,6 @@
       "emailDate": "2026-12-05T16:42:17.000Z"
     },
     {
-      "merchant": "Trip.com",
-      "percentBack": 6.5,
-      "dollarBack": null,
-      "capAmount": null,
-      "wasPercent": null,
-      "lastViewed": null,
-      "expiresAt": "2026-12-08T07:00:00.000Z",
-      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6b2owek90Zy9qMCtLbHRpWEJzbmswcFF2WEJ5YUVQZmRoOUxWeWUvQWFkdmFiUkZBUXVyczFqbC9FWnRBK1FvTFhKTTRScjExOW1mSjllMXl4NTVKb05JM3F6cElmeDZucjVLVUxBPT0/runV3dl",
-      "logoUrl": "https://i.capitaloneshopping.com/570x236,logous.trip.com,s7TnoNqZZAQ1Z87Kora5N0_BzJRNtOtHAfBBhqccgZsE/https://cdn.capitaloneshopping.com/wikibuy-assets/images/upload_content/1790877443726.jpeg",
-      "source": "single-use",
-      "emailMessageId": "1a24196fde84fe4a",
-      "emailDate": "2026-12-04T15:05:43.000Z"
-    },
-    {
       "merchant": "Buzz",
       "percentBack": 6,
       "dollarBack": null,
@@ -746,6 +760,20 @@
       "emailDate": "2026-12-03T20:50:54.000Z"
     },
     {
+      "merchant": "Airport Parking",
+      "percentBack": 5,
+      "dollarBack": null,
+      "capAmount": null,
+      "wasPercent": 4,
+      "lastViewed": null,
+      "expiresAt": "2026-12-09T07:00:00.000Z",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6WWZPWm5pSFh5RkNTYlkwMll1djZqZVZFVFd6Zno0VVZQdTV3SXFwR2tRbGlPMGZJaWc5VGxYTDViKzdqV0J5RDUzc2tMK3hJUVZxVW1XQVdKaGl5T29rNE8weXNreC9kWS9ZakVRPT0/runV3dl",
+      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=airportparking.com&fallback=true&opaque=true&height=180&type=cropped&width=180",
+      "source": "single-use",
+      "emailMessageId": "1a247eb08b8d91b5",
+      "emailDate": "2026-12-05T20:35:14.000Z"
+    },
+    {
       "merchant": "Expedia",
       "percentBack": 5,
       "dollarBack": null,
@@ -760,18 +788,18 @@
       "emailDate": "2026-12-04T15:05:43.000Z"
     },
     {
-      "merchant": "Airport Parking",
-      "percentBack": 5,
+      "merchant": "Trip.com",
+      "percentBack": 4.5,
       "dollarBack": null,
       "capAmount": null,
-      "wasPercent": 4,
+      "wasPercent": null,
       "lastViewed": null,
-      "expiresAt": "2026-12-08T07:00:00.000Z",
-      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6b3FSOThHT3ZQc2xCWUMzNFB3RFJXemhWVys2NXYvOTFERGtNZ3pQdFI4ZXcrdk9Pa2Y1QnV6eXRxUS9JNk5FV0IvTzk0NC84eGpNczRiMkd6TU90QzA4bHhZYXd4S2p4M045RTh3PT0/runV3dl",
-      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=airportparking.com&fallback=true&opaque=true&height=180&type=cropped&width=180",
+      "expiresAt": "2026-12-09T07:00:00.000Z",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6NG9Mb1UyNkRDbU9CSlVhS0hvb2RiUnROME9QVWZ5OTVDek03Y3QxSXVXV3VyN2loMkNlSzd6VjN3VnpKbkdGaVhyN2NWblVPZ3JuenNvWG5CTWU2RkhTNTcwVENUek5vaUs0RSt3PT0/runV3dl",
+      "logoUrl": "https://i.capitaloneshopping.com/570x236,logous.trip.com,s2LgkKMwa6MyYWX5hsoR3UxFASUbzC1b1pAqqFbVeFYw/https://cdn.capitaloneshopping.com/wikibuy-assets/images/upload_content/e59ed02abe4aa236d6750419.jpeg",
       "source": "single-use",
-      "emailMessageId": "1a24196fde84fe4a",
-      "emailDate": "2026-12-04T15:05:43.000Z"
+      "emailMessageId": "1a247eb08b8d91b5",
+      "emailDate": "2026-12-05T20:35:14.000Z"
     },
     {
       "merchant": "Sam's Club",
@@ -828,6 +856,20 @@
       "source": "single-use",
       "emailMessageId": "1a23bbe99050703f",
       "emailDate": "2026-12-03T11:51:15.000Z"
+    },
+    {
+      "merchant": "Icelandair",
+      "percentBack": 2,
+      "dollarBack": null,
+      "capAmount": null,
+      "wasPercent": 0.5,
+      "lastViewed": null,
+      "expiresAt": "2026-12-09T07:00:00.000Z",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6dy85MjdSU1FRbDFLd1dGbnNJQ1h0K2UvZUxlNVQwUVFEUE05MGIwMDhWMEQyeVRiYU41WWJKMDJ4OUFaRGl3M0FON01GWXJDQkF3TGdud0FLRXJxUVZKS3pHM0FIaEV0RFlsZFJ3PT0/runV3dl",
+      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=icelandair.com&fallback=true&opaque=true&height=180&type=cropped&width=180",
+      "source": "single-use",
+      "emailMessageId": "1a247eb08b8d91b5",
+      "emailDate": "2026-12-05T20:35:14.000Z"
     },
     {
       "merchant": "Pet Supermarket",
@@ -954,6 +996,20 @@
       "source": "single-use",
       "emailMessageId": "1a247882219c3c93",
       "emailDate": "2026-12-05T18:47:13.000Z"
+    },
+    {
+      "merchant": "Alternative Airlines",
+      "percentBack": null,
+      "dollarBack": 12,
+      "capAmount": null,
+      "wasPercent": null,
+      "lastViewed": null,
+      "expiresAt": "2026-12-09T07:00:00.000Z",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6WDgvQUlwSGg0TFFGZmZZMUQvMzF1YzdscHNYRFVsblprb1VnOW9COUw1ZjlQV0wxM2dXTlhBZ3JoQWxYSWxnYmJjWlRpWU1rdkEwZlhNejh0cjF5bUJlZHhmTlY3dEJ6YWFJRXRnPT0/runV3dl",
+      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=alternativeairlines.com&fallback=true&opaque=true&height=180&type=cropped&width=180",
+      "source": "single-use",
+      "emailMessageId": "1a247eb08b8d91b5",
+      "emailDate": "2026-12-05T20:35:14.000Z"
     },
     {
       "merchant": "Dutch",
