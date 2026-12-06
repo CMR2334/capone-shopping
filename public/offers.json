@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-06T00:17:39.764Z",
-  "sourceCount": 40,
+  "lastUpdated": "2026-12-06T01:17:42.001Z",
+  "sourceCount": 41,
   "parseFailures": 0,
   "offers": [
     {
@@ -39,11 +39,11 @@
       "wasPercent": null,
       "lastViewed": null,
       "expiresAt": "2026-12-06T07:00:00.000Z",
-      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6Y29xUFdWdm1YQklRQmN6YXU3cjNwSmlBQ2xkQThaM1JsdVVPQ0hjN0hDSitYWkE3M3Njd2FNNzRFZ0NEVGkwcFdYWlhqb2kyNy9lVVlLTHhONUFvaFc2MGM2d0RSTmo5MjNhMVZ3PT0/runV3dl",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6Zzh0cm1hKzZsM05Kbzh0U1phbkdqRFpQc0E2Tkk4MktFWTA0c1BUL2RpSFVXalpBNHRBYk85cmx4bGU4YjR4cENVRTBDSUNVSnQzVk9oSE5ZdGRKYXBsc0EvSjhXT1ZSNUJKeTB3PT0/runV3dl",
       "logoUrl": "https://cdn.capitaloneshopping.com/wikibuy-assets/images/dynamic-assets/omahasteaks.com/768919cf-57b1-42c4-9c53-2cbbb71e40fe.gif",
       "source": "todays-top",
-      "emailMessageId": "1a247882219c3c93",
-      "emailDate": "2026-12-05T18:47:13.000Z"
+      "emailMessageId": "1a248c716f57032b",
+      "emailDate": "2026-12-06T00:35:36.000Z"
     },
     {
       "merchant": "Find Parking",
@@ -184,6 +184,20 @@
       "source": "single-use",
       "emailMessageId": "1a24274ba60418cf",
       "emailDate": "2026-12-04T19:07:55.000Z"
+    },
+    {
+      "merchant": "L.L.Bean",
+      "percentBack": 20,
+      "dollarBack": null,
+      "capAmount": null,
+      "wasPercent": 2,
+      "lastViewed": null,
+      "expiresAt": "2026-12-09T07:00:00.000Z",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6NkwxWWkzOTVVNDFaY3pIY3I4WDB5U0FTaFRUa05STmJTL1ZvbGd3MWcxZ0c0SFhaRitSL0ZIMVVKRUoxdkVnVUdYVGREQnlSRUxnQ3ZTSVhHWm9tRk5iY3ExT0IwNTgzZ3g3T0tRPT0/runV3dl",
+      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=llbean.com&fallback=true&opaque=true&height=180&type=cropped&width=180",
+      "source": "single-use",
+      "emailMessageId": "1a248c716f57032b",
+      "emailDate": "2026-12-06T00:35:36.000Z"
     },
     {
       "merchant": "Bellroy",
@@ -332,12 +346,12 @@
       "capAmount": null,
       "wasPercent": null,
       "lastViewed": null,
-      "expiresAt": "2026-12-06T07:00:00.000Z",
-      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6TjBoRmswYU5jNU1IOUd2eGVKQkRPYTVxdVM1dFJYL1dOalVVcWFoQjcrcHFMaWRPSU9sSU50ellRaUd4ZHV6MUlmY1p4Q2F5elZlNFJwdi9JbHRaZXErOXo3UnNaU01pQjRYMXJnPT0/runV3dl",
-      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=ebay.com&width=500&fallback=true&type=cropped&opaque=true",
+      "expiresAt": "2026-12-09T07:00:00.000Z",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6RHI2b1ZVMHhRNVZqV2lYKzlmMmpjOThvMUV6UW5CbFZhWlFkYWxGUktKRTBHbDZCTnEvZjQ5TVRhRUdhSGdUY09FaGJKUFZwU2dTbXJ0TWdDcHcrak01ZjllU1dPUHp1dEM2cFB3PT0/runV3dl",
+      "logoUrl": "https://i.capitaloneshopping.com/570x236,logoebay.com,s-mZ8SfBKA5MDdaLq99V27yNojrerL1x0UnLQwS65rCs/https://cdn.capitaloneshopping.com/wikibuy-assets/images/upload_content/ea74d31fcdd5bf814a819332.jpeg",
       "source": "single-use",
-      "emailMessageId": "1a238355cddd812f",
-      "emailDate": "2026-12-02T19:22:30.000Z"
+      "emailMessageId": "1a248c716f57032b",
+      "emailDate": "2026-12-06T00:35:36.000Z"
     },
     {
       "merchant": "Kent International Inc.",
@@ -394,6 +408,20 @@
       "source": "single-use",
       "emailMessageId": "1a23bbe99050703f",
       "emailDate": "2026-12-03T11:51:15.000Z"
+    },
+    {
+      "merchant": "The North Face",
+      "percentBack": 12,
+      "dollarBack": null,
+      "capAmount": null,
+      "wasPercent": 1.5,
+      "lastViewed": null,
+      "expiresAt": "2026-12-09T07:00:00.000Z",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6VmEyZ0hJZXlDZldsZDRRZllLbVYxNjhwaXhOcEh3bCtibG96eDBGMUxWSHFaM3gvTHh4dDExNGdhTVBHUGZ5bG5yUXhZekJXckJMb2NlK0NPSVlrbU9kN1ZYMGVCTWJUZ3hXSS93PT0/runV3dl",
+      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=thenorthface.com&fallback=true&opaque=true&height=180&type=cropped&width=180",
+      "source": "single-use",
+      "emailMessageId": "1a248c716f57032b",
+      "emailDate": "2026-12-06T00:35:36.000Z"
     },
     {
       "merchant": "Turkish Airlines",
@@ -576,6 +604,20 @@
       "source": "single-use",
       "emailMessageId": "1a23b5ec6e1f4fd6",
       "emailDate": "2026-12-03T10:06:36.000Z"
+    },
+    {
+      "merchant": "adidas",
+      "percentBack": 7.5,
+      "dollarBack": null,
+      "capAmount": null,
+      "wasPercent": null,
+      "lastViewed": null,
+      "expiresAt": "2026-12-09T07:00:00.000Z",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6alMzWWI3U0g5WlFUNHV0VmhuOC9tZjhQaWV5UlI2TCsrV2gra3hBOWlSbVNDV1NMSzVybExqaGc5Y0xzZjVRYkt1TU04eXFUa2QxYXJQSzd2M0dGQkxWUG9EZENiaUIzRU9zd213PT0/runV3dl",
+      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=adidas.com&fallback=true&opaque=true&height=180&type=cropped&width=180",
+      "source": "single-use",
+      "emailMessageId": "1a248c716f57032b",
+      "emailDate": "2026-12-06T00:35:36.000Z"
     },
     {
       "merchant": "Spot & Tango",
@@ -830,6 +872,20 @@
       "emailDate": "2026-12-05T16:42:17.000Z"
     },
     {
+      "merchant": "DICK'S Sporting Goods",
+      "percentBack": 3.5,
+      "dollarBack": null,
+      "capAmount": null,
+      "wasPercent": null,
+      "lastViewed": null,
+      "expiresAt": "2026-12-09T07:00:00.000Z",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6VHpWckNLWklxOCtvN0dpRmI5ZUhkcWFyWXM3YVhKNjBua29TVytIZ1B1UDZ5WUpnZVhmMDB0THgrR1ZpaW5vVlZYNnI2ZlA2RW8rU2w3dXg3N2hwMzkzN09oNThPLzhRMWtYeHZBPT0/runV3dl",
+      "logoUrl": "https://cdn.capitaloneshopping.com/wikibuy-assets/images/upload_content/28a9515c700160514588cc25.png",
+      "source": "single-use",
+      "emailMessageId": "1a248c716f57032b",
+      "emailDate": "2026-12-06T00:35:36.000Z"
+    },
+    {
       "merchant": "The Home Depot",
       "percentBack": 3.5,
       "dollarBack": null,
@@ -982,6 +1038,20 @@
       "source": "single-use",
       "emailMessageId": "1a23daca7206428a",
       "emailDate": "2026-12-03T20:50:54.000Z"
+    },
+    {
+      "merchant": "Cabela's",
+      "percentBack": 1,
+      "dollarBack": null,
+      "capAmount": null,
+      "wasPercent": 0.5,
+      "lastViewed": null,
+      "expiresAt": "2026-12-09T07:00:00.000Z",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6ODltSkpFTTBGR2l5cGl4YWdVQnZsc0F5cG4zbTFSNG1GbXJtVG9BaTA5RGZHZVU4dzNZSGF4eXpHUHN4MFlPL3Z1MmhOb3R1WFA1RVRpT3ZFc0p4dmxNNkd3ZTVqUFNUYXVmN2tBPT0/runV3dl",
+      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=cabelas.com&fallback=true&opaque=true&height=180&type=cropped&width=180",
+      "source": "single-use",
+      "emailMessageId": "1a248c716f57032b",
+      "emailDate": "2026-12-06T00:35:36.000Z"
     },
     {
       "merchant": "Uber Eats",
