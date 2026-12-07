@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-07T20:17:25.081Z",
+  "lastUpdated": "2026-12-07T21:17:24.717Z",
   "sourceCount": 42,
   "parseFailures": 0,
   "offers": [
@@ -39,11 +39,11 @@
       "wasPercent": null,
       "lastViewed": null,
       "expiresAt": "2026-12-08T07:00:00.000Z",
-      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6N3JhZFpjNnZ1V3hqOHdKUFl2aFVvZUdVb1A0S1k4WWNUVVlBQWd1bTgvNjJzajF3cXo2czFxUDNVSDhWeW45bFFXUnhCRWRXdFpUTWQxeXdzMGFBeHV1Vzg2V1ZOaEVuMHU0UmtnPT0/runV3dl",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6VTJpekY5eGhVL1dBanhnSDRzREg5N1BPNU1JZFFMNXdFVTloQ3pqZ3M5bzRyMnRWMGpwVHdJRzJhTFZzMENISVpUWE5qRWVSM1F0NDhTU0F6QTRvMkV6UVgyYkhBQkNyYU96NUlBPT0/runV3dl",
       "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=thriftbooks.com&width=300",
       "source": "todays-top",
-      "emailMessageId": "1a251e0bffd3cb5e",
-      "emailDate": "2026-12-07T19:00:12.000Z"
+      "emailMessageId": "1a25245a8eeeb06e",
+      "emailDate": "2026-12-07T20:50:26.000Z"
     },
     {
       "merchant": "Steve Madden",
@@ -151,11 +151,11 @@
       "wasPercent": null,
       "lastViewed": null,
       "expiresAt": "2026-12-11T07:00:00.000Z",
-      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6NWkyLzJOUFlNa05NUjI3ankxajhUZWRWak9vaFU4QWZWaCtaTTRraFREQzdxdFR2MUtNbnhhME9sR1VLQTdmR29RMTh6SlE4UFFUdk5Vc3c3MGRPVFFLSFg4UWRXQVY1ZXp1WVFRPT0/runV3dl",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6dGtDcVlUUmladUxVMm9tREJIdHphc21SMUp6bE9MRGFEVzVjTGk4cW52RERZbUFPRnUvbktTcGlTbSs0ditEUXlLQnhNdVpGWU95NHp6N0phTFJJWmI0clREcHZ5a0c3cnpTdElRPT0/runV3dl",
       "logoUrl": "https://cdn.capitaloneshopping.com/wikibuy-assets/images/upload_content/1780521345279.gif",
       "source": "single-use",
-      "emailMessageId": "1a251e0bffd3cb5e",
-      "emailDate": "2026-12-07T19:00:12.000Z"
+      "emailMessageId": "1a25245a8eeeb06e",
+      "emailDate": "2026-12-07T20:50:26.000Z"
     },
     {
       "merchant": "DoorDash",
@@ -326,6 +326,20 @@
       "emailDate": "2026-12-06T00:35:36.000Z"
     },
     {
+      "merchant": "Oriental Trading",
+      "percentBack": 15,
+      "dollarBack": null,
+      "capAmount": null,
+      "wasPercent": 2,
+      "lastViewed": null,
+      "expiresAt": "2026-12-11T07:00:00.000Z",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6L2Y3eUhJejNYeThEcUVwalUwNGtBdWk3eVIrdXErU2xaQUxwbU4rMUdaMXY3eFIxRnRLOUlDbkV4NGhaejlIQ3QzZkZueUh6SWxvTWkrRUkvTWU1WmpBaUFqOXlnZFpKOGYxdUhRPT0/runV3dl",
+      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=orientaltrading.com&fallback=true&opaque=true&height=180&type=cropped&width=180",
+      "source": "single-use",
+      "emailMessageId": "1a25245a8eeeb06e",
+      "emailDate": "2026-12-07T20:50:26.000Z"
+    },
+    {
       "merchant": "PrettyLitter",
       "percentBack": 15,
       "dollarBack": null,
@@ -431,11 +445,11 @@
       "wasPercent": null,
       "lastViewed": null,
       "expiresAt": "2026-12-11T07:00:00.000Z",
-      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6MUswdHIrOTQ3TnV0UUo4aG5MaEhyUm5VMUlHeEJKUHljZUYzeEdmdTNqelRPbU12U1c3eG8wRDhEaXdKZXVkUkx0VkFONGhQcXhOa3Bod2NXWEpmWmFFTVF4bTVDMjhDQXJhczZnPT0/runV3dl",
-      "logoUrl": "https://i.capitaloneshopping.com/570x236,logoebay.com,suhtMbEoG6X4NZGsBve384HpDE8_dyVbgWPoLay2ZSmE/https://cdn.capitaloneshopping.com/wikibuy-assets/images/upload_content/1d5d833e88b272bfad6a7073.png",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6NlFoNVpSMkVLVS9UUUI2ZGhZRjIxL3Rvd0ZsMHVQd1Baazdnemx6ZlY4YjBxL3ByUzMwcXdIQ3ZCa0tCYWtBZjdQWUtld1hublZYZHQrRytYMy9WY3V4dk8rZTR3OSs5dHp2OEVnPT0/runV3dl",
+      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=ebay.com&fallback=true&opaque=true&height=180&type=cropped&width=180",
       "source": "single-use",
-      "emailMessageId": "1a251e0bffd3cb5e",
-      "emailDate": "2026-12-07T19:00:12.000Z"
+      "emailMessageId": "1a25245a8eeeb06e",
+      "emailDate": "2026-12-07T20:50:26.000Z"
     },
     {
       "merchant": "Staples",
@@ -464,6 +478,34 @@
       "source": "single-use",
       "emailMessageId": "1a242d5bda10b416",
       "emailDate": "2026-12-04T20:53:53.000Z"
+    },
+    {
+      "merchant": "Temu",
+      "percentBack": 13.5,
+      "dollarBack": null,
+      "capAmount": 100,
+      "wasPercent": null,
+      "lastViewed": null,
+      "expiresAt": "2026-12-11T07:00:00.000Z",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6SlJORy85UVZ0UVpxMzQrdHIwS2hJOVQzSzJKNCs0OG51OTVXY2tQTkNSZFZrQmNLRWU3SzlkMzBLaHhWaDlaQ2NRSVZKdDNleUNpTGNnZnBCZ05HRVR5dHk2bTlaVzc3SFM5Y3BRPT0/runV3dl",
+      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=temu.com&fallback=true&opaque=true&height=180&type=cropped&width=180",
+      "source": "personalized",
+      "emailMessageId": "1a25245a8eeeb06e",
+      "emailDate": "2026-12-07T20:50:26.000Z"
+    },
+    {
+      "merchant": "AliExpress",
+      "percentBack": 13,
+      "dollarBack": null,
+      "capAmount": 100,
+      "wasPercent": null,
+      "lastViewed": null,
+      "expiresAt": "2026-12-11T07:00:00.000Z",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6cCthckNMMmQyc3BScG9mYmI0c2ZndERPOHhHQ2VUUEJTcERFc2VQSWE1NVZvUkVDVmpmajlrdUxvOHRWclRYcGZpWHJBdXhJMUx3eVFFUUpnZEhqdEdsMUZhWEhWcFovL0lZSk9BPT0/runV3dl",
+      "logoUrl": "https://i.capitaloneshopping.com/570x236,logoaliexpress.us,shL-4R1itqSzaLxE413dEm9Dr9lTTkzSkWWpByv6EfI4/https://cdn.capitaloneshopping.com/wikibuy-assets/images/upload_content/7801c33963838ca77f61213f.png",
+      "source": "personalized",
+      "emailMessageId": "1a25245a8eeeb06e",
+      "emailDate": "2026-12-07T20:50:26.000Z"
     },
     {
       "merchant": "Fable Pets",
@@ -781,11 +823,11 @@
       "wasPercent": 0.5,
       "lastViewed": null,
       "expiresAt": "2026-12-11T07:00:00.000Z",
-      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6cGlIbjlOR3Q0bXd0OEdkS0hQcmRBZjdkQk55WjNBaStPTzlhTWNBeE41dUczUjhENDNDTnk2dXM4cTlORGc5cFZBOG9udm5hSThxRUNuL3U2NEMva2t3TzhzMXRYNkZ3ejlkVHJBPT0/runV3dl",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6dG9OcU1yd3Q0UkEzc2RpTDl1TGY5TmhTNXpMNU1Lb1pPNHJ6S0JSZWt4dGliZ01ZbVo4cE94SVNMSDlQZTd5bDkzR0hKbTJIMlJEQ3BGVlRkKzZ5aVBKa2NPOSsvc3BBNjVSOWJnPT0/runV3dl",
       "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=vevor.com&fallback=true&opaque=true&height=180&type=cropped&width=180",
       "source": "single-use",
-      "emailMessageId": "1a251e0bffd3cb5e",
-      "emailDate": "2026-12-07T19:00:12.000Z"
+      "emailMessageId": "1a25245a8eeeb06e",
+      "emailDate": "2026-12-07T20:50:26.000Z"
     },
     {
       "merchant": "Best Buy",
@@ -900,6 +942,20 @@
       "emailDate": "2026-12-07T19:00:12.000Z"
     },
     {
+      "merchant": "Walmart",
+      "percentBack": 2.5,
+      "dollarBack": null,
+      "capAmount": null,
+      "wasPercent": null,
+      "lastViewed": null,
+      "expiresAt": "2026-12-11T07:00:00.000Z",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6cGhDbFh4eVM5SGw4N1dGU3V4SVdFWDNobzByc3hRczBndGtra2ZiYThBdGZGSlR0TkJUdTlVS0tmMUxVNWtDdiszRjlLdzRrSWNFTElFdUZhZjlYc2RqNUZFQ29CbXJTSmJMVjBBPT0/runV3dl",
+      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=walmart.com&fallback=true&opaque=true&height=180&type=cropped&width=180",
+      "source": "single-use",
+      "emailMessageId": "1a25245a8eeeb06e",
+      "emailDate": "2026-12-07T20:50:26.000Z"
+    },
+    {
       "merchant": "DHgate",
       "percentBack": 2,
       "dollarBack": null,
@@ -996,6 +1052,20 @@
       "source": "single-use",
       "emailMessageId": "1a24196fde84fe4a",
       "emailDate": "2026-12-04T15:05:43.000Z"
+    },
+    {
+      "merchant": "YesStyle",
+      "percentBack": 1.5,
+      "dollarBack": null,
+      "capAmount": null,
+      "wasPercent": 0.5,
+      "lastViewed": null,
+      "expiresAt": "2026-12-11T07:00:00.000Z",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6a1U4ZVQrWGU3YkpVb3JxRG0vWW5HRUZPN05NTUVDVkgySW9rMEZBTHV5VmpvdDN4enhDdnMwUnlsOEk1dzhOamtweWxPQUhxVVNZR2Y0Q01GL3N6dUg4YlQ0SXFUb1JYK3p3T3h3PT0/runV3dl",
+      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=yesstyle.com&fallback=true&opaque=true&height=180&type=cropped&width=180",
+      "source": "single-use",
+      "emailMessageId": "1a25245a8eeeb06e",
+      "emailDate": "2026-12-07T20:50:26.000Z"
     },
     {
       "merchant": "Cabela's",
