@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-08T14:17:23.740Z",
-  "sourceCount": 41,
+  "lastUpdated": "2026-12-08T15:17:23.088Z",
+  "sourceCount": 42,
   "parseFailures": 0,
   "offers": [
     {
@@ -30,6 +30,34 @@
       "source": "single-use",
       "emailMessageId": "1a24bd82a6c9641c",
       "emailDate": "2026-12-06T14:53:07.000Z"
+    },
+    {
+      "merchant": "KitchenAid - Countertop Appliances",
+      "percentBack": 30,
+      "dollarBack": null,
+      "capAmount": null,
+      "wasPercent": null,
+      "lastViewed": null,
+      "expiresAt": "2026-12-12T07:00:00.000Z",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6R1RGbWZkcE1UTW9FOU9zUDVBL09wb3JFT29jL1p3cGdpL0NTWEZSY3phMHd1U2ppZDQzMUJnTTJySUorS2RhUklqanNjdmEyQXczRFgxYnIxakUrOE5vdmFSSGlMTkdXdG1hbDFnPT0/runV3dl",
+      "logoUrl": "https://cdn.capitaloneshopping.com/wikibuy-assets/images/dynamic-assets/cta.kitchenaid.com/5c48cfcb-9b19-4e5d-a098-8b0633913ef2.gif",
+      "source": "single-use",
+      "emailMessageId": "1a25628d3c1a2043",
+      "emailDate": "2026-12-08T14:57:25.000Z"
+    },
+    {
+      "merchant": "Ekster",
+      "percentBack": 30,
+      "dollarBack": null,
+      "capAmount": null,
+      "wasPercent": 4,
+      "lastViewed": null,
+      "expiresAt": "2026-12-12T07:00:00.000Z",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6SEJUWVlQRytQSWpiQ01RODBYcHpPSkJsU3NFY0krdUp2eno4enc0TFRLd3owQnpDaUZFUEQ3Rk1UUGtZYXhMeTRXdG1pSy9qbk5mT1VzS0x5eUc0WmRmSEkwYjRLb2lnMG5TZjd3PT0/runV3dl",
+      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=ekster.com&fallback=true&opaque=true&height=180&type=cropped&width=180",
+      "source": "single-use",
+      "emailMessageId": "1a25628d3c1a2043",
+      "emailDate": "2026-12-08T14:57:25.000Z"
     },
     {
       "merchant": "Big Bus Tours",
@@ -221,11 +249,25 @@
       "wasPercent": null,
       "lastViewed": null,
       "expiresAt": "2026-12-12T07:00:00.000Z",
-      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6Z1BHZU9ZS0ZlNW9Ya1gzcmg0ZXkxZUMyNTM3NkpPdWJoOTdCZytERzEwZE1UVWluZ1VDeTIyZThpQldTbXJCUG9lcmhvcDdzMVR5L1lOV0RQZlJrSUhIUkFXZHRkREJFMzU2R2xnPT0/runV3dl",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6M0l6cWtSZEt3cHJSTU16SDlrVnM2Q0d4RzVMQmVNcW4xU2Q0L1E1SUpzL2xXb2NSU1lDZGFrYUZhc2hRVndqV3lRRGNHZjd4MGovS1g3M3JiTmtINEo5bC9RbmhkRnFDMmxmbTl3PT0/runV3dl",
       "logoUrl": "https://cdn.capitaloneshopping.com/wikibuy-assets/images/dynamic-assets/columbia.com/ec91281b-512f-46e7-b354-eefd09cf5bcd.gif",
       "source": "single-use",
-      "emailMessageId": "1a2557df4e515d62",
-      "emailDate": "2026-12-08T11:50:47.000Z"
+      "emailMessageId": "1a25628d3c1a2043",
+      "emailDate": "2026-12-08T14:57:25.000Z"
+    },
+    {
+      "merchant": "Mous",
+      "percentBack": 20,
+      "dollarBack": null,
+      "capAmount": null,
+      "wasPercent": 2,
+      "lastViewed": null,
+      "expiresAt": "2026-12-12T07:00:00.000Z",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6MDNFOWh6bFczeFNDY1FHaVRBclNKdzFSQWVybW51Tk4xckVpT0NHd3hrdmlxRGxBQ1ZkRDlhZnUrZENkdnVLeDFWRjlJZ01GMHRDWmFYQldzUnNqellGaFA0SkJQc3pjVSt5K1JnPT0/runV3dl",
+      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=mous.co&fallback=true&opaque=true&height=180&type=cropped&width=180",
+      "source": "single-use",
+      "emailMessageId": "1a25628d3c1a2043",
+      "emailDate": "2026-12-08T14:57:25.000Z"
     },
     {
       "merchant": "HSN",
@@ -284,20 +326,6 @@
       "emailDate": "2026-12-06T18:46:31.000Z"
     },
     {
-      "merchant": "Bellroy",
-      "percentBack": 20,
-      "dollarBack": null,
-      "capAmount": null,
-      "wasPercent": 2,
-      "lastViewed": "November 7",
-      "expiresAt": "2026-12-10T07:00:00.000Z",
-      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6VUVoYmYyMEdHTmxqM1paaDM0VW4wU09GT3BwYUtCM3lFaTRDSnBLSTg3c0NmaHFneENKYmlhOVU5dVpYajFhVzhwRHpzV3NrWUpYbDd3MThUT1ZlMTBlL2R3KzZ4bUswOGZRZENBPT0/runV3dl",
-      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=bellroy.com&fallback=true&opaque=true&height=180&type=cropped&width=180",
-      "source": "single-use",
-      "emailMessageId": "1a24bd82a6c9641c",
-      "emailDate": "2026-12-06T14:53:07.000Z"
-    },
-    {
       "merchant": "L.L.Bean",
       "percentBack": 20,
       "dollarBack": null,
@@ -310,20 +338,6 @@
       "source": "single-use",
       "emailMessageId": "1a248c716f57032b",
       "emailDate": "2026-12-06T00:35:36.000Z"
-    },
-    {
-      "merchant": "KitchenAid - Countertop Appliances",
-      "percentBack": 15,
-      "dollarBack": null,
-      "capAmount": null,
-      "wasPercent": null,
-      "lastViewed": null,
-      "expiresAt": "2026-12-12T07:00:00.000Z",
-      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6MmN4OXF0S2RiTmtBRGhVYllhb1ppblNxS2xDRUtKcUM5VnpPeWphQU1ZSnBlYnVlOEl4TlNpVVdXVVF6bnlFbUw4NklEMkdYSUo0RTNKRGhSYXNhRXMxYlBDci9aVThPK1hsRWlnPT0/runV3dl",
-      "logoUrl": "https://cdn.capitaloneshopping.com/wikibuy-assets/images/dynamic-assets/cta.kitchenaid.com/5c48cfcb-9b19-4e5d-a098-8b0633913ef2.gif",
-      "source": "single-use",
-      "emailMessageId": "1a2557df4e515d62",
-      "emailDate": "2026-12-08T11:50:47.000Z"
     },
     {
       "merchant": "Oriental Trading",
@@ -424,6 +438,20 @@
       "emailDate": "2026-12-07T20:50:26.000Z"
     },
     {
+      "merchant": "Bellroy",
+      "percentBack": 14,
+      "dollarBack": null,
+      "capAmount": null,
+      "wasPercent": 2,
+      "lastViewed": "November 7",
+      "expiresAt": "2026-12-12T07:00:00.000Z",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6UGZVMitPcXp5UGlrRVZGUGtzMmNHNU5yNVFWVGM3bGJhWGZ1T0tVbVI1QkxsbDh3dUVaYnJveTR1M0EzdDhVeUUzczZZN1Z4WlJGNFRYM0JwdXNuRkhyV2d4RjdFTGtySHVwUitBPT0/runV3dl",
+      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=bellroy.com&width=500&fallback=true&type=cropped&opaque=true",
+      "source": "single-use",
+      "emailMessageId": "1a25628d3c1a2043",
+      "emailDate": "2026-12-08T14:57:25.000Z"
+    },
+    {
       "merchant": "Staples",
       "percentBack": 14,
       "dollarBack": null,
@@ -452,6 +480,20 @@
       "emailDate": "2026-12-07T20:50:26.000Z"
     },
     {
+      "merchant": "Twelve South",
+      "percentBack": 13,
+      "dollarBack": null,
+      "capAmount": null,
+      "wasPercent": 2,
+      "lastViewed": null,
+      "expiresAt": "2026-12-12T07:00:00.000Z",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6VlUrOTYrTmxQcUk5QzNPaU5zVEtZRHJuOHlkNzArUTNPNDd0MDlOVzNNT2VxUXBjNmtHSXcrcTRGTkdpMm9MdUI4N1ZiWVYvZHFkMzJDMEE4QWpQUnducEJOTFpmeWRRQUFIYnNBPT0/runV3dl",
+      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=twelvesouth.com&fallback=true&opaque=true&height=180&type=cropped&width=180",
+      "source": "single-use",
+      "emailMessageId": "1a25628d3c1a2043",
+      "emailDate": "2026-12-08T14:57:25.000Z"
+    },
+    {
       "merchant": "AliExpress",
       "percentBack": 13,
       "dollarBack": null,
@@ -464,6 +506,20 @@
       "source": "personalized",
       "emailMessageId": "1a25245a8eeeb06e",
       "emailDate": "2026-12-07T20:50:26.000Z"
+    },
+    {
+      "merchant": "Amazfit",
+      "percentBack": 12.5,
+      "dollarBack": null,
+      "capAmount": null,
+      "wasPercent": null,
+      "lastViewed": null,
+      "expiresAt": "2026-12-12T07:00:00.000Z",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6aWEvOGtZeWt6YmpOMWdzd1Q2VTVyT1JCQ2lNSDlnTE5wdHluVjJBZG9HZFp2dHhER3A3aGg1KzRXN05GUGlJU2llY0piUkpEcUt6dm1ZM2ozSXdhWCt6NWxhRC9wdW43ZS9sbTV3PT0/runV3dl",
+      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=us.amazfit.com&fallback=true&opaque=true&height=180&type=cropped&width=180",
+      "source": "single-use",
+      "emailMessageId": "1a25628d3c1a2043",
+      "emailDate": "2026-12-08T14:57:25.000Z"
     },
     {
       "merchant": "Fable Pets",
@@ -492,6 +548,20 @@
       "source": "single-use",
       "emailMessageId": "1a248c716f57032b",
       "emailDate": "2026-12-06T00:35:36.000Z"
+    },
+    {
+      "merchant": "NOMAD Goods",
+      "percentBack": 11,
+      "dollarBack": null,
+      "capAmount": null,
+      "wasPercent": 1,
+      "lastViewed": null,
+      "expiresAt": "2026-12-12T07:00:00.000Z",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6Z3ZlZi92REM4eThwTnJWZnA4ODA2M0FTMnhSc1BRSlFSVFpWUWV4MCtPRnppL0JTRnMwanpMTitMb2pTTzFOaENBQkduMFNMaWFpOFJkR2d4aGFPaDVyZWFVNU5neVBDdmRpOHJ3PT0/runV3dl",
+      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=nomadgoods.com&fallback=true&opaque=true&height=180&type=cropped&width=180",
+      "source": "single-use",
+      "emailMessageId": "1a25628d3c1a2043",
+      "emailDate": "2026-12-08T14:57:25.000Z"
     },
     {
       "merchant": "Shopbop",
@@ -718,6 +788,20 @@
       "emailDate": "2026-12-05T16:42:17.000Z"
     },
     {
+      "merchant": "Best Buy",
+      "percentBack": 5,
+      "dollarBack": null,
+      "capAmount": null,
+      "wasPercent": 1,
+      "lastViewed": "November 14",
+      "expiresAt": "2026-12-12T07:00:00.000Z",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6ODNYRmdJeEMwcnlsK3JlME1xbVZsd1pza1h0VEFiNkVWUEZhWE9pSGU3YmsyUG9sRWs1QVZXR3FBazlKbEZZQ2dZQVNsSDlJU2pzQm1yNVhGeDFWRUZ3THIzUWhRc3lZTExZa21BPT0/runV3dl",
+      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=bestbuy.com&fallback=true&opaque=true&height=180&type=cropped&width=180",
+      "source": "single-use",
+      "emailMessageId": "1a25628d3c1a2043",
+      "emailDate": "2026-12-08T14:57:25.000Z"
+    },
+    {
       "merchant": "VEVOR",
       "percentBack": 5,
       "dollarBack": null,
@@ -730,20 +814,6 @@
       "source": "single-use",
       "emailMessageId": "1a25245a8eeeb06e",
       "emailDate": "2026-12-07T20:50:26.000Z"
-    },
-    {
-      "merchant": "Best Buy",
-      "percentBack": 5,
-      "dollarBack": null,
-      "capAmount": null,
-      "wasPercent": 1,
-      "lastViewed": "November 14",
-      "expiresAt": "2026-12-10T07:00:00.000Z",
-      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6T0NlQWRSc3hqcDEzcy9lTFU1elhsa3F1T0pteE9VTGdNOHdQMW1KNUhYM2ZaajZaN0I2NnAwVmljUXd3ZFhJZXA0Y1BhMWJzR1NYdzh4R2F1cXBYajBmQXQ4S2hVU1ZPSERZUHFRPT0/runV3dl",
-      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=bestbuy.com&width=500&fallback=true&type=cropped&opaque=true",
-      "source": "single-use",
-      "emailMessageId": "1a24b383918ff71c",
-      "emailDate": "2026-12-06T11:58:25.000Z"
     },
     {
       "merchant": "Airport Parking",
