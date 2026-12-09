@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-09T11:18:06.372Z",
-  "sourceCount": 39,
+  "lastUpdated": "2026-12-09T12:18:09.384Z",
+  "sourceCount": 40,
   "parseFailures": 0,
   "offers": [
     {
@@ -10,12 +10,12 @@
       "capAmount": null,
       "wasPercent": null,
       "lastViewed": null,
-      "expiresAt": "2026-12-13T07:00:00.000Z",
-      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6WkhPbWZqbWE4WG53dFZzb0F5T1l5UFo0OWk1L2ZoUkNOL1VkK2MrbnF1cXRLQXp6Q2JYZEI0d1Y5V3hQOWRDTis4b3FjVGVNUUdCWU4rdkd1KzdqSEk0eVhTblIrNnZsYkYwWkV3PT0/runV3dl",
-      "logoUrl": "https://cdn.capitaloneshopping.com/wikibuy-assets/images/dynamic-assets/serta.com/e3e056c4-c0de-4876-a135-176a2c752b97.gif",
-      "source": "single-use",
-      "emailMessageId": "1a25a18d79a11d1e",
-      "emailDate": "2026-12-09T09:18:26.000Z"
+      "expiresAt": "2026-12-10T07:00:00.000Z",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6NiszdXplaStlblRaVDBkVjg5MFUyZEIxMm82V0h2ak9KUHdwclBPbktPTVZzMDQ5UHpqL0dwMUhvQVRaME1EdXlOc3hLL2ppWTFjYkFvam1lNXZTeG1zN1gxRW5RSWtmTTlaVWR3PT0/runV3dl",
+      "logoUrl": "https://cdn.capitaloneshopping.com/wikibuy-assets/images/upload_content/99634419f22c9615c0905e9a.png",
+      "source": "todays-top",
+      "emailMessageId": "1a25aa9cbe3b2daa",
+      "emailDate": "2026-12-09T11:56:46.000Z"
     },
     {
       "merchant": "Buckle",
@@ -44,6 +44,34 @@
       "source": "single-use",
       "emailMessageId": "1a24bd82a6c9641c",
       "emailDate": "2026-12-06T14:53:07.000Z"
+    },
+    {
+      "merchant": "Puffy Mattress",
+      "percentBack": 30,
+      "dollarBack": null,
+      "capAmount": null,
+      "wasPercent": 6,
+      "lastViewed": null,
+      "expiresAt": "2026-12-13T07:00:00.000Z",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6a0lrUGNtc3pmMHIxU3Z5eWVTODhPN1hxYVExN3FuZCtaTWFCL2xtOFVQOGNsSE9WV1JlVFVkdXovYXlzZkdQM2JjZ1E5V3Mrc3hQRUFrRjJwZWtzaWdLcDNJK3FXRElPdHlxdFBBPT0/runV3dl",
+      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=puffy.com&fallback=true&opaque=true&height=180&type=cropped&width=180",
+      "source": "single-use",
+      "emailMessageId": "1a25aa9cbe3b2daa",
+      "emailDate": "2026-12-09T11:56:46.000Z"
+    },
+    {
+      "merchant": "Beautyrest",
+      "percentBack": 30,
+      "dollarBack": null,
+      "capAmount": null,
+      "wasPercent": 5,
+      "lastViewed": null,
+      "expiresAt": "2026-12-13T07:00:00.000Z",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6MWE1UzFJcnNJZkRtUXRPL2VHTGtJQlBia1lhY0RMTnE0Ly9CbEpObmZpeHpJZk52ejBJY3pQMVNjdDBiSHh4ZEh0YjIvWHA0b3JZK1pDRktVR3ozOEk4ckZsMzNvU1labTA2UDZnPT0/runV3dl",
+      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=beautyrest.com&fallback=true&opaque=true&height=180&type=cropped&width=180",
+      "source": "single-use",
+      "emailMessageId": "1a25aa9cbe3b2daa",
+      "emailDate": "2026-12-09T11:56:46.000Z"
     },
     {
       "merchant": "KitchenAid - Countertop Appliances",
@@ -193,11 +221,11 @@
       "wasPercent": null,
       "lastViewed": null,
       "expiresAt": "2026-12-10T07:00:00.000Z",
-      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6eHZMaVRta0xBQlp3QkdCVVhRcGNRNlBlbXJBRk14UHlzUmpMM3J2UVBoSzhWS3IrYUlqdGpSNzZIYUhlQlJ2a0dad3Faem9TUHY5S0pBRmNGdDY3V0d6c2lRRUZmcVBzTmxmK3JBPT0/runV3dl",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6MDNlUkN1ZzJESWR2ZEl5Y0sxakN6S0lReHMyRXlSYy8va3hsekRWUi9iUjM2NHlFUkpZaDRXZFpSS21MTENiRnpjbk93N2lHOWZheFZIdkFEbkRHWTRnZHFPdjRnMW9USlEvbmt3PT0/runV3dl",
       "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=iherb.com&width=300",
       "source": "todays-top",
-      "emailMessageId": "1a25a18d79a11d1e",
-      "emailDate": "2026-12-09T09:18:26.000Z"
+      "emailMessageId": "1a25aa9cbe3b2daa",
+      "emailDate": "2026-12-09T11:56:46.000Z"
     },
     {
       "merchant": "Petal & Pup",
@@ -324,6 +352,20 @@
       "source": "single-use",
       "emailMessageId": "1a24caddcb3b23f6",
       "emailDate": "2026-12-06T18:46:31.000Z"
+    },
+    {
+      "merchant": "Tuft & Needle",
+      "percentBack": 15,
+      "dollarBack": null,
+      "capAmount": null,
+      "wasPercent": 6,
+      "lastViewed": null,
+      "expiresAt": "2026-12-13T07:00:00.000Z",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6MW40Z3YzaHhHNGwrUFJHMzhRRzJOQWo3SWFjUFlRNU1qRGd3c3VvWlFsLzZJVUUwV3c5cXNWL1JKMXY0NUhlbmlQTzV5VnZraWtnRTdHdWRVUzBBZ09yZTVuN2cwWTVMa0J4UFJBPT0/runV3dl",
+      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=tuftandneedle.com&fallback=true&opaque=true&height=180&type=cropped&width=180",
+      "source": "single-use",
+      "emailMessageId": "1a25aa9cbe3b2daa",
+      "emailDate": "2026-12-09T11:56:46.000Z"
     },
     {
       "merchant": "Instacart",
@@ -718,6 +760,34 @@
       "emailDate": "2026-12-07T16:42:37.000Z"
     },
     {
+      "merchant": "Stearns and Foster",
+      "percentBack": 3,
+      "dollarBack": null,
+      "capAmount": null,
+      "wasPercent": 1,
+      "lastViewed": null,
+      "expiresAt": "2026-12-13T07:00:00.000Z",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6UENZVVVjT3hZdEQwZ3lLd3NsSFVzakczR2F6YWpHZHpabGVNY2ZFQWpRZlE3ZVRReHhnekJHRjNDR21QZHNLcEIySzVLQU9MeEV3ZThIcWcrMEdLM2M0WWgycklKMHZtZ0tjQkl3PT0/runV3dl",
+      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=stearnsandfoster.com&fallback=true&opaque=true&height=180&type=cropped&width=180",
+      "source": "single-use",
+      "emailMessageId": "1a25aa9cbe3b2daa",
+      "emailDate": "2026-12-09T11:56:46.000Z"
+    },
+    {
+      "merchant": "Sealy",
+      "percentBack": 3,
+      "dollarBack": null,
+      "capAmount": null,
+      "wasPercent": 2,
+      "lastViewed": null,
+      "expiresAt": "2026-12-13T07:00:00.000Z",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6akdhTWxpY05QdDdNNmtyWG1UV2Uvc0FnZ3pqSFpTdkt6LzlKR0ZMVjFCWDNndlJZcW42QllaMzBsZ2V5dCtFcW1NWC9nOW8rZnROZ0hUbmxUWE5WazVsZndOS25DNmpmcE5kc2RBPT0/runV3dl",
+      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=sealy.com&fallback=true&opaque=true&height=180&type=cropped&width=180",
+      "source": "single-use",
+      "emailMessageId": "1a25aa9cbe3b2daa",
+      "emailDate": "2026-12-09T11:56:46.000Z"
+    },
+    {
       "merchant": "Sears",
       "percentBack": 3,
       "dollarBack": null,
@@ -744,6 +814,20 @@
       "source": "single-use",
       "emailMessageId": "1a25245a8eeeb06e",
       "emailDate": "2026-12-07T20:50:26.000Z"
+    },
+    {
+      "merchant": "Titan",
+      "percentBack": 2,
+      "dollarBack": null,
+      "capAmount": null,
+      "wasPercent": 1,
+      "lastViewed": null,
+      "expiresAt": "2026-12-13T07:00:00.000Z",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6ZkYvM0Irdmg3ZW43Q3lDRGRqdHdpbXdrRStiVGxIM3RpYmsvTkZseSs1bjc0ZHh6emgvZDE0QTU1Y0JCVkExalhwUUdXb2hNNzdOWTBiQ0N6a05Fa3A0Q21TaVc0QXp0NkpZb0RBPT0/runV3dl",
+      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=titanmattress.com&fallback=true&opaque=true&height=180&type=cropped&width=180",
+      "source": "single-use",
+      "emailMessageId": "1a25aa9cbe3b2daa",
+      "emailDate": "2026-12-09T11:56:46.000Z"
     },
     {
       "merchant": "DHgate",
