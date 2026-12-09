@@ -1,8 +1,22 @@
 {
-  "lastUpdated": "2026-12-09T09:18:11.088Z",
-  "sourceCount": 38,
+  "lastUpdated": "2026-12-09T10:18:09.263Z",
+  "sourceCount": 39,
   "parseFailures": 0,
   "offers": [
+    {
+      "merchant": "Serta",
+      "percentBack": 70,
+      "dollarBack": null,
+      "capAmount": null,
+      "wasPercent": null,
+      "lastViewed": null,
+      "expiresAt": "2026-12-13T07:00:00.000Z",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6WkhPbWZqbWE4WG53dFZzb0F5T1l5UFo0OWk1L2ZoUkNOL1VkK2MrbnF1cXRLQXp6Q2JYZEI0d1Y5V3hQOWRDTis4b3FjVGVNUUdCWU4rdkd1KzdqSEk0eVhTblIrNnZsYkYwWkV3PT0/runV3dl",
+      "logoUrl": "https://cdn.capitaloneshopping.com/wikibuy-assets/images/dynamic-assets/serta.com/e3e056c4-c0de-4876-a135-176a2c752b97.gif",
+      "source": "single-use",
+      "emailMessageId": "1a25a18d79a11d1e",
+      "emailDate": "2026-12-09T09:18:26.000Z"
+    },
     {
       "merchant": "Buckle",
       "percentBack": 40.5,
@@ -158,6 +172,34 @@
       "emailDate": "2026-12-07T20:50:26.000Z"
     },
     {
+      "merchant": "DoorDash",
+      "percentBack": 25.5,
+      "dollarBack": null,
+      "capAmount": null,
+      "wasPercent": null,
+      "lastViewed": null,
+      "expiresAt": "2026-12-13T07:00:00.000Z",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6dTltZUNpMEJnNFVHa1lMWTZwM2czbnp6ZHJldjZDZno1R014dm5MZE9GRkYvUFhMY0F0UWpJbjJmOVdsdEJkR3hjeFpYT2k5dXptcmZzaTJEclFNbGplU01YQVpFRmNuS1NrSzRnPT0/runV3dl",
+      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=doordash.com&fallback=true&opaque=true&height=180&type=cropped&width=180",
+      "source": "single-use",
+      "emailMessageId": "1a25a18d79a11d1e",
+      "emailDate": "2026-12-09T09:18:26.000Z"
+    },
+    {
+      "merchant": "iHerb",
+      "percentBack": 25,
+      "dollarBack": null,
+      "capAmount": null,
+      "wasPercent": null,
+      "lastViewed": null,
+      "expiresAt": "2026-12-10T07:00:00.000Z",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6eHZMaVRta0xBQlp3QkdCVVhRcGNRNlBlbXJBRk14UHlzUmpMM3J2UVBoSzhWS3IrYUlqdGpSNzZIYUhlQlJ2a0dad3Faem9TUHY5S0pBRmNGdDY3V0d6c2lRRUZmcVBzTmxmK3JBPT0/runV3dl",
+      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=iherb.com&width=300",
+      "source": "todays-top",
+      "emailMessageId": "1a25a18d79a11d1e",
+      "emailDate": "2026-12-09T09:18:26.000Z"
+    },
+    {
       "merchant": "Petal & Pup",
       "percentBack": 25,
       "dollarBack": null,
@@ -282,6 +324,20 @@
       "source": "single-use",
       "emailMessageId": "1a24caddcb3b23f6",
       "emailDate": "2026-12-06T18:46:31.000Z"
+    },
+    {
+      "merchant": "Instacart",
+      "percentBack": 15,
+      "dollarBack": null,
+      "capAmount": null,
+      "wasPercent": null,
+      "lastViewed": null,
+      "expiresAt": "2026-12-13T07:00:00.000Z",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6bjFsd1pGbnYxTU9BQ2c1OTFXT0k0MzY1cTI2bmdSVnRoVmVSMlZDTzZVZEVMcnk3T0FNMDY2Mk1xOHZXQTlLamZ5K1hrSmJKaFhjZ1dmY0ovOW9XcWRvZFVCamFZd2p0K3hvMGRBPT0/runV3dl",
+      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=instacart.com&fallback=true&opaque=true&height=180&type=cropped&width=180",
+      "source": "single-use",
+      "emailMessageId": "1a25a18d79a11d1e",
+      "emailDate": "2026-12-09T09:18:26.000Z"
     },
     {
       "merchant": "Oriental Trading",
@@ -452,6 +508,20 @@
       "emailDate": "2026-12-06T18:46:31.000Z"
     },
     {
+      "merchant": "Blue Apron",
+      "percentBack": 10,
+      "dollarBack": null,
+      "capAmount": null,
+      "wasPercent": 2,
+      "lastViewed": null,
+      "expiresAt": "2026-12-13T07:00:00.000Z",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6aFlnRVRlbmZWanBWaXlqSlZXNmdKZlJFb1h5QTBNT2NzR2htUlk0S3lBNExKOUN4WVJtaGpZb0pWM2d2dHE1aGhleTFycllKbUYvMHFXbTl6RGR6WmxPeGVXQW44emlaWmh0WTd3PT0/runV3dl",
+      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=blueapron.com&fallback=true&opaque=true&height=180&type=cropped&width=180",
+      "source": "single-use",
+      "emailMessageId": "1a25a18d79a11d1e",
+      "emailDate": "2026-12-09T09:18:26.000Z"
+    },
+    {
       "merchant": "Viator, a Tripadvisor company",
       "percentBack": 10,
       "dollarBack": null,
@@ -598,12 +668,12 @@
       "capAmount": null,
       "wasPercent": 1,
       "lastViewed": "November 14",
-      "expiresAt": "2026-12-12T07:00:00.000Z",
-      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6ODNYRmdJeEMwcnlsK3JlME1xbVZsd1pza1h0VEFiNkVWUEZhWE9pSGU3YmsyUG9sRWs1QVZXR3FBazlKbEZZQ2dZQVNsSDlJU2pzQm1yNVhGeDFWRUZ3THIzUWhRc3lZTExZa21BPT0/runV3dl",
+      "expiresAt": "2026-12-13T07:00:00.000Z",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6L245aFZqdVN3bDB4RjRNT2Z6WEFJZW5TdXJ2YzVGREo1MUUxUnRXR0M0cXNsTlE4U2NpN0ZBSFFGZENjOW1YT3V0U3RBTkRRelVicGU1UVB5ZXhJQzZNb1hYd1FRN0dOYXYybTZ3PT0/runV3dl",
       "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=bestbuy.com&fallback=true&opaque=true&height=180&type=cropped&width=180",
       "source": "single-use",
-      "emailMessageId": "1a25628d3c1a2043",
-      "emailDate": "2026-12-08T14:57:25.000Z"
+      "emailMessageId": "1a25a18d79a11d1e",
+      "emailDate": "2026-12-09T09:18:26.000Z"
     },
     {
       "merchant": "VEVOR",
@@ -716,6 +786,20 @@
       "source": "single-use",
       "emailMessageId": "1a25245a8eeeb06e",
       "emailDate": "2026-12-07T20:50:26.000Z"
+    },
+    {
+      "merchant": "Uber Eats",
+      "percentBack": null,
+      "dollarBack": 36,
+      "capAmount": null,
+      "wasPercent": null,
+      "lastViewed": null,
+      "expiresAt": "2026-12-13T07:00:00.000Z",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6RExacEdQNnB1K0FQT1ZqV0NYaU4xQzdtTng3T0d5MlZpc3kyclRwR2NCZGNYblNYdGFuWFRld1AyaEJBWEZhUVd2WWd2bGc0VEVjRHhPeDJUcno0N0YvZ25PZVF6STFNV2p5WXJnPT0/runV3dl",
+      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=ubereats.com&fallback=true&opaque=true&type=cropped&width=500",
+      "source": "single-use",
+      "emailMessageId": "1a25a18d79a11d1e",
+      "emailDate": "2026-12-09T09:18:26.000Z"
     }
   ],
   "upcomingReveals": []
