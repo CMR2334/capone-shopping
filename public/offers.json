@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-11T16:18:07.356Z",
-  "sourceCount": 36,
+  "lastUpdated": "2026-12-11T17:18:08.733Z",
+  "sourceCount": 37,
   "parseFailures": 0,
   "offers": [
     {
@@ -340,6 +340,20 @@
       "emailDate": "2026-12-08T14:57:25.000Z"
     },
     {
+      "merchant": "PetSmart",
+      "percentBack": 12,
+      "dollarBack": null,
+      "capAmount": null,
+      "wasPercent": null,
+      "lastViewed": null,
+      "expiresAt": "2026-12-15T07:00:00.000Z",
+      "activationUrl": null,
+      "logoUrl": null,
+      "source": "single-use",
+      "emailMessageId": "1a2660ad631a9dbf",
+      "emailDate": "2026-12-11T16:58:35.000Z"
+    },
+    {
       "merchant": "NOMAD Goods",
       "percentBack": 11,
       "dollarBack": null,
@@ -506,20 +520,6 @@
       "source": "single-use",
       "emailMessageId": "1a2557df4e515d62",
       "emailDate": "2026-12-08T11:50:47.000Z"
-    },
-    {
-      "merchant": "PetSmart",
-      "percentBack": 5.5,
-      "dollarBack": null,
-      "capAmount": null,
-      "wasPercent": 2,
-      "lastViewed": "November 7",
-      "expiresAt": "2026-12-13T07:00:00.000Z",
-      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6SnRId2RseE5kdzQwKzh2aWgzWVRyYlI5aHdjWHZObU5USENzdWVkRlI4OUxYZU53bnJ3YXVFbHFrS2E5UVhxTmt1ZDg4dTBnWld3QmU3ZTdGaFpFWlo3bkNmQ1lyZGhFYzdXREJBPT0/runV3dl",
-      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=petsmart.com&width=500&fallback=true&type=cropped&opaque=true",
-      "source": "single-use",
-      "emailMessageId": "1a25b6240209ee43",
-      "emailDate": "2026-12-09T15:18:14.000Z"
     },
     {
       "merchant": "Stearns and Foster",
