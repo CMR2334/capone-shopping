@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-12T14:18:21.006Z",
-  "sourceCount": 33,
+  "lastUpdated": "2026-12-12T15:18:14.838Z",
+  "sourceCount": 34,
   "parseFailures": 0,
   "offers": [
     {
@@ -16,6 +16,20 @@
       "source": "single-use",
       "emailMessageId": "1a25d5dbeddef1c3",
       "emailDate": "2026-12-10T00:32:34.000Z"
+    },
+    {
+      "merchant": "Neiman Marcus",
+      "percentBack": 30,
+      "dollarBack": null,
+      "capAmount": null,
+      "wasPercent": null,
+      "lastViewed": null,
+      "expiresAt": "2026-12-16T07:00:00.000Z",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6WHdVczNzZ1JLOTRiVlNKQTlYTnEyNGd4aW94UnYyR0NjY3VtbCtDdEdnY1Fla3lDdVRTYk5xVVZicURDbWtaUy9uNTdxOUJ0US9jMUhDQzl1Z2E1T1kzd3h6eWtmUUVDRVkyTDBnPT0/runV3dl",
+      "logoUrl": "https://cdn.capitaloneshopping.com/wikibuy-assets/images/dynamic-assets/neimanmarcus.com/23beee00-6eb0-48f2-9801-81bbcc8ef035.gif",
+      "source": "single-use",
+      "emailMessageId": "1a26ab62829d073f",
+      "emailDate": "2026-12-12T14:44:12.000Z"
     },
     {
       "merchant": "Tire Agent",
@@ -74,6 +88,20 @@
       "emailDate": "2026-12-09T09:18:26.000Z"
     },
     {
+      "merchant": "Viator, a Tripadvisor company",
+      "percentBack": 25,
+      "dollarBack": null,
+      "capAmount": null,
+      "wasPercent": null,
+      "lastViewed": null,
+      "expiresAt": "2026-12-16T07:00:00.000Z",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6WHBEampQOEh3OFU4QmliWVhhR3VaNWRxb3hIb1dPbU43R3dsN1I4NWxlSUtVWlZrM25qNXFGNmJwQ1dLekc4VnJJc0lHd3FpZmo0VWt0dFQ5Umt1UXpZMTIvK3pMejNRS0xrVnB3PT0/runV3dl",
+      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=viator.com&fallback=true&opaque=true&type=cropped&width=500",
+      "source": "single-use",
+      "emailMessageId": "1a26ab62829d073f",
+      "emailDate": "2026-12-12T14:44:12.000Z"
+    },
+    {
       "merchant": "NOBULL",
       "percentBack": 25,
       "dollarBack": null,
@@ -86,6 +114,34 @@
       "source": "single-use",
       "emailMessageId": "1a25d5dbeddef1c3",
       "emailDate": "2026-12-10T00:32:34.000Z"
+    },
+    {
+      "merchant": "Brooks Running",
+      "percentBack": 22.5,
+      "dollarBack": null,
+      "capAmount": null,
+      "wasPercent": null,
+      "lastViewed": null,
+      "expiresAt": "2026-12-16T07:00:00.000Z",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6bVJCUmNNVndFWFZyYmxPUGNMem54TldGS1Y4dUU1aHFKRUp0aENZL1EveTVoR1RteUoyZjE0OE1oUkNBZHpjNi9tbVRFSVpKZVhsQWhwVk5QSjBuZzJMTFZRamNjZ0EzTlBSajR3PT0/runV3dl",
+      "logoUrl": "https://cdn.capitaloneshopping.com/wikibuy-assets/images/dynamic-assets/brooksrunning.com/655faebe-834d-4ca9-9f66-94e81e350d75.gif",
+      "source": "single-use",
+      "emailMessageId": "1a26ab62829d073f",
+      "emailDate": "2026-12-12T14:44:12.000Z"
+    },
+    {
+      "merchant": "Big Bus Tours",
+      "percentBack": 20,
+      "dollarBack": null,
+      "capAmount": null,
+      "wasPercent": 2,
+      "lastViewed": null,
+      "expiresAt": "2026-12-16T07:00:00.000Z",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6QlBhYzBqWmZ1alR5RWdScklacEVha1BXNURxVzBlQTdIakJLdnRBdXAxSVhWNVZhS1o2bERSa2ViOE1LWEJLaVEvK2NBRnZWN3R4S3J0RksxbFFWRXRhZWZsVUxlV0JvZ0F0YTRRPT0/runV3dl",
+      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=bigbustours.com&fallback=true&opaque=true&height=180&type=cropped&width=180",
+      "source": "single-use",
+      "emailMessageId": "1a26ab62829d073f",
+      "emailDate": "2026-12-12T14:44:12.000Z"
     },
     {
       "merchant": "Walgreens",
@@ -128,20 +184,6 @@
       "source": "single-use",
       "emailMessageId": "1a25d5dbeddef1c3",
       "emailDate": "2026-12-10T00:32:34.000Z"
-    },
-    {
-      "merchant": "Viator, a Tripadvisor company",
-      "percentBack": 15,
-      "dollarBack": null,
-      "capAmount": null,
-      "wasPercent": 3,
-      "lastViewed": "December 1",
-      "expiresAt": "2026-12-14T07:00:00.000Z",
-      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6REFPVGhvR001Q0c5T1VJa0c1ZTg1cWViamFXWmNCT2pqamtMTU5yVjJkNHl1bGlwRllPWDRxQmpaMGplbEt6dXM0M1BCaFZJVUlERUJQOUdWeXF2dlZBeHBEQ0ZpRTg5MExzeDdnPT0/runV3dl",
-      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=viator.com&fallback=true&opaque=true&height=180&type=cropped&width=180",
-      "source": "single-use",
-      "emailMessageId": "1a2608743dfe9d32",
-      "emailDate": "2026-12-10T15:16:46.000Z"
     },
     {
       "merchant": "Truewerk",
@@ -340,6 +382,20 @@
       "emailDate": "2026-12-10T00:32:34.000Z"
     },
     {
+      "merchant": "GetYourGuide",
+      "percentBack": 7.5,
+      "dollarBack": null,
+      "capAmount": null,
+      "wasPercent": 3,
+      "lastViewed": null,
+      "expiresAt": "2026-12-16T07:00:00.000Z",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6cXdxalk4cG9UaUJseW4zOEJJL3BrSkIxS05pWUxNWVp5cjlELzg0djRwTE5oN2dFbFdRWU5SZm9YakZqWVRsSVVUeFNKQUc4dndIUGF2b0tURkZ4bmRRVXh2NERub2JKd2xKSmtRPT0/runV3dl",
+      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=getyourguide.com&fallback=true&opaque=true&height=180&type=cropped&width=180",
+      "source": "single-use",
+      "emailMessageId": "1a26ab62829d073f",
+      "emailDate": "2026-12-12T14:44:12.000Z"
+    },
+    {
       "merchant": "lululemon",
       "percentBack": 7.5,
       "dollarBack": null,
@@ -354,6 +410,20 @@
       "emailDate": "2026-12-10T00:32:34.000Z"
     },
     {
+      "merchant": "Princess Cruises",
+      "percentBack": 6,
+      "dollarBack": null,
+      "capAmount": null,
+      "wasPercent": 0.5,
+      "lastViewed": null,
+      "expiresAt": "2026-12-16T07:00:00.000Z",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6TjhIdTJFSnlaVWdaSElpbGlZUWZYYXZhd2lvVHR6WStCWlJQb2RvT2xBV1JsK1RRdWJ6NC96VWtzdEFJeFdzbTVPaStjcHllUGwzNUZaMGJ0M2x1VTFJQnNkLzJlOXhPVVl5V3p3PT0/runV3dl",
+      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=princess.com&fallback=true&opaque=true&height=180&type=cropped&width=180",
+      "source": "single-use",
+      "emailMessageId": "1a26ab62829d073f",
+      "emailDate": "2026-12-12T14:44:12.000Z"
+    },
+    {
       "merchant": "Best Buy",
       "percentBack": 6,
       "dollarBack": null,
@@ -366,6 +436,20 @@
       "source": "single-use",
       "emailMessageId": "1a25f5bc3f40610c",
       "emailDate": "2026-12-10T09:49:38.000Z"
+    },
+    {
+      "merchant": "Go City Pass",
+      "percentBack": 5,
+      "dollarBack": null,
+      "capAmount": null,
+      "wasPercent": null,
+      "lastViewed": null,
+      "expiresAt": "2026-12-16T07:00:00.000Z",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6RitUNXIxeUZjN1Rid0lUR0F3ZXp0UWtHeXpFdksxVytpZXpON3VxUGdzR2Y0LzhnOVdOTCtOQzhCV0Q4dGhrMk9FUWNBN0hvdGV2Nis0MW9HaHlETytuNmROQndxZlNGUlkvUzNRPT0/runV3dl",
+      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=gocity.com&fallback=true&opaque=true&height=180&type=cropped&width=180",
+      "source": "single-use",
+      "emailMessageId": "1a26ab62829d073f",
+      "emailDate": "2026-12-12T14:44:12.000Z"
     },
     {
       "merchant": "Stearns and Foster",
