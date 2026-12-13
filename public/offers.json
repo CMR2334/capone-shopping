@@ -1,8 +1,22 @@
 {
-  "lastUpdated": "2026-12-13T08:18:17.235Z",
-  "sourceCount": 33,
+  "lastUpdated": "2026-12-13T09:18:13.462Z",
+  "sourceCount": 34,
   "parseFailures": 0,
   "offers": [
+    {
+      "merchant": "Bluemercury",
+      "percentBack": 45,
+      "dollarBack": null,
+      "capAmount": null,
+      "wasPercent": null,
+      "lastViewed": null,
+      "expiresAt": "2026-12-17T07:00:00.000Z",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6OGxoUk1sQzBGZWQwa21ObVgzMkxaVkgydHV4WXorK21uQXV0SERMV3pPK0Rrd3VXT0FsdzFRMVZuQlBRanY4M1V6dzZBcXJDTU5LYisrNFJmVElCVTZTaHpmcW9tVVpSZVZMVlpnPT0/runV3dl",
+      "logoUrl": "https://cdn.capitaloneshopping.com/wikibuy-assets/images/dynamic-assets/bluemercury.com/4fb3fdce-bb8b-47a4-acac-e013994b3556.gif",
+      "source": "single-use",
+      "emailMessageId": "1a26eadcc6340e82",
+      "emailDate": "2026-12-13T09:13:33.000Z"
+    },
     {
       "merchant": "Neiman Marcus",
       "percentBack": 30,
@@ -32,6 +46,34 @@
       "emailDate": "2026-12-10T15:16:46.000Z"
     },
     {
+      "merchant": "DoorDash",
+      "percentBack": 25.5,
+      "dollarBack": null,
+      "capAmount": null,
+      "wasPercent": null,
+      "lastViewed": null,
+      "expiresAt": "2026-12-17T07:00:00.000Z",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6SDNROVgwWFA0Y0hvR3F2VW1pMW05NGtvL2FTRFY0ZS9qZ0hqUjE2VDFTYmxLTWhnRmdGL1FxU0F5elBNVkluWFFFckJURkF4dmNqb1hZN0JwOE1vcW83eE8rTjZXdlFOQ0RaNjlRPT0/runV3dl",
+      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=doordash.com&fallback=true&opaque=true&height=180&type=cropped&width=180",
+      "source": "single-use",
+      "emailMessageId": "1a26eadcc6340e82",
+      "emailDate": "2026-12-13T09:13:33.000Z"
+    },
+    {
+      "merchant": "L.L.Bean",
+      "percentBack": 25,
+      "dollarBack": null,
+      "capAmount": null,
+      "wasPercent": null,
+      "lastViewed": null,
+      "expiresAt": "2026-12-14T07:00:00.000Z",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6d042RWNIUWxmYmtrTHV1RFllZ2xJZElTUXFLWkR3Nlh3c01BRG5EYU1ibytWMDVwWVdUeEUxOVF6K0tZbHVFS0F0Ukp2eHlzUkNNOWlib3BpSzJVQjFnZnlPeVo2OHROdkY3d2h3PT0/runV3dl",
+      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=llbean.com&width=300",
+      "source": "todays-top",
+      "emailMessageId": "1a26eadcc6340e82",
+      "emailDate": "2026-12-13T09:13:33.000Z"
+    },
+    {
       "merchant": "Viator, a Tripadvisor company",
       "percentBack": 25,
       "dollarBack": null,
@@ -44,6 +86,20 @@
       "source": "single-use",
       "emailMessageId": "1a26ab62829d073f",
       "emailDate": "2026-12-12T14:44:12.000Z"
+    },
+    {
+      "merchant": "Instacart",
+      "percentBack": 22.5,
+      "dollarBack": null,
+      "capAmount": null,
+      "wasPercent": null,
+      "lastViewed": null,
+      "expiresAt": "2026-12-17T07:00:00.000Z",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6ZDFnMlNPTndiek5FZ2srb2tYYkZ0ZWpHZ2ZDdTd0bkRTVWFKMm82OWoybExvWENUZVlvZEpQUXVDKzNobzAzWUdmTnlYQVBXSnFrTEN1K0lNZFdjMElHQkVUQTZhUDFQZk5LN01RPT0/runV3dl",
+      "logoUrl": "https://cdn.capitaloneshopping.com/wikibuy-assets/images/dynamic-assets/instacart.com/a79f1943-faa4-469d-8be3-097a1b55ad77.gif",
+      "source": "single-use",
+      "emailMessageId": "1a26eadcc6340e82",
+      "emailDate": "2026-12-13T09:13:33.000Z"
     },
     {
       "merchant": "Brooks Running",
@@ -214,6 +270,20 @@
       "emailDate": "2026-12-10T15:16:46.000Z"
     },
     {
+      "merchant": "Blue Apron",
+      "percentBack": 10,
+      "dollarBack": null,
+      "capAmount": null,
+      "wasPercent": 2,
+      "lastViewed": null,
+      "expiresAt": "2026-12-17T07:00:00.000Z",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6TzFZbjd1ZkJLYzMwc05ocnVRVkZObTd1Z2RwMTBBU2RGWkE5eWtYZUdlZ0dLVFNkTjB5OWRyS1F5ekVSRkdQNGU4d2JmMStaUHlzSDk3RUM4MnBnYnlSTkYydmo1Ui93anlldEZBPT0/runV3dl",
+      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=blueapron.com&fallback=true&opaque=true&height=180&type=cropped&width=180",
+      "source": "single-use",
+      "emailMessageId": "1a26eadcc6340e82",
+      "emailDate": "2026-12-13T09:13:33.000Z"
+    },
+    {
       "merchant": "LG Electronics",
       "percentBack": 10,
       "dollarBack": null,
@@ -380,6 +450,20 @@
       "source": "single-use",
       "emailMessageId": "1a25f5bc3f40610c",
       "emailDate": "2026-12-10T09:49:38.000Z"
+    },
+    {
+      "merchant": "Uber Eats",
+      "percentBack": null,
+      "dollarBack": 50,
+      "capAmount": null,
+      "wasPercent": null,
+      "lastViewed": null,
+      "expiresAt": "2026-12-17T07:00:00.000Z",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6SURsUDlsbi9FSFU5dXU4dllNRU1Qc0xsYXB0WTFUVGttOEFXeUhYbE1xQlJwcUdSUDVabHJ2WExmK1hOUEU0YW1DVWdWQmZZbStObHN4Q3IrdllBL2pXM1hwVkhhay82RUdUK1hnPT0/runV3dl",
+      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=ubereats.com&fallback=true&opaque=true&type=cropped&width=500",
+      "source": "single-use",
+      "emailMessageId": "1a26eadcc6340e82",
+      "emailDate": "2026-12-13T09:13:33.000Z"
     },
     {
       "merchant": "Safelite",
