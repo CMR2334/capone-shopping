@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-15T06:17:55.638Z",
+  "lastUpdated": "2026-12-15T07:17:55.247Z",
   "sourceCount": 27,
   "parseFailures": 0,
   "offers": [
@@ -16,20 +16,6 @@
       "source": "single-use",
       "emailMessageId": "1a271fb289efbd78",
       "emailDate": "2026-12-14T00:36:54.000Z"
-    },
-    {
-      "merchant": "Crocs",
-      "percentBack": 50,
-      "dollarBack": null,
-      "capAmount": null,
-      "wasPercent": null,
-      "lastViewed": null,
-      "expiresAt": "2026-12-15T07:00:00.000Z",
-      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6QnVaSVdiUC9UWUxaSmxqdVJ3N2RkOWZnZTNnNXBERjlYK2R5TFN3VFNiSUc1UkdLWUpHRGRSOFo3Y040NzFqV1ZNNjlvaUFkaWpTdzlxaERnME5kOWR3a0tSWWthVGc5eGVpb0VnPT0/runV3dl",
-      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=crocs.com&width=300",
-      "source": "todays-top",
-      "emailMessageId": "1a274688ba75f18c",
-      "emailDate": "2026-12-14T11:55:37.000Z"
     },
     {
       "merchant": "Tuft + Paw",
