@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-17T06:18:03.502Z",
+  "lastUpdated": "2026-12-17T07:17:53.685Z",
   "sourceCount": 21,
   "parseFailures": 0,
   "offers": [
@@ -16,34 +16,6 @@
       "source": "single-use",
       "emailMessageId": "1a27eac671c79907",
       "emailDate": "2026-12-16T11:45:56.000Z"
-    },
-    {
-      "merchant": "Kate Spade",
-      "percentBack": 60,
-      "dollarBack": null,
-      "capAmount": null,
-      "wasPercent": null,
-      "lastViewed": null,
-      "expiresAt": "2026-12-17T07:00:00.000Z",
-      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6ZGcrbGZuMGRuVzhYUEQwR3lvZ3kyUVpDczFLeFpiMWs0R1gvQi82TUIzV0NOUnB4aTJMUHdydDVNVlQxZytBZXZBeGRDRzZUVGtFbFlwQ3dYWCtDQlhyNXZyUDNZQnJBMUNGNjlnPT0/runV3dl",
-      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=katespade.com&width=300",
-      "source": "todays-top",
-      "emailMessageId": "1a27eac671c79907",
-      "emailDate": "2026-12-16T11:45:56.000Z"
-    },
-    {
-      "merchant": "Belk",
-      "percentBack": 50.5,
-      "dollarBack": null,
-      "capAmount": null,
-      "wasPercent": null,
-      "lastViewed": null,
-      "expiresAt": "2026-12-17T07:00:00.000Z",
-      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6TFJWK3FHQkxLV3ZQR3hmS2trTVhGbVRiTy9YY3hiYjgvanVyV2RaWTZ4YzFXWkdzNFBkRVIrR1BWMmlKVlkzSkNVeXUyQTlNWHpqdkxHQWJwZXNsMEs3cmJPY29hYmM5Tzl4ZURnPT0/runV3dl",
-      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=belk.com&fallback=true&opaque=true&type=cropped&width=500",
-      "source": "single-use",
-      "emailMessageId": "1a271fb289efbd78",
-      "emailDate": "2026-12-14T00:36:54.000Z"
     },
     {
       "merchant": "GetYourGuide",
@@ -74,20 +46,6 @@
       "emailDate": "2026-12-14T11:55:37.000Z"
     },
     {
-      "merchant": "DoorDash",
-      "percentBack": 25.5,
-      "dollarBack": null,
-      "capAmount": null,
-      "wasPercent": null,
-      "lastViewed": null,
-      "expiresAt": "2026-12-17T07:00:00.000Z",
-      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6SDNROVgwWFA0Y0hvR3F2VW1pMW05NGtvL2FTRFY0ZS9qZ0hqUjE2VDFTYmxLTWhnRmdGL1FxU0F5elBNVkluWFFFckJURkF4dmNqb1hZN0JwOE1vcW83eE8rTjZXdlFOQ0RaNjlRPT0/runV3dl",
-      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=doordash.com&fallback=true&opaque=true&height=180&type=cropped&width=180",
-      "source": "single-use",
-      "emailMessageId": "1a26eadcc6340e82",
-      "emailDate": "2026-12-13T09:13:33.000Z"
-    },
-    {
       "merchant": "Viator, a Tripadvisor company",
       "percentBack": 25,
       "dollarBack": null,
@@ -100,34 +58,6 @@
       "source": "single-use",
       "emailMessageId": "1a27eac671c79907",
       "emailDate": "2026-12-16T11:45:56.000Z"
-    },
-    {
-      "merchant": "Bluemercury",
-      "percentBack": 25,
-      "dollarBack": null,
-      "capAmount": null,
-      "wasPercent": null,
-      "lastViewed": null,
-      "expiresAt": "2026-12-17T07:00:00.000Z",
-      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6TDRlUDEwVnM5Ty9vUE9ucWFVWElXWENCMnZ2UDdLdG8vV1gwaFd4RjBwbVc0QUxmL0l4a2ZNekhuMENEelVPa3ZHM0tiN05ZaHNNTGFKNUlwcWpNUElrYWFQOXo2QkRNcHNUaHhBPT0/runV3dl",
-      "logoUrl": "https://cdn.capitaloneshopping.com/wikibuy-assets/images/dynamic-assets/bluemercury.com/4fb3fdce-bb8b-47a4-acac-e013994b3556.gif",
-      "source": "single-use",
-      "emailMessageId": "1a271fb289efbd78",
-      "emailDate": "2026-12-14T00:36:54.000Z"
-    },
-    {
-      "merchant": "Instacart",
-      "percentBack": 22.5,
-      "dollarBack": null,
-      "capAmount": null,
-      "wasPercent": null,
-      "lastViewed": null,
-      "expiresAt": "2026-12-17T07:00:00.000Z",
-      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6WVZ2V2Uxb0Y0RHd1NDVvcmlOTGtBZnc0S21QeHNKR0pFTDc2Zkw4V212T3BKK2VaVEZCNEczdnRBZVQyeHgxZjJUVXY3MlVNQ2U4WnYyaGRmNk85SHlQNGNkd2crS0hYeE81R1FRPT0/runV3dl",
-      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=instacart.com&fallback=true&opaque=true&height=180&type=cropped&width=180",
-      "source": "single-use",
-      "emailMessageId": "1a271fb289efbd78",
-      "emailDate": "2026-12-14T00:36:54.000Z"
     },
     {
       "merchant": "LG Electronics",
@@ -256,20 +186,6 @@
       "emailDate": "2026-12-14T11:55:37.000Z"
     },
     {
-      "merchant": "Blue Apron",
-      "percentBack": 10,
-      "dollarBack": null,
-      "capAmount": null,
-      "wasPercent": 2,
-      "lastViewed": null,
-      "expiresAt": "2026-12-17T07:00:00.000Z",
-      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6TzFZbjd1ZkJLYzMwc05ocnVRVkZObTd1Z2RwMTBBU2RGWkE5eWtYZUdlZ0dLVFNkTjB5OWRyS1F5ekVSRkdQNGU4d2JmMStaUHlzSDk3RUM4MnBnYnlSTkYydmo1Ui93anlldEZBPT0/runV3dl",
-      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=blueapron.com&fallback=true&opaque=true&height=180&type=cropped&width=180",
-      "source": "single-use",
-      "emailMessageId": "1a26eadcc6340e82",
-      "emailDate": "2026-12-13T09:13:33.000Z"
-    },
-    {
       "merchant": "Zesty Paws",
       "percentBack": 8,
       "dollarBack": null,
@@ -352,20 +268,6 @@
       "source": "single-use",
       "emailMessageId": "1a27985059068d38",
       "emailDate": "2026-12-15T11:44:50.000Z"
-    },
-    {
-      "merchant": "Uber Eats",
-      "percentBack": null,
-      "dollarBack": 50,
-      "capAmount": null,
-      "wasPercent": null,
-      "lastViewed": null,
-      "expiresAt": "2026-12-17T07:00:00.000Z",
-      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6YWp6aE1hdkNJWXNobTBpbmxNZThyaVFYcnQzaGVOZGxFNm5Bc1ZWMFVsNjRSYzZnYXFSS3BMbFNJMjJoQlowS2ZOSVFBRnNxMWY2a3BwVy9vbVpGbHlsTWFSR01GVElFQjM3dklRPT0/runV3dl",
-      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=ubereats.com&fallback=true&opaque=true&height=180&type=cropped&width=180",
-      "source": "single-use",
-      "emailMessageId": "1a271fb289efbd78",
-      "emailDate": "2026-12-14T00:36:54.000Z"
     }
   ],
   "upcomingReveals": []
