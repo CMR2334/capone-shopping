@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-17T09:17:55.427Z",
-  "sourceCount": 21,
+  "lastUpdated": "2026-12-17T10:17:58.963Z",
+  "sourceCount": 22,
   "parseFailures": 0,
   "offers": [
     {
@@ -46,6 +46,20 @@
       "emailDate": "2026-12-14T11:55:37.000Z"
     },
     {
+      "merchant": "DoorDash",
+      "percentBack": 25.5,
+      "dollarBack": null,
+      "capAmount": null,
+      "wasPercent": null,
+      "lastViewed": null,
+      "expiresAt": "2026-12-21T07:00:00.000Z",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6U1BVVkxvYVQxR1o0MzlMc1RpbG1VcjNRUEJLdWxyOFRQZDlIeTFpbW5xMlVQVGpuUFNzY0EyemtBbUYxR2srdng0bllGOVdEWlQ2NzYrbEd1bjVFY005MVlVR2Z2Z0RPWXhVT2JRPT0/runV3dl",
+      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=doordash.com&fallback=true&opaque=true&height=180&type=cropped&width=180",
+      "source": "single-use",
+      "emailMessageId": "1a2835bd18d5f36e",
+      "emailDate": "2026-12-17T09:36:01.000Z"
+    },
+    {
       "merchant": "Viator, a Tripadvisor company",
       "percentBack": 25,
       "dollarBack": null,
@@ -86,6 +100,20 @@
       "source": "single-use",
       "emailMessageId": "1a27985059068d38",
       "emailDate": "2026-12-15T11:44:50.000Z"
+    },
+    {
+      "merchant": "Instacart",
+      "percentBack": 18.5,
+      "dollarBack": null,
+      "capAmount": null,
+      "wasPercent": null,
+      "lastViewed": null,
+      "expiresAt": "2026-12-21T07:00:00.000Z",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6ZGI4dVdVQXZBM3lxQnQ0TElLUEpoQlArT09MSjFNd1NtNG1LUldma0h3TWxjaHE1aUhMQmVYa0srSlhiZVEybDZVdFVGaStVZSt2UkJLOHNFc211bTV0ZlNtSUhhY3pheUlNdFR3PT0/runV3dl",
+      "logoUrl": "https://cdn.capitaloneshopping.com/wikibuy-assets/images/dynamic-assets/instacart.com/a79f1943-faa4-469d-8be3-097a1b55ad77.gif",
+      "source": "single-use",
+      "emailMessageId": "1a2835bd18d5f36e",
+      "emailDate": "2026-12-17T09:36:01.000Z"
     },
     {
       "merchant": "Go City Pass",
@@ -158,6 +186,20 @@
       "emailDate": "2026-12-15T11:44:50.000Z"
     },
     {
+      "merchant": "Meta",
+      "percentBack": 14,
+      "dollarBack": null,
+      "capAmount": null,
+      "wasPercent": null,
+      "lastViewed": null,
+      "expiresAt": "2026-12-18T07:00:00.000Z",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6VWlFNkFJUFVvTGZVU3ovN0FyQWNuemZ2SnFMaWpianFsWm9XV3l1eENNdG9sZnp4ZUN0MGZYa20rREZZM0hCNDdwdVBtNHNLVERyVlBtU3RRMlB3aThXcWVsdVV1TkZBYjMwZVhBPT0/runV3dl",
+      "logoUrl": "https://cdn.capitaloneshopping.com/wikibuy-assets/images/dynamic-assets/meta.com/78ed708f-0cb8-43e4-bec6-43df34cd73d0.gif",
+      "source": "todays-top",
+      "emailMessageId": "1a2835bd18d5f36e",
+      "emailDate": "2026-12-17T09:36:01.000Z"
+    },
+    {
       "merchant": "Petco",
       "percentBack": 13,
       "dollarBack": null,
@@ -184,6 +226,20 @@
       "source": "single-use",
       "emailMessageId": "1a274688ba75f18c",
       "emailDate": "2026-12-14T11:55:37.000Z"
+    },
+    {
+      "merchant": "Blue Apron",
+      "percentBack": 10,
+      "dollarBack": null,
+      "capAmount": null,
+      "wasPercent": 2,
+      "lastViewed": null,
+      "expiresAt": "2026-12-21T07:00:00.000Z",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6NjQ4NnMrcTJobUg2NkdaMkwyU21iYXYvY1JwUVdzQVIyeUpPNzY1R2NPaHpNaVowWTg0VHdzQlc5dnVuRzZmWFBDMGNGeTdPRkxQY1pZWHhuYzNVeG5zTVJ6SWpYeG9lOHY1YmJRPT0/runV3dl",
+      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=blueapron.com&fallback=true&opaque=true&height=180&type=cropped&width=180",
+      "source": "single-use",
+      "emailMessageId": "1a2835bd18d5f36e",
+      "emailDate": "2026-12-17T09:36:01.000Z"
     },
     {
       "merchant": "Zesty Paws",
@@ -268,6 +324,20 @@
       "source": "single-use",
       "emailMessageId": "1a27985059068d38",
       "emailDate": "2026-12-15T11:44:50.000Z"
+    },
+    {
+      "merchant": "Uber Eats",
+      "percentBack": null,
+      "dollarBack": 50,
+      "capAmount": null,
+      "wasPercent": null,
+      "lastViewed": null,
+      "expiresAt": "2026-12-21T07:00:00.000Z",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6Qlh3VE1oa1Yxbzg3eSszeVI0c2xKMjlqOXAzZWQ0NEpaUjN1bk1HQllNZ2E0ZXJadXhlcXlMQmU0UklOMDFHSnJqSDNIaEoxODFyTVNrWmFDaFdDSllmdnlUSnhlZDV1R1VXajJBPT0/runV3dl",
+      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=ubereats.com&fallback=true&opaque=true&type=cropped&width=500",
+      "source": "single-use",
+      "emailMessageId": "1a2835bd18d5f36e",
+      "emailDate": "2026-12-17T09:36:01.000Z"
     }
   ],
   "upcomingReveals": []
