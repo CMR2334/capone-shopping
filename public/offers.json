@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-18T06:17:58.724Z",
+  "lastUpdated": "2026-12-18T07:17:56.620Z",
   "sourceCount": 18,
   "parseFailures": 0,
   "offers": [
@@ -30,20 +30,6 @@
       "source": "single-use",
       "emailMessageId": "1a27eac671c79907",
       "emailDate": "2026-12-16T11:45:56.000Z"
-    },
-    {
-      "merchant": "Tuft + Paw",
-      "percentBack": 30,
-      "dollarBack": null,
-      "capAmount": null,
-      "wasPercent": 3,
-      "lastViewed": null,
-      "expiresAt": "2026-12-18T07:00:00.000Z",
-      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6c0hEL3RGaHVScmxSVzRPQjI1OEo2elMya1hWYW1ML3hzc3ZLRXFEU085UVZ5cjN1SFQvNlNSSE9hazYzRmg2TGRNSkR3WTFqT0FTYUhCVVFLZ1lUMHpBYUl2MkNvWmRacDJPZUxnPT0/runV3dl",
-      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=tuftandpaw.com&fallback=true&opaque=true&height=180&type=cropped&width=180",
-      "source": "single-use",
-      "emailMessageId": "1a274688ba75f18c",
-      "emailDate": "2026-12-14T11:55:37.000Z"
     },
     {
       "merchant": "DoorDash",
@@ -144,20 +130,6 @@
       "emailDate": "2026-12-15T11:44:50.000Z"
     },
     {
-      "merchant": "Chewy",
-      "percentBack": 16.5,
-      "dollarBack": null,
-      "capAmount": null,
-      "wasPercent": null,
-      "lastViewed": null,
-      "expiresAt": "2026-12-18T07:00:00.000Z",
-      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6cTRRKzYxTGxHZVBSWHZkaklXT21oa3o1VTgwcXBvRG5zSXAyUHN4R0ZrZTRtWmo0ajRsQmxMamVNdXBGZlRFeDdPZjNkbnhpNzVjOFpwdEQ2UndBV0l4RXJtTzZmUitlSm5QZ3dRPT0/runV3dl",
-      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=chewy.com&fallback=true&opaque=true&type=cropped&width=500",
-      "source": "single-use",
-      "emailMessageId": "1a274688ba75f18c",
-      "emailDate": "2026-12-14T11:55:37.000Z"
-    },
-    {
       "merchant": "Big Bus Tours",
       "percentBack": 16,
       "dollarBack": null,
@@ -186,48 +158,6 @@
       "emailDate": "2026-12-15T11:44:50.000Z"
     },
     {
-      "merchant": "Meta",
-      "percentBack": 14,
-      "dollarBack": null,
-      "capAmount": null,
-      "wasPercent": null,
-      "lastViewed": null,
-      "expiresAt": "2026-12-18T07:00:00.000Z",
-      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6VWlFNkFJUFVvTGZVU3ovN0FyQWNuemZ2SnFMaWpianFsWm9XV3l1eENNdG9sZnp4ZUN0MGZYa20rREZZM0hCNDdwdVBtNHNLVERyVlBtU3RRMlB3aThXcWVsdVV1TkZBYjMwZVhBPT0/runV3dl",
-      "logoUrl": "https://cdn.capitaloneshopping.com/wikibuy-assets/images/dynamic-assets/meta.com/78ed708f-0cb8-43e4-bec6-43df34cd73d0.gif",
-      "source": "todays-top",
-      "emailMessageId": "1a2835bd18d5f36e",
-      "emailDate": "2026-12-17T09:36:01.000Z"
-    },
-    {
-      "merchant": "Petco",
-      "percentBack": 13,
-      "dollarBack": null,
-      "capAmount": null,
-      "wasPercent": 2,
-      "lastViewed": null,
-      "expiresAt": "2026-12-18T07:00:00.000Z",
-      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6TW5pWFc4UFNKNHFvM084TVJ6NWJBam1pQ29uSWpYSENKUHdBMDdsUTUyTHVnOExOTUNpS3ZScUVWTjZrZ2krL3pUVzBpcldUbUVKSjhpaDJGRER1Vjl6SDVhd3JCNE42cVpZVmZnPT0/runV3dl",
-      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=petco.com&fallback=true&opaque=true&height=180&type=cropped&width=180",
-      "source": "single-use",
-      "emailMessageId": "1a274688ba75f18c",
-      "emailDate": "2026-12-14T11:55:37.000Z"
-    },
-    {
-      "merchant": "PetSmart",
-      "percentBack": 10.5,
-      "dollarBack": null,
-      "capAmount": null,
-      "wasPercent": null,
-      "lastViewed": null,
-      "expiresAt": "2026-12-18T07:00:00.000Z",
-      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6cWMxOG1FM2tia1luUGpCVld3cWJTN21uQkpiaHdJdFJPaTFxRkhTNFkwb204d1dzUTdxcTZJeWlQLzFrNytPUDE0Zjg2SnlGcVVSS2cxOVhNNUNsaGgzRGtqbHFDL1JDUjdZYUJRPT0/runV3dl",
-      "logoUrl": "https://cdn.capitaloneshopping.com/wikibuy-assets/images/dynamic-assets/petsmart.com/33d81324-cd50-4d06-a322-0f56dc7ee0ec.gif",
-      "source": "single-use",
-      "emailMessageId": "1a274688ba75f18c",
-      "emailDate": "2026-12-14T11:55:37.000Z"
-    },
-    {
       "merchant": "Blue Apron",
       "percentBack": 10,
       "dollarBack": null,
@@ -242,20 +172,6 @@
       "emailDate": "2026-12-17T09:36:01.000Z"
     },
     {
-      "merchant": "Zesty Paws",
-      "percentBack": 8,
-      "dollarBack": null,
-      "capAmount": null,
-      "wasPercent": 1,
-      "lastViewed": null,
-      "expiresAt": "2026-12-18T07:00:00.000Z",
-      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6WUdCOEpzcllpRXlVdGhhTzhlUWtkUEhLeVBidWpZQTdSZDVCMUZKSEp6aGplTEZzWHpOYlQvUk5rYVcrYXM4SXp4K2p6dEV2RjdDTEF3L1JEd1pvOUdzQjV3dCs5WHNDUXd0eDFBPT0/runV3dl",
-      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=zestypaws.com&fallback=true&opaque=true&height=180&type=cropped&width=180",
-      "source": "single-use",
-      "emailMessageId": "1a274688ba75f18c",
-      "emailDate": "2026-12-14T11:55:37.000Z"
-    },
-    {
       "merchant": "Princess Cruises",
       "percentBack": 6,
       "dollarBack": null,
@@ -268,20 +184,6 @@
       "source": "single-use",
       "emailMessageId": "1a27eac671c79907",
       "emailDate": "2026-12-16T11:45:56.000Z"
-    },
-    {
-      "merchant": "Giftcards.com",
-      "percentBack": 4,
-      "dollarBack": null,
-      "capAmount": 250,
-      "wasPercent": null,
-      "lastViewed": null,
-      "expiresAt": "2026-12-18T07:00:00.000Z",
-      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6Rk80bFgyd09NUVZFbTNIU0paMlZPTWRQLzVaYUFNQjVOL2JEWlA1OG5pK0JDazlDRG9udFQrZlU1UHVTc1VqT01HQWRsa2UzT0twQTdQaUNLVS9rd2lQUWNySmJrMkhxOTI1RlpRPT0/runV3dl",
-      "logoUrl": "https://cdn.capitaloneshopping.com/wikibuy-assets/images/dynamic-assets/giftcards.com/849532b4-1de5-48ba-bf00-3e5da6746074.gif",
-      "source": "personalized",
-      "emailMessageId": "1a274688ba75f18c",
-      "emailDate": "2026-12-14T11:55:37.000Z"
     },
     {
       "merchant": "Best Buy",
