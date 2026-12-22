@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-22T06:18:05.589Z",
+  "lastUpdated": "2026-12-22T07:18:15.105Z",
   "sourceCount": 13,
   "parseFailures": 0,
   "offers": [
@@ -46,34 +46,6 @@
       "emailDate": "2026-12-20T11:50:14.000Z"
     },
     {
-      "merchant": "Tuft + Paw",
-      "percentBack": 25,
-      "dollarBack": null,
-      "capAmount": null,
-      "wasPercent": 3,
-      "lastViewed": null,
-      "expiresAt": "2026-12-22T07:00:00.000Z",
-      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6K1l4WmxpUnhzbGhCR0UzWVNXcnlrQ0QzOVgwTFJQRldPOC9VQk54ZHRYMHVFYjV3aHpmb2tPdldtdG5KTUU4OVR5VjRsVllCdHI1MkpMeTNjU0pXL1Rka1BNVGZiV3d0TVJvSE5RPT0/runV3dl",
-      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=tuftandpaw.com&fallback=true&opaque=true&height=180&type=cropped&width=180",
-      "source": "single-use",
-      "emailMessageId": "1a28886b8d6fcd6c",
-      "emailDate": "2026-12-18T09:40:59.000Z"
-    },
-    {
-      "merchant": "Walgreens",
-      "percentBack": 23,
-      "dollarBack": null,
-      "capAmount": null,
-      "wasPercent": 3,
-      "lastViewed": null,
-      "expiresAt": "2026-12-22T07:00:00.000Z",
-      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6VGxoT2lDVzNiYjRVOWdhbStZd05ReWd4Q3g0emZpcU1tM2RPM0ExMFVWZXlId01uT2ZJYU1aa1o1b29VbVgrZnlYcDl6TytFdFBObFZFTkdRdVRlMm94OGljKytRQVJlMUxxZXlRPT0/runV3dl",
-      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=walgreens.com&fallback=true&opaque=true&height=180&type=cropped&width=180",
-      "source": "single-use",
-      "emailMessageId": "1a28886b8d6fcd6c",
-      "emailDate": "2026-12-18T09:40:59.000Z"
-    },
-    {
       "merchant": "Instacart",
       "percentBack": 18.5,
       "dollarBack": null,
@@ -116,20 +88,6 @@
       "emailDate": "2026-12-20T00:40:47.000Z"
     },
     {
-      "merchant": "Apple",
-      "percentBack": 13,
-      "dollarBack": null,
-      "capAmount": null,
-      "wasPercent": null,
-      "lastViewed": null,
-      "expiresAt": "2026-12-22T07:00:00.000Z",
-      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6UTZCdzV4eWRWWEFjL1pCd0VDODduanBRNkdhZnZoOXFGTXBrRmRMMkZFVTlsclcrSDQ5bDhYNFRtYmZrQ2hHUTNuUU9oL1VxQUoyZEJSdlVlOURaYVNweWUzUkJhcnZuc2tmbDJRPT0/runV3dl",
-      "logoUrl": "https://cdn.capitaloneshopping.com/wikibuy-assets/images/dynamic-assets/apple.com/9c1d8b1b-f1b2-410e-9833-7a90c440ac65.gif",
-      "source": "todays-top",
-      "emailMessageId": "1a29835d0a56c3a7",
-      "emailDate": "2026-12-21T10:46:33.000Z"
-    },
-    {
       "merchant": "Big Bus Tours",
       "percentBack": 11,
       "dollarBack": null,
@@ -142,20 +100,6 @@
       "source": "single-use",
       "emailMessageId": "1a29349c5f27d7f7",
       "emailDate": "2026-12-20T11:50:14.000Z"
-    },
-    {
-      "merchant": "Petco",
-      "percentBack": 10.5,
-      "dollarBack": null,
-      "capAmount": null,
-      "wasPercent": null,
-      "lastViewed": null,
-      "expiresAt": "2026-12-22T07:00:00.000Z",
-      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6bHJxRThCWkVQRzkvTkdJeTF0NUdoVlkyQzhkekd4TkFDcllTK1YzbjBBdGJ4Wk94ODVpdDBDNnNlZDFobXNYQWNqYjZ3MU8zb2RXVGZUT0tJODdteG1PTnhGNE1sbnJkbzVVaTJnPT0/runV3dl",
-      "logoUrl": "https://cdn.capitaloneshopping.com/wikibuy-assets/images/dynamic-assets/petco.com/68040b8b-07de-4bb2-978e-2e32e7b889d4.gif",
-      "source": "single-use",
-      "emailMessageId": "1a28886b8d6fcd6c",
-      "emailDate": "2026-12-18T09:40:59.000Z"
     },
     {
       "merchant": "Blue Apron",
@@ -212,20 +156,6 @@
       "source": "single-use",
       "emailMessageId": "1a290e4de6ce8dcc",
       "emailDate": "2026-12-20T00:40:47.000Z"
-    },
-    {
-      "merchant": "Zesty Paws",
-      "percentBack": 9,
-      "dollarBack": null,
-      "capAmount": null,
-      "wasPercent": 1,
-      "lastViewed": null,
-      "expiresAt": "2026-12-22T07:00:00.000Z",
-      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6aDVPY3hnc3IyS2doWENFWFhBakVDNlNMelUrYVk0eUdVMEtkMFF5T095WXJGcFh1VGQ0Yk9OdUhhYkdKdEM1NDdxTlB3L0pFa0tudkxQVmRPOFZlZlpVOUxqaUVRU2hqR3RLVjlRPT0/runV3dl",
-      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=zestypaws.com&fallback=true&opaque=true&height=180&type=cropped&width=180",
-      "source": "single-use",
-      "emailMessageId": "1a28886b8d6fcd6c",
-      "emailDate": "2026-12-18T09:40:59.000Z"
     },
     {
       "merchant": "L.L.Bean",
