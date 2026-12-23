@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-23T06:17:59.054Z",
+  "lastUpdated": "2026-12-23T07:17:59.204Z",
   "sourceCount": 10,
   "parseFailures": 0,
   "offers": [
@@ -74,20 +74,6 @@
       "emailDate": "2026-12-21T10:46:33.000Z"
     },
     {
-      "merchant": "Zappos",
-      "percentBack": 15,
-      "dollarBack": null,
-      "capAmount": null,
-      "wasPercent": 2,
-      "lastViewed": null,
-      "expiresAt": "2026-12-23T07:00:00.000Z",
-      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6VFQ0Ny9WdkVpRFAwc1JkU2tpMU43UXd5T2Jqb3VtV3RVckllMExMVzM3eWF5MzJpNjFIVTAyK3Y5QTVCSVFSaFdUZEFMK0JZUnFleGIrN3NpRnIwbktYcDYrL1EreTlJY1Y2aTh3PT0/runV3dl",
-      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=zappos.com&fallback=true&opaque=true&height=180&type=cropped&width=180",
-      "source": "single-use",
-      "emailMessageId": "1a290e4de6ce8dcc",
-      "emailDate": "2026-12-20T00:40:47.000Z"
-    },
-    {
       "merchant": "Big Bus Tours",
       "percentBack": 11,
       "dollarBack": null,
@@ -130,62 +116,6 @@
       "emailDate": "2026-12-20T11:50:14.000Z"
     },
     {
-      "merchant": "DICK'S Sporting Goods",
-      "percentBack": 9,
-      "dollarBack": null,
-      "capAmount": null,
-      "wasPercent": null,
-      "lastViewed": null,
-      "expiresAt": "2026-12-23T07:00:00.000Z",
-      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6NGRTZ0NxQlpmSDZoNGpIUW84aGJYV3N1MStLSEVEd2VINjJYM0tlVlJKMUYyYkJJZk5DcEZ2SG1ZOXNZVGlaakhpVk9uUnZKZGlBTGpJR2R1OWdGSEZHZUc0V3cxRGhQdUlVTURBPT0/runV3dl",
-      "logoUrl": "https://cdn.capitaloneshopping.com/wikibuy-assets/images/upload_content/1e46639b2cf45ed1e3f5a776.png",
-      "source": "single-use",
-      "emailMessageId": "1a290e4de6ce8dcc",
-      "emailDate": "2026-12-20T00:40:47.000Z"
-    },
-    {
-      "merchant": "Backcountry",
-      "percentBack": 9,
-      "dollarBack": null,
-      "capAmount": null,
-      "wasPercent": 2,
-      "lastViewed": null,
-      "expiresAt": "2026-12-23T07:00:00.000Z",
-      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6QnRObUcxZHBnLytrcHlKTVQ4Z0pXMTZGanVBalQ3cHBvZExxSXFlKy9YQnBvMi93ejkvZHI0MFNBM0Q0S0hvWnM2M0ErVUNDQ0VBaVZnc0FHNVMydDFUSjNNMjVIUTZPL1R6amZRPT0/runV3dl",
-      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=backcountry.com&fallback=true&opaque=true&height=180&type=cropped&width=180",
-      "source": "single-use",
-      "emailMessageId": "1a290e4de6ce8dcc",
-      "emailDate": "2026-12-20T00:40:47.000Z"
-    },
-    {
-      "merchant": "L.L.Bean",
-      "percentBack": 8,
-      "dollarBack": null,
-      "capAmount": null,
-      "wasPercent": 1,
-      "lastViewed": null,
-      "expiresAt": "2026-12-23T07:00:00.000Z",
-      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6dlFzb09wait3TU5KYXNXT2dIcmlDQmNlOXFZMnJTTzBXM1YvS2FqaGNWSURwTUtOYktWdGdyQmZISWt3K3dmMFI4MGZ6ZTFJWTBxRjhDdHpiWGhuWTh2Q2tEMCtEOEZjT2Q3TEhBPT0/runV3dl",
-      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=llbean.com&fallback=true&opaque=true&height=180&type=cropped&width=180",
-      "source": "single-use",
-      "emailMessageId": "1a290e4de6ce8dcc",
-      "emailDate": "2026-12-20T00:40:47.000Z"
-    },
-    {
-      "merchant": "adidas",
-      "percentBack": 7.5,
-      "dollarBack": null,
-      "capAmount": null,
-      "wasPercent": null,
-      "lastViewed": null,
-      "expiresAt": "2026-12-23T07:00:00.000Z",
-      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6VzEzYkJzSE1wUzU5NU5nMW5aTUk1ZDlqWGxtdE5mWUt3TnhxbHVBai9NWFlZNFRaT2xPb0RQVHJ3K1pkejBQQTY1VFozQW9qSlRZUlkrbUgycGRlb25FVWRKbXdCWEM4ckdvdFlRPT0/runV3dl",
-      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=adidas.com&fallback=true&opaque=true&height=180&type=cropped&width=180",
-      "source": "single-use",
-      "emailMessageId": "1a290e4de6ce8dcc",
-      "emailDate": "2026-12-20T00:40:47.000Z"
-    },
-    {
       "merchant": "Princess Cruises",
       "percentBack": 6,
       "dollarBack": null,
@@ -198,34 +128,6 @@
       "source": "single-use",
       "emailMessageId": "1a29349c5f27d7f7",
       "emailDate": "2026-12-20T11:50:14.000Z"
-    },
-    {
-      "merchant": "Target",
-      "percentBack": 2,
-      "dollarBack": null,
-      "capAmount": null,
-      "wasPercent": 0.5,
-      "lastViewed": null,
-      "expiresAt": "2026-12-23T07:00:00.000Z",
-      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6S3krUHNyak90WHFQTUJZK3RxZTdnUzF3S0pQcjVwcFphN0JQQW1sVnRPb2xBMWhWR1lobVJweEcvaHVkc291cDFVQ2k4SEtscTlqZ2dTTmtISlZMOGhNWDd3aW1mb00ySjk1cWVRPT0/runV3dl",
-      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=target.com&fallback=true&opaque=true&height=180&type=cropped&width=180",
-      "source": "single-use",
-      "emailMessageId": "1a290e4de6ce8dcc",
-      "emailDate": "2026-12-20T00:40:47.000Z"
-    },
-    {
-      "merchant": "New Balance",
-      "percentBack": 1.5,
-      "dollarBack": null,
-      "capAmount": null,
-      "wasPercent": null,
-      "lastViewed": null,
-      "expiresAt": "2026-12-23T07:00:00.000Z",
-      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6TXpaeHdRbG9zUFB5M3g5N0h4RmlDUlFpVlZLZXN0ZHlXTy9Ya3ZxWWVFWFcySndBQjlnd0l3WnBHMEMrTGRrWXo3QzRhYldSVWJ3azVYRkNnaWJ1OU9ITVB0SWkrMU43dFRmUndBPT0/runV3dl",
-      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=newbalance.com&fallback=true&opaque=true&height=180&type=cropped&width=180",
-      "source": "single-use",
-      "emailMessageId": "1a290e4de6ce8dcc",
-      "emailDate": "2026-12-20T00:40:47.000Z"
     },
     {
       "merchant": "Uber Eats",
