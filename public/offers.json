@@ -1,22 +1,8 @@
 {
-  "lastUpdated": "2026-12-25T06:19:17.185Z",
+  "lastUpdated": "2026-12-25T07:18:01.947Z",
   "sourceCount": 9,
   "parseFailures": 0,
   "offers": [
-    {
-      "merchant": "Marc Jacobs",
-      "percentBack": 35,
-      "dollarBack": null,
-      "capAmount": null,
-      "wasPercent": null,
-      "lastViewed": null,
-      "expiresAt": "2026-12-25T07:00:00.000Z",
-      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6TDY4bWdkK1ZQS1RFRHNpZUpTVlcxRXM2dTR6Smtvb3I3bUZlaGhoQU4rRHBSK2liMnM5UDFsT2x6VEt5NThtYUZVZ1hnZlNMUEQ5S3ZIZXNPNldjd2pNQ0pZNVlaNEg0c3R3VmZ3PT0/runV3dl",
-      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=marcjacobs.com&width=300",
-      "source": "todays-top",
-      "emailMessageId": "1a2a7eaae5363bab",
-      "emailDate": "2026-12-24T11:58:24.000Z"
-    },
     {
       "merchant": "Madewell",
       "percentBack": 35,
@@ -30,20 +16,6 @@
       "source": "single-use",
       "emailMessageId": "1a2a7eaae5363bab",
       "emailDate": "2026-12-24T11:58:24.000Z"
-    },
-    {
-      "merchant": "DoorDash",
-      "percentBack": 30,
-      "dollarBack": null,
-      "capAmount": null,
-      "wasPercent": null,
-      "lastViewed": null,
-      "expiresAt": "2026-12-25T07:00:00.000Z",
-      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6M2d1N0U0Rkk4YlZPcGJMQUU5VC9iVW1ZWVg0eG9xOUxqaTZuODh0ei94S0VjSUI0ZkowOXo4WmhLTTd6d2J1bnJKejJ3clNrcVhhOTdMbHZMNjdBc3dLQ1FNRE1MZXAyb1N4anNnPT0/runV3dl",
-      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=doordash.com&fallback=true&opaque=true&height=180&type=cropped&width=180",
-      "source": "single-use",
-      "emailMessageId": "1a29835d0a56c3a7",
-      "emailDate": "2026-12-21T10:46:33.000Z"
     },
     {
       "merchant": "Viator, a Tripadvisor company",
@@ -88,34 +60,6 @@
       "emailDate": "2026-12-24T00:36:53.000Z"
     },
     {
-      "merchant": "Instacart",
-      "percentBack": 18.5,
-      "dollarBack": null,
-      "capAmount": null,
-      "wasPercent": null,
-      "lastViewed": null,
-      "expiresAt": "2026-12-25T07:00:00.000Z",
-      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6Y1JsT1RlZEkzdktPYUY0MkJpV28yTkVuWCtEcWVmT1lCSzFSVmM4R08xdTU5cnA5MDV5UUgyVGZVcVB4YjZ1U205WS9JTzFnV05HUGs5OGNFdUhOMVRUY09WcDFUR1pTRm5IWWx3PT0/runV3dl",
-      "logoUrl": "https://cdn.capitaloneshopping.com/wikibuy-assets/images/dynamic-assets/instacart.com/a79f1943-faa4-469d-8be3-097a1b55ad77.gif",
-      "source": "single-use",
-      "emailMessageId": "1a29835d0a56c3a7",
-      "emailDate": "2026-12-21T10:46:33.000Z"
-    },
-    {
-      "merchant": "Chewy",
-      "percentBack": 15.5,
-      "dollarBack": null,
-      "capAmount": null,
-      "wasPercent": 2,
-      "lastViewed": "November 28",
-      "expiresAt": "2026-12-25T07:00:00.000Z",
-      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6WDlLV0cvcUh2em5SNVNpMkpCMDZlRTAzK2hkWVV5RFQySnhOMUdmNlEzL0p0TUZRNXFUbHJTd0ZNMG1mQ1hMdjhHSVhkcXRGRkRHSlpIUnhCc0kzUWxZdkIwWkpoM3BSVHI0T3p3PT0/runV3dl",
-      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=chewy.com&fallback=true&opaque=true&height=180&type=cropped&width=180",
-      "source": "single-use",
-      "emailMessageId": "1a29835d0a56c3a7",
-      "emailDate": "2026-12-21T10:46:33.000Z"
-    },
-    {
       "merchant": "Big Bus Tours",
       "percentBack": 12,
       "dollarBack": null,
@@ -142,20 +86,6 @@
       "source": "single-use",
       "emailMessageId": "1a2a57abad5cda1e",
       "emailDate": "2026-12-24T00:36:53.000Z"
-    },
-    {
-      "merchant": "Blue Apron",
-      "percentBack": 10,
-      "dollarBack": null,
-      "capAmount": null,
-      "wasPercent": 2,
-      "lastViewed": null,
-      "expiresAt": "2026-12-25T07:00:00.000Z",
-      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6SFErZlU1MXVUQXV1cERXMUkwVmoxY1N1Zys4M2I1YW9qcmtKM1MyNTc0azlWU1VFWHRtdG05L2ZhUHViNkZqeWk2UUc5d29NdkhmUytIbm1YUFYzN2lyZ2I1QkswNFZJSThUdDJRPT0/runV3dl",
-      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=blueapron.com&fallback=true&opaque=true&height=180&type=cropped&width=180",
-      "source": "single-use",
-      "emailMessageId": "1a29835d0a56c3a7",
-      "emailDate": "2026-12-21T10:46:33.000Z"
     },
     {
       "merchant": "Go City Pass",
@@ -254,34 +184,6 @@
       "source": "single-use",
       "emailMessageId": "1a2a57abad5cda1e",
       "emailDate": "2026-12-24T00:36:53.000Z"
-    },
-    {
-      "merchant": "Uber Eats",
-      "percentBack": null,
-      "dollarBack": 50,
-      "capAmount": null,
-      "wasPercent": null,
-      "lastViewed": null,
-      "expiresAt": "2026-12-25T07:00:00.000Z",
-      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6MHZ3bzNqdUREMFN1ak5HTERTT1Axa2d4cFdwakpWeDNMT255NGNJL3RIMWE1c2Q3KzMrbThlYTcwSUZ2Um9ha0FDQ0VMMEdIQWdKTlRxYW1YakNsZVUvNWNMVzBCa1ZPM0x5a2dnPT0/runV3dl",
-      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=ubereats.com&fallback=true&opaque=true&type=cropped&width=500",
-      "source": "single-use",
-      "emailMessageId": "1a29835d0a56c3a7",
-      "emailDate": "2026-12-21T10:46:33.000Z"
-    },
-    {
-      "merchant": "Home Chef",
-      "percentBack": null,
-      "dollarBack": 30,
-      "capAmount": null,
-      "wasPercent": null,
-      "lastViewed": null,
-      "expiresAt": "2026-12-25T07:00:00.000Z",
-      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6bDAzT2FaV0ZqOXVlNTdmM2FCT0tSV3ZYZ2RUVVowWXFkZjZUakNzZDlpb1p6R1dNK2g3UTFUNit2YzhLa1lOdEhDTEZaUUZNMFZQU3NYd1B6L2ZrNkpEN3BidDU1WDkrUjdXdjlBPT0/runV3dl",
-      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=homechef.com&fallback=true&opaque=true&height=180&type=cropped&width=180",
-      "source": "single-use",
-      "emailMessageId": "1a29835d0a56c3a7",
-      "emailDate": "2026-12-21T10:46:33.000Z"
     }
   ],
   "upcomingReveals": []
