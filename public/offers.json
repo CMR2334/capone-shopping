@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-25T11:17:48.114Z",
+  "lastUpdated": "2026-12-25T12:17:56.671Z",
   "sourceCount": 9,
   "parseFailures": 0,
   "offers": [
@@ -16,6 +16,20 @@
       "source": "single-use",
       "emailMessageId": "1a2a7eaae5363bab",
       "emailDate": "2026-12-24T11:58:24.000Z"
+    },
+    {
+      "merchant": "DoorDash",
+      "percentBack": 22.5,
+      "dollarBack": null,
+      "capAmount": null,
+      "wasPercent": null,
+      "lastViewed": null,
+      "expiresAt": "2026-12-29T07:00:00.000Z",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6VVR6WXRaRk93V09maUtxM0VZbEkxK0RxRkUrN0ZXbER0UjNCazlCVERra0MxTlVxeVJtd3M4cmY2RVM3aXpkd1pIRkptWFdqUXlvNVIwTkFpeTNtMTlRaE4yM3YzbE1TQ3pkcW1nPT0/runV3dl",
+      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=doordash.com&fallback=true&opaque=true&height=180&type=cropped&width=180",
+      "source": "single-use",
+      "emailMessageId": "1a2ad00cf612b847",
+      "emailDate": "2026-12-25T11:40:40.000Z"
     },
     {
       "merchant": "Viator, a Tripadvisor company",
@@ -60,6 +74,20 @@
       "emailDate": "2026-12-24T00:36:53.000Z"
     },
     {
+      "merchant": "Instacart",
+      "percentBack": 18.5,
+      "dollarBack": null,
+      "capAmount": null,
+      "wasPercent": null,
+      "lastViewed": null,
+      "expiresAt": "2026-12-29T07:00:00.000Z",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6TndwbnU4VHVQVFcrdGFLcW1PL2pRL01YUjFtWndZRm12MEdCTFpWNitmUkVZRVpWcVNKbUIwaHBpLzlSQzFWeXZDSytoZjIwRVIxbnhEd0Jjc3R0V2VldExnbm5YVHR5NitSL0NRPT0/runV3dl",
+      "logoUrl": "https://cdn.capitaloneshopping.com/wikibuy-assets/images/dynamic-assets/instacart.com/a79f1943-faa4-469d-8be3-097a1b55ad77.gif",
+      "source": "single-use",
+      "emailMessageId": "1a2ad00cf612b847",
+      "emailDate": "2026-12-25T11:40:40.000Z"
+    },
+    {
       "merchant": "Big Bus Tours",
       "percentBack": 12,
       "dollarBack": null,
@@ -86,6 +114,20 @@
       "source": "single-use",
       "emailMessageId": "1a2a57abad5cda1e",
       "emailDate": "2026-12-24T00:36:53.000Z"
+    },
+    {
+      "merchant": "Blue Apron",
+      "percentBack": 10,
+      "dollarBack": null,
+      "capAmount": null,
+      "wasPercent": 2,
+      "lastViewed": null,
+      "expiresAt": "2026-12-29T07:00:00.000Z",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6bENZTS9UeThPMjN3WUpxVk1adTd4bzZVY08vZTlBZHJFNDc3bzZRYk1IKzAvR0RQcHRlMktHbzU2ZStHelgyRi93QitCbHpGdS9KdXJoeXF0cHFTcHZTNjlHUHRCS0dGWThmb2hnPT0/runV3dl",
+      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=blueapron.com&fallback=true&opaque=true&height=180&type=cropped&width=180",
+      "source": "single-use",
+      "emailMessageId": "1a2ad00cf612b847",
+      "emailDate": "2026-12-25T11:40:40.000Z"
     },
     {
       "merchant": "Go City Pass",
@@ -184,6 +226,34 @@
       "source": "single-use",
       "emailMessageId": "1a2a57abad5cda1e",
       "emailDate": "2026-12-24T00:36:53.000Z"
+    },
+    {
+      "merchant": "Uber Eats",
+      "percentBack": null,
+      "dollarBack": 50,
+      "capAmount": null,
+      "wasPercent": null,
+      "lastViewed": null,
+      "expiresAt": "2026-12-29T07:00:00.000Z",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6U0JzNHNJYnhpcDFKODljelBLeE1vMnZ5YjZRWWVjYTN5aEU4NjY3SnFxMlhQL1dkWFI1M1piMTIrK2NUd0JNWmVoZkU1WnFZRm1KdVdNUStGVy9JUWszaDJNVGhCREoxdXhhTEZnPT0/runV3dl",
+      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=ubereats.com&fallback=true&opaque=true&type=cropped&width=500",
+      "source": "single-use",
+      "emailMessageId": "1a2ad00cf612b847",
+      "emailDate": "2026-12-25T11:40:40.000Z"
+    },
+    {
+      "merchant": "Paramount+",
+      "percentBack": null,
+      "dollarBack": 37.5,
+      "capAmount": null,
+      "wasPercent": null,
+      "lastViewed": null,
+      "expiresAt": "2026-12-26T07:00:00.000Z",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6dTZLU0wwS0VyWTc2cXd3Z0dZclJLSlpGUDVaajdRVnBnbmtxd01tYWJURWk0bGlleFpmWjQ0RkZRQWFhV2tFMmVhWVo4SElldCt6c21JMmNNWVdpV1llNGltUFZBUXFwYkJQNVZBPT0/runV3dl",
+      "logoUrl": "https://cdn.capitaloneshopping.com/wikibuy-assets/images/dynamic-assets/paramountplus.com/ba9e9957-7722-444c-8151-8830d6d37cba.gif",
+      "source": "todays-top",
+      "emailMessageId": "1a2ad00cf612b847",
+      "emailDate": "2026-12-25T11:40:40.000Z"
     }
   ],
   "upcomingReveals": []
