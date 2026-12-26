@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-26T06:17:54.573Z",
+  "lastUpdated": "2026-12-26T07:17:54.633Z",
   "sourceCount": 9,
   "parseFailures": 0,
   "offers": [
@@ -238,20 +238,6 @@
       "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6U0JzNHNJYnhpcDFKODljelBLeE1vMnZ5YjZRWWVjYTN5aEU4NjY3SnFxMlhQL1dkWFI1M1piMTIrK2NUd0JNWmVoZkU1WnFZRm1KdVdNUStGVy9JUWszaDJNVGhCREoxdXhhTEZnPT0/runV3dl",
       "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=ubereats.com&fallback=true&opaque=true&type=cropped&width=500",
       "source": "single-use",
-      "emailMessageId": "1a2ad00cf612b847",
-      "emailDate": "2026-12-25T11:40:40.000Z"
-    },
-    {
-      "merchant": "Paramount+",
-      "percentBack": null,
-      "dollarBack": 37.5,
-      "capAmount": null,
-      "wasPercent": null,
-      "lastViewed": null,
-      "expiresAt": "2026-12-26T07:00:00.000Z",
-      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6dTZLU0wwS0VyWTc2cXd3Z0dZclJLSlpGUDVaajdRVnBnbmtxd01tYWJURWk0bGlleFpmWjQ0RkZRQWFhV2tFMmVhWVo4SElldCt6c21JMmNNWVdpV1llNGltUFZBUXFwYkJQNVZBPT0/runV3dl",
-      "logoUrl": "https://cdn.capitaloneshopping.com/wikibuy-assets/images/dynamic-assets/paramountplus.com/ba9e9957-7722-444c-8151-8830d6d37cba.gif",
-      "source": "todays-top",
       "emailMessageId": "1a2ad00cf612b847",
       "emailDate": "2026-12-25T11:40:40.000Z"
     }
