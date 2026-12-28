@@ -1,8 +1,36 @@
 {
-  "lastUpdated": "2026-12-28T19:17:45.965Z",
-  "sourceCount": 9,
+  "lastUpdated": "2026-12-28T20:17:46.696Z",
+  "sourceCount": 10,
   "parseFailures": 0,
   "offers": [
+    {
+      "merchant": "e.l.f. Cosmetics",
+      "percentBack": 60,
+      "dollarBack": null,
+      "capAmount": null,
+      "wasPercent": 7,
+      "lastViewed": null,
+      "expiresAt": "2027-01-01T07:00:00.000Z",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6Y0xxZjlmaHRZTmJ2ZCtPQVdFa1ZKc1Y1bFpUYld5cUY1dzd5SGNKY3dSbFpEQnpGblF5WGxObm1BVkl2SHJkb2FVcDYwVVk1NnJaM1UwOWQ1bVNRVGV1amF2K2FXQ2UzU0J4Ump3PT0/runV3dl",
+      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=elfcosmetics.com&fallback=true&opaque=true&height=180&type=cropped&width=180",
+      "source": "single-use",
+      "emailMessageId": "1a2be2701bdcc437",
+      "emailDate": "2026-12-28T19:35:56.000Z"
+    },
+    {
+      "merchant": "Life Extension",
+      "percentBack": 50,
+      "dollarBack": null,
+      "capAmount": null,
+      "wasPercent": 4,
+      "lastViewed": null,
+      "expiresAt": "2027-01-01T07:00:00.000Z",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6dG5TTjlIRmpJcWFRRW93ZE80azJtMG5DaE9wWFRBVitSUnRNTFNaQnBZZWFFcERaQVE1L293T1NXT2xOemlVNDA5LzVOQUFOdWZZc1NNUXMyWllRR1lVbm9uNWtpQVZQMjFSSmdnPT0/runV3dl",
+      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=lifeextension.com&fallback=true&opaque=true&height=180&type=cropped&width=180",
+      "source": "single-use",
+      "emailMessageId": "1a2be2701bdcc437",
+      "emailDate": "2026-12-28T19:35:56.000Z"
+    },
     {
       "merchant": "GetYourGuide",
       "percentBack": 32,
@@ -16,6 +44,20 @@
       "source": "single-use",
       "emailMessageId": "1a2bc78b508bd72d",
       "emailDate": "2026-12-28T11:45:56.000Z"
+    },
+    {
+      "merchant": "Further Food",
+      "percentBack": 30,
+      "dollarBack": null,
+      "capAmount": null,
+      "wasPercent": 3,
+      "lastViewed": null,
+      "expiresAt": "2027-01-01T07:00:00.000Z",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6UlBvSjJNUUdhZTJaeCtDTkV3SDZTM2wrM3QzdkdueEd2eGNkcTg5czNlUkFMV2w2Q2N3dC9ZZDczL2RQVXpJdWZmWFVXREFqa21EK2M3b1djR0FOU3pPSEZLNmxPcWFGUXZWTzFnPT0/runV3dl",
+      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=furtherfood.com&fallback=true&opaque=true&height=180&type=cropped&width=180",
+      "source": "single-use",
+      "emailMessageId": "1a2be2701bdcc437",
+      "emailDate": "2026-12-28T19:35:56.000Z"
     },
     {
       "merchant": "Big Bus Tours",
@@ -74,6 +116,20 @@
       "emailDate": "2026-12-27T11:37:28.000Z"
     },
     {
+      "merchant": "Eddie Bauer",
+      "percentBack": 25,
+      "dollarBack": null,
+      "capAmount": null,
+      "wasPercent": null,
+      "lastViewed": null,
+      "expiresAt": "2027-01-01T07:00:00.000Z",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6VGc5WVJYZWN5anVXUmJ1Y1BIZ0ZnSlVJWkVLR05zQTd4dnQ4WnF2T0NBeU1sTzdVS1NHQnpDVFp4YWM3YmxjMFAvS3lKVVZlL2VQelZSbDRBaDY0OUZJRGRUYUplL2xrd0hURmlnPT0/runV3dl",
+      "logoUrl": "https://cdn.capitaloneshopping.com/wikibuy-assets/images/dynamic-assets/eddiebauer.com/058cdaa0-e211-4d5f-b3c5-986ddc5b7ba2.gif",
+      "source": "single-use",
+      "emailMessageId": "1a2be2701bdcc437",
+      "emailDate": "2026-12-28T19:35:56.000Z"
+    },
+    {
       "merchant": "Viator, a Tripadvisor company",
       "percentBack": 25,
       "dollarBack": null,
@@ -83,20 +139,6 @@
       "expiresAt": "2027-01-01T07:00:00.000Z",
       "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6aGs4QUI5aEJZWnpYbG55bHYxWitXK2htb1pvTVBzeElVWFk0a1dkU3NzeGFQSlJncE15eE1naFAvWVJzZyswRGZ0dzY3bU5VcFl5RnpaZVNBaVFWNHlYYTBRMW9WVWlKQUJmYk1nPT0/runV3dl",
       "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=viator.com&fallback=true&opaque=true&type=cropped&width=500",
-      "source": "single-use",
-      "emailMessageId": "1a2bc78b508bd72d",
-      "emailDate": "2026-12-28T11:45:56.000Z"
-    },
-    {
-      "merchant": "Eddie Bauer",
-      "percentBack": 25,
-      "dollarBack": null,
-      "capAmount": null,
-      "wasPercent": null,
-      "lastViewed": null,
-      "expiresAt": "2027-01-01T07:00:00.000Z",
-      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6L3BVS2U1UFM5OWh4M04vQkwxWmIwUVE4Vng2U1dXTkRjUUxDS3YzTnIvRFM0WGtPTXdxcmM0bkQrWmkvanBnV2hFWERiOG1xcmZtall3YkcwUTFWN0N2QkZmNVRTRThFZSt2bWVnPT0/runV3dl",
-      "logoUrl": "https://cdn.capitaloneshopping.com/wikibuy-assets/images/dynamic-assets/eddiebauer.com/058cdaa0-e211-4d5f-b3c5-986ddc5b7ba2.gif",
       "source": "single-use",
       "emailMessageId": "1a2bc78b508bd72d",
       "emailDate": "2026-12-28T11:45:56.000Z"
@@ -130,6 +172,34 @@
       "emailDate": "2026-12-25T11:40:40.000Z"
     },
     {
+      "merchant": "Mattress Firm",
+      "percentBack": 21.5,
+      "dollarBack": null,
+      "capAmount": null,
+      "wasPercent": null,
+      "lastViewed": null,
+      "expiresAt": "2026-12-29T07:00:00.000Z",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6K0RiK2R2RUU5MDZDaVlwclNIVG5UV3pYcGwvQkNHYnBGQUQ2dkllaW84ZmVFMnIvL1Y0QVRmSm8xSjBZRWN3eWZSeU4zUlFyZjg2Ui9KV251cXlmSGpucy9ZcEFqa25lVVJHVFFRPT0/runV3dl",
+      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=mattressfirm.com&width=300",
+      "source": "todays-top",
+      "emailMessageId": "1a2be2701bdcc437",
+      "emailDate": "2026-12-28T19:35:56.000Z"
+    },
+    {
+      "merchant": "GNC",
+      "percentBack": 21,
+      "dollarBack": null,
+      "capAmount": null,
+      "wasPercent": 3,
+      "lastViewed": null,
+      "expiresAt": "2027-01-01T07:00:00.000Z",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6YkRJUjFnVDR2eHVTc0drM1VncTBUV2NvMjhVZnBaVjJsd0Z0YWJHb09laHhSQS9NU3ZuTm9wNDIvOExBWFpUMy9GeExUMkxZWEViRjJQVnpaOG45Q2w1eVQ5OHR1WjJ6UnhJaENRPT0/runV3dl",
+      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=gnc.com&fallback=true&opaque=true&height=180&type=cropped&width=180",
+      "source": "single-use",
+      "emailMessageId": "1a2be2701bdcc437",
+      "emailDate": "2026-12-28T19:35:56.000Z"
+    },
+    {
       "merchant": "Instacart",
       "percentBack": 18.5,
       "dollarBack": null,
@@ -142,6 +212,20 @@
       "source": "single-use",
       "emailMessageId": "1a2ad00cf612b847",
       "emailDate": "2026-12-25T11:40:40.000Z"
+    },
+    {
+      "merchant": "iHerb",
+      "percentBack": 18,
+      "dollarBack": null,
+      "capAmount": null,
+      "wasPercent": null,
+      "lastViewed": null,
+      "expiresAt": "2027-01-01T07:00:00.000Z",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6c0t6N0xzTVlVS2NXdmJ4Y0RDVEU3ZjlPMnVMVHVnbkw2N08wdzR1MU5TblFqcTlJSXptMk44L05iazNDVlMrejR6NFNESnpOVmNhbmI1S21SQjhyaUdTeFBNQUxOMitXNDBYMVdBPT0/runV3dl",
+      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=iherb.com&fallback=true&opaque=true&type=cropped&width=500",
+      "source": "single-use",
+      "emailMessageId": "1a2be2701bdcc437",
+      "emailDate": "2026-12-28T19:35:56.000Z"
     },
     {
       "merchant": "Glasses.com",
@@ -312,18 +396,18 @@
       "emailDate": "2026-12-28T11:45:56.000Z"
     },
     {
-      "merchant": "Mattress Firm",
-      "percentBack": 4.5,
+      "merchant": "HerbsPro",
+      "percentBack": 5,
       "dollarBack": null,
       "capAmount": null,
-      "wasPercent": null,
+      "wasPercent": 2,
       "lastViewed": null,
       "expiresAt": "2027-01-01T07:00:00.000Z",
-      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6aFJvTE9wUXpCNFQrVDRRcWV0WW1nZk85UzZLSWFSaitBTjB6ellQNWg1LzVBTHpxM2RucFRwOU9TbnVRelNwWkFQcTQ4aXg1MTM3YXdQb2wxaENtamh4Z2lYcG9YeVlFWE1MbFd3PT0/runV3dl",
-      "logoUrl": "https://cdn.capitaloneshopping.com/wikibuy-assets/images/dynamic-assets/mattressfirm.com/c415d299-eba6-4417-9243-c3fac83ca6e4.gif",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6Nk56VGlPdlBTTnd1T1VpUmQybERNcnZJczhPenl2WkVYcHliOGVyblVza2JrYVlPUTd2OTQ1VjdoYTVUMUcwZXF6N1RXSmxpbXppZTkvd1MzbnpxOURpOHhnMGdlZzBZMkp4NllRPT0/runV3dl",
+      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=herbspro.com&fallback=true&opaque=true&height=180&type=cropped&width=180",
       "source": "single-use",
-      "emailMessageId": "1a2bc78b508bd72d",
-      "emailDate": "2026-12-28T11:45:56.000Z"
+      "emailMessageId": "1a2be2701bdcc437",
+      "emailDate": "2026-12-28T19:35:56.000Z"
     },
     {
       "merchant": "Uber Eats",
