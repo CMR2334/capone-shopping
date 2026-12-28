@@ -1,36 +1,8 @@
 {
-  "lastUpdated": "2026-12-28T06:17:47.521Z",
+  "lastUpdated": "2026-12-28T07:17:46.388Z",
   "sourceCount": 9,
   "parseFailures": 0,
   "offers": [
-    {
-      "merchant": "NOBULL",
-      "percentBack": 70,
-      "dollarBack": null,
-      "capAmount": null,
-      "wasPercent": null,
-      "lastViewed": null,
-      "expiresAt": "2026-12-28T07:00:00.000Z",
-      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6aGFiQjJMMEwvS2xTbXBVbWJpNHZHcXk3L2krMmc3Z0ZFbFpBTTZOa09hTktuRG1NaEFONnJSQmtoQ29Lbi9wRDFGM1hIQVI1V2FIbmh6cUhHSlorcWVDdEJpYUFTRE1CY3paZ0lBPT0/runV3dl",
-      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=nobullproject.com&width=300",
-      "source": "todays-top",
-      "emailMessageId": "1a2ba060873aa903",
-      "emailDate": "2026-12-28T00:21:26.000Z"
-    },
-    {
-      "merchant": "Madewell",
-      "percentBack": 35,
-      "dollarBack": null,
-      "capAmount": null,
-      "wasPercent": null,
-      "lastViewed": null,
-      "expiresAt": "2026-12-28T07:00:00.000Z",
-      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6ZFVoL3N1NnE1Tnkzd3pzNzM2cjdwTVAwS0hod0ZrRTBiM2ZlYWZJN1pieWxBZVpRWVlQN1NLSHpWZGY2TWhwWTE3MThiVmRjRFVwNFFaT29adnh4VnBGZzFkNjFzWU8wRi9YbVR3PT0/runV3dl",
-      "logoUrl": "https://cdn.capitaloneshopping.com/wikibuy-assets/images/dynamic-assets/madewell.com/281efb40-ef3a-46b4-a8b6-49835a4dd2eb.gif",
-      "source": "single-use",
-      "emailMessageId": "1a2a7eaae5363bab",
-      "emailDate": "2026-12-24T11:58:24.000Z"
-    },
     {
       "merchant": "Revo",
       "percentBack": 30,
@@ -200,20 +172,6 @@
       "emailDate": "2026-12-27T11:37:28.000Z"
     },
     {
-      "merchant": "Big Bus Tours",
-      "percentBack": 12,
-      "dollarBack": null,
-      "capAmount": null,
-      "wasPercent": 2,
-      "lastViewed": null,
-      "expiresAt": "2026-12-28T07:00:00.000Z",
-      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6YWdPT0lMaEdYN2JOVlNWSzZSeWtpTTRZR1E5Z3V5N0lQMFpoYlRNU0d5Mm1KTmV2RDAwR0U0Zzk1enBhSDBEcUxvUGpORmdXeFNJV3ZSblUwK1pOa0lJckppZE1NV2JtUCt1UGZnPT0/runV3dl",
-      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=bigbustours.com&fallback=true&opaque=true&height=180&type=cropped&width=180",
-      "source": "single-use",
-      "emailMessageId": "1a2a7eaae5363bab",
-      "emailDate": "2026-12-24T11:58:24.000Z"
-    },
-    {
       "merchant": "Costa Del Mar",
       "percentBack": 11,
       "dollarBack": null,
@@ -268,48 +226,6 @@
       "source": "single-use",
       "emailMessageId": "1a2ba060873aa903",
       "emailDate": "2026-12-28T00:21:26.000Z"
-    },
-    {
-      "merchant": "Go City Pass",
-      "percentBack": 8.5,
-      "dollarBack": null,
-      "capAmount": null,
-      "wasPercent": null,
-      "lastViewed": null,
-      "expiresAt": "2026-12-28T07:00:00.000Z",
-      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6VXNpTzhaWUpVd1VlWjNIWWtKT0IvUDNkVUxDdE4yT2cyNFBGTk8xRndFaFZlZldxWThHVTg2bmIvMTFIMnlUejJvTm9VKzh6T3dLdk5yVFVmUVlvYVRZM216WjB0dExZSjJ3WG5RPT0/runV3dl",
-      "logoUrl": "https://cdn.capitaloneshopping.com/wikibuy-assets/images/dynamic-assets/gocity.com/d0634a14-596a-4479-bca8-7f92653992ca.gif",
-      "source": "single-use",
-      "emailMessageId": "1a2a7eaae5363bab",
-      "emailDate": "2026-12-24T11:58:24.000Z"
-    },
-    {
-      "merchant": "Way.com",
-      "percentBack": 8,
-      "dollarBack": null,
-      "capAmount": null,
-      "wasPercent": null,
-      "lastViewed": null,
-      "expiresAt": "2026-12-28T07:00:00.000Z",
-      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6SlVoMENqMjh0NVkzcDBINlk2WWE3OG91U1NEZkdWc0psOG83VlZqVHh4UkVETENHcU00VllmdG5xVFg2RjZJKytsM21MVnBpTlVzck5YOHlVb3RvUC9DZE5rSGx5blh1a1FMd3NnPT0/runV3dl",
-      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=way.com&fallback=true&opaque=true&height=180&type=cropped&width=180",
-      "source": "single-use",
-      "emailMessageId": "1a2a7eaae5363bab",
-      "emailDate": "2026-12-24T11:58:24.000Z"
-    },
-    {
-      "merchant": "Princess Cruises",
-      "percentBack": 6,
-      "dollarBack": null,
-      "capAmount": null,
-      "wasPercent": 0.5,
-      "lastViewed": null,
-      "expiresAt": "2026-12-28T07:00:00.000Z",
-      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6czlBZ2ZORVY4bTZGYkhKTlY3dE41ZnVyamp1azltNDBQeGdTOGliSGJHdWYyak9oakxDQXFJVHhUL3VkV2NuV0x1Tkc0VTVYTjU5aDI5d1o2VElJVUVjYmxCUm9uN0Zvd1lVSVhnPT0/runV3dl",
-      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=princess.com&fallback=true&opaque=true&height=180&type=cropped&width=180",
-      "source": "single-use",
-      "emailMessageId": "1a2a7eaae5363bab",
-      "emailDate": "2026-12-24T11:58:24.000Z"
     },
     {
       "merchant": "Uber Eats",
