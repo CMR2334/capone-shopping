@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-29T06:18:21.831Z",
+  "lastUpdated": "2026-12-29T07:18:08.848Z",
   "sourceCount": 10,
   "parseFailures": 0,
   "offers": [
@@ -158,34 +158,6 @@
       "emailDate": "2026-12-27T11:37:28.000Z"
     },
     {
-      "merchant": "DoorDash",
-      "percentBack": 22.5,
-      "dollarBack": null,
-      "capAmount": null,
-      "wasPercent": null,
-      "lastViewed": null,
-      "expiresAt": "2026-12-29T07:00:00.000Z",
-      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6VVR6WXRaRk93V09maUtxM0VZbEkxK0RxRkUrN0ZXbER0UjNCazlCVERra0MxTlVxeVJtd3M4cmY2RVM3aXpkd1pIRkptWFdqUXlvNVIwTkFpeTNtMTlRaE4yM3YzbE1TQ3pkcW1nPT0/runV3dl",
-      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=doordash.com&fallback=true&opaque=true&height=180&type=cropped&width=180",
-      "source": "single-use",
-      "emailMessageId": "1a2ad00cf612b847",
-      "emailDate": "2026-12-25T11:40:40.000Z"
-    },
-    {
-      "merchant": "Mattress Firm",
-      "percentBack": 21.5,
-      "dollarBack": null,
-      "capAmount": null,
-      "wasPercent": null,
-      "lastViewed": null,
-      "expiresAt": "2026-12-29T07:00:00.000Z",
-      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6K0RiK2R2RUU5MDZDaVlwclNIVG5UV3pYcGwvQkNHYnBGQUQ2dkllaW84ZmVFMnIvL1Y0QVRmSm8xSjBZRWN3eWZSeU4zUlFyZjg2Ui9KV251cXlmSGpucy9ZcEFqa25lVVJHVFFRPT0/runV3dl",
-      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=mattressfirm.com&width=300",
-      "source": "todays-top",
-      "emailMessageId": "1a2be2701bdcc437",
-      "emailDate": "2026-12-28T19:35:56.000Z"
-    },
-    {
       "merchant": "GNC",
       "percentBack": 21,
       "dollarBack": null,
@@ -198,20 +170,6 @@
       "source": "single-use",
       "emailMessageId": "1a2be2701bdcc437",
       "emailDate": "2026-12-28T19:35:56.000Z"
-    },
-    {
-      "merchant": "Instacart",
-      "percentBack": 18.5,
-      "dollarBack": null,
-      "capAmount": null,
-      "wasPercent": null,
-      "lastViewed": null,
-      "expiresAt": "2026-12-29T07:00:00.000Z",
-      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6TndwbnU4VHVQVFcrdGFLcW1PL2pRL01YUjFtWndZRm12MEdCTFpWNitmUkVZRVpWcVNKbUIwaHBpLzlSQzFWeXZDSytoZjIwRVIxbnhEd0Jjc3R0V2VldExnbm5YVHR5NitSL0NRPT0/runV3dl",
-      "logoUrl": "https://cdn.capitaloneshopping.com/wikibuy-assets/images/dynamic-assets/instacart.com/a79f1943-faa4-469d-8be3-097a1b55ad77.gif",
-      "source": "single-use",
-      "emailMessageId": "1a2ad00cf612b847",
-      "emailDate": "2026-12-25T11:40:40.000Z"
     },
     {
       "merchant": "iHerb",
@@ -340,20 +298,6 @@
       "emailDate": "2026-12-27T11:37:28.000Z"
     },
     {
-      "merchant": "Blue Apron",
-      "percentBack": 10,
-      "dollarBack": null,
-      "capAmount": null,
-      "wasPercent": 2,
-      "lastViewed": null,
-      "expiresAt": "2026-12-29T07:00:00.000Z",
-      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6bENZTS9UeThPMjN3WUpxVk1adTd4bzZVY08vZTlBZHJFNDc3bzZRYk1IKzAvR0RQcHRlMktHbzU2ZStHelgyRi93QitCbHpGdS9KdXJoeXF0cHFTcHZTNjlHUHRCS0dGWThmb2hnPT0/runV3dl",
-      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=blueapron.com&fallback=true&opaque=true&height=180&type=cropped&width=180",
-      "source": "single-use",
-      "emailMessageId": "1a2ad00cf612b847",
-      "emailDate": "2026-12-25T11:40:40.000Z"
-    },
-    {
       "merchant": "Go City Pass",
       "percentBack": 9.5,
       "dollarBack": null,
@@ -410,18 +354,18 @@
       "emailDate": "2026-12-28T19:35:56.000Z"
     },
     {
-      "merchant": "Uber Eats",
-      "percentBack": null,
-      "dollarBack": 50,
+      "merchant": "Mattress Firm",
+      "percentBack": 4.5,
+      "dollarBack": null,
       "capAmount": null,
       "wasPercent": null,
       "lastViewed": null,
-      "expiresAt": "2026-12-29T07:00:00.000Z",
-      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6U0JzNHNJYnhpcDFKODljelBLeE1vMnZ5YjZRWWVjYTN5aEU4NjY3SnFxMlhQL1dkWFI1M1piMTIrK2NUd0JNWmVoZkU1WnFZRm1KdVdNUStGVy9JUWszaDJNVGhCREoxdXhhTEZnPT0/runV3dl",
-      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=ubereats.com&fallback=true&opaque=true&type=cropped&width=500",
+      "expiresAt": "2027-01-01T07:00:00.000Z",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6aFJvTE9wUXpCNFQrVDRRcWV0WW1nZk85UzZLSWFSaitBTjB6ellQNWg1LzVBTHpxM2RucFRwOU9TbnVRelNwWkFQcTQ4aXg1MTM3YXdQb2wxaENtamh4Z2lYcG9YeVlFWE1MbFd3PT0/runV3dl",
+      "logoUrl": "https://cdn.capitaloneshopping.com/wikibuy-assets/images/dynamic-assets/mattressfirm.com/c415d299-eba6-4417-9243-c3fac83ca6e4.gif",
       "source": "single-use",
-      "emailMessageId": "1a2ad00cf612b847",
-      "emailDate": "2026-12-25T11:40:40.000Z"
+      "emailMessageId": "1a2bc78b508bd72d",
+      "emailDate": "2026-12-28T11:45:56.000Z"
     }
   ],
   "upcomingReveals": []
