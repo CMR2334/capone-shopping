@@ -1,8 +1,22 @@
 {
-  "lastUpdated": "2027-01-01T00:17:17.603Z",
-  "sourceCount": 7,
+  "lastUpdated": "2027-01-01T01:17:19.644Z",
+  "sourceCount": 8,
   "parseFailures": 0,
   "offers": [
+    {
+      "merchant": "Zenni Optical",
+      "percentBack": 70,
+      "dollarBack": null,
+      "capAmount": null,
+      "wasPercent": null,
+      "lastViewed": null,
+      "expiresAt": "2027-01-04T07:00:00.000Z",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6QVBVczRpS281bmVTMGdZTXZ1MFVUcDV1YjhOWWtNb1pqR0RtR1p2NFJGK2tOVTIxbFVZMklpd2VZbHRBYW13UXp2SVhTcVpBS1RNMXZqV0ZDRWp0aURpUHhLMDBZaXJnY2FmQmRRPT0/runV3dl",
+      "logoUrl": "https://cdn.capitaloneshopping.com/wikibuy-assets/images/dynamic-assets/zennioptical.com/28b861ec-25dc-4723-8ebf-8b62451c428b.gif",
+      "source": "single-use",
+      "emailMessageId": "1a2ceae059aaf723",
+      "emailDate": "2027-01-01T00:37:19.000Z"
+    },
     {
       "merchant": "e.l.f. Cosmetics",
       "percentBack": 60,
@@ -30,6 +44,20 @@
       "source": "single-use",
       "emailMessageId": "1a2be2701bdcc437",
       "emailDate": "2026-12-28T19:35:56.000Z"
+    },
+    {
+      "merchant": "Skechers",
+      "percentBack": 45,
+      "dollarBack": null,
+      "capAmount": null,
+      "wasPercent": null,
+      "lastViewed": null,
+      "expiresAt": "2028-01-01T07:00:00.000Z",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6YWppWXd2R0hWUk96bThnaFZ2bHNocC8zcnc3S2ZQYjJ4alltYzNwcmtpalNWMGg3TFUzUzU2UGhyVk80bXgrUkVNTStMSHR2aW5wNlNxMlk0Vys2aWtCOFA5cWF6MlNxanNLMi9nPT0/runV3dl",
+      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=skechers.com&width=300",
+      "source": "todays-top",
+      "emailMessageId": "1a2ceae059aaf723",
+      "emailDate": "2027-01-01T00:37:19.000Z"
     },
     {
       "merchant": "GetYourGuide",
@@ -130,6 +158,48 @@
       "emailDate": "2026-12-28T19:35:56.000Z"
     },
     {
+      "merchant": "New Balance",
+      "percentBack": 17.5,
+      "dollarBack": null,
+      "capAmount": null,
+      "wasPercent": null,
+      "lastViewed": null,
+      "expiresAt": "2027-01-04T07:00:00.000Z",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6eTB1ZDg0MEhOQ215ZDA5Ym54dm94OVFMVm55ZVZHWW9TR09MQkc0V0xtbEZzOFgxVDh3UlJpdDRvWEdOdDdJNmV4UGhmZk9mU3hpdnB0dlRhb3A5b0hHWC9FaWZ4dnVvcXRJOGVBPT0/runV3dl",
+      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=newbalance.com&fallback=true&opaque=true&height=180&type=cropped&width=180",
+      "source": "single-use",
+      "emailMessageId": "1a2ceae059aaf723",
+      "emailDate": "2027-01-01T00:37:19.000Z"
+    },
+    {
+      "merchant": "Ace Hardware",
+      "percentBack": 15,
+      "dollarBack": null,
+      "capAmount": null,
+      "wasPercent": 1,
+      "lastViewed": null,
+      "expiresAt": "2027-01-04T07:00:00.000Z",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6eWUyZ1kxaWkyRWwweHZoanAvOUVNMWUxS0V3NXZrZUNkM1B6T0FWMzNoSzFZa1RtVzNuM3RTZXQvSkU4L0JKVzdJWjNaLzNYSTQwdVRIVU9lYjV6SlM0KzhMMHppTmFBRERGckxnPT0/runV3dl",
+      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=acehardware.com&fallback=true&opaque=true&height=180&type=cropped&width=180",
+      "source": "single-use",
+      "emailMessageId": "1a2ceae059aaf723",
+      "emailDate": "2027-01-01T00:37:19.000Z"
+    },
+    {
+      "merchant": "SCHEELS",
+      "percentBack": 14,
+      "dollarBack": null,
+      "capAmount": null,
+      "wasPercent": null,
+      "lastViewed": null,
+      "expiresAt": "2027-01-04T07:00:00.000Z",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6VzRFd1JQM3oxeVkxOFBGN1ZRWlFNb25kcGU1ODhJbjlLWStycFdTOXllTXZtbHdzYzIvdmxHbkljUXJRK25haUpUTStoNXROc3NxMEhMOTdLNWorUUtFcW5zZUVNZm9QNDNoQjRRPT0/runV3dl",
+      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=scheels.com&fallback=true&opaque=true&height=180&type=cropped&width=180",
+      "source": "single-use",
+      "emailMessageId": "1a2ceae059aaf723",
+      "emailDate": "2027-01-01T00:37:19.000Z"
+    },
+    {
       "merchant": "Way.com",
       "percentBack": 11,
       "dollarBack": null,
@@ -142,6 +212,20 @@
       "source": "single-use",
       "emailMessageId": "1a2bc78b508bd72d",
       "emailDate": "2026-12-28T11:45:56.000Z"
+    },
+    {
+      "merchant": "DICK'S Sporting Goods",
+      "percentBack": 9.5,
+      "dollarBack": null,
+      "capAmount": null,
+      "wasPercent": null,
+      "lastViewed": null,
+      "expiresAt": "2027-01-04T07:00:00.000Z",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6TmQ4LzAydHVkT0lKd2Q1NFQzZW5zOHl4bnRZK1FITXpWNHh5eUZ1Wkx2YTlFZ3pyTzVrZUxHV084ODdBNk42TkI5NTZMYWJ1WHRUT2txTDlJWEc1TVFmeERHNGdVWjBIekhzQUdnPT0/runV3dl",
+      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=dickssportinggoods.com&fallback=true&opaque=true&type=cropped&width=500",
+      "source": "single-use",
+      "emailMessageId": "1a2ceae059aaf723",
+      "emailDate": "2027-01-01T00:37:19.000Z"
     },
     {
       "merchant": "Go City Pass",
@@ -198,6 +282,48 @@
       "source": "single-use",
       "emailMessageId": "1a2bc78b508bd72d",
       "emailDate": "2026-12-28T11:45:56.000Z"
+    },
+    {
+      "merchant": "Lowe's",
+      "percentBack": 3,
+      "dollarBack": null,
+      "capAmount": null,
+      "wasPercent": 0.5,
+      "lastViewed": null,
+      "expiresAt": "2027-01-04T07:00:00.000Z",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6QWZId3BwZ1dMZExvNElrUEhidG9XVmp4MzhqdGhyR1d2TWI0ZWh1VDVXbmtSbk5vdDkyakZPcGlHYUpaUmtDeER1U3RnSWE1UzdLRm94bHZLQ3V2RDdJUjlRcXhOYS9RMHZyS3FRPT0/runV3dl",
+      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=lowes.com&fallback=true&opaque=true&height=180&type=cropped&width=180",
+      "source": "single-use",
+      "emailMessageId": "1a2ceae059aaf723",
+      "emailDate": "2027-01-01T00:37:19.000Z"
+    },
+    {
+      "merchant": "Kohl's",
+      "percentBack": 2,
+      "dollarBack": null,
+      "capAmount": null,
+      "wasPercent": 0.5,
+      "lastViewed": null,
+      "expiresAt": "2027-01-04T07:00:00.000Z",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6aU1QNm8zb3NlaXhUdXJzOUZDcm5FTEFCOVBEMWs4YmdIc3NHRitFdVVHNSs1OW9ISFlIMUF3Ym1Ddnd5VmM1MFg4VXJpemJ4TTVHQ2ZkNWwwN1RyS0FSRldFWit6emhXMktuNkdBPT0/runV3dl",
+      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=kohls.com&fallback=true&opaque=true&height=180&type=cropped&width=180",
+      "source": "single-use",
+      "emailMessageId": "1a2ceae059aaf723",
+      "emailDate": "2027-01-01T00:37:19.000Z"
+    },
+    {
+      "merchant": "Cabela's",
+      "percentBack": 1,
+      "dollarBack": null,
+      "capAmount": null,
+      "wasPercent": 0.5,
+      "lastViewed": null,
+      "expiresAt": "2027-01-04T07:00:00.000Z",
+      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6cGdXS1V4enM0U0ZPc2xFa2RrTllkSkk4bEY3NnZmNWVPRjJWd01BcUpmeFM3blU2VnBFbi9BTWU1dk5pdS9WbDJaY2J1b3dUQUJrTFlDV0ZvUWhZNTEzQnVQK1g5L1ZMOUFubk5RPT0/runV3dl",
+      "logoUrl": "https://images.capitaloneshopping.com/api/v1/logos?domain=cabelas.com&fallback=true&opaque=true&height=180&type=cropped&width=180",
+      "source": "single-use",
+      "emailMessageId": "1a2ceae059aaf723",
+      "emailDate": "2027-01-01T00:37:19.000Z"
     }
   ],
   "upcomingReveals": []
