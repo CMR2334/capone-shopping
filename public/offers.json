@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-02T06:17:46.081Z",
+  "lastUpdated": "2027-01-02T07:17:41.777Z",
   "sourceCount": 9,
   "parseFailures": 0,
   "offers": [
@@ -212,20 +212,6 @@
       "source": "single-use",
       "emailMessageId": "1a2ceae059aaf723",
       "emailDate": "2027-01-01T00:37:19.000Z"
-    },
-    {
-      "merchant": "WeightWatchers",
-      "percentBack": null,
-      "dollarBack": 33.5,
-      "capAmount": null,
-      "wasPercent": null,
-      "lastViewed": null,
-      "expiresAt": "2027-01-02T07:00:00.000Z",
-      "activationUrl": "https://capitaloneshopping.com/api/v1/wrapped-link/azI6cnZWcGVqUThycURXQy82NEpUQzVCWDMyc3RUckRpbkMzM3BWNUlLRzFqOUhLTVhOVFk4bzh6Y0lBdFBXTldpU0x5Y1N3eFA4U0xIbXd4WnM5VGN4Um95a2pNSTV2d3cxWWxKcjFRPT0/runV3dl",
-      "logoUrl": "https://cdn.capitaloneshopping.com/wikibuy-assets/images/upload_content/weight-watchers-hlo-email-gif.gif",
-      "source": "todays-top",
-      "emailMessageId": "1a2d113a9fd875b8",
-      "emailDate": "2027-01-01T11:47:36.000Z"
     }
   ],
   "upcomingReveals": []
